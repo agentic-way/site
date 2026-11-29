@@ -1,0 +1,53 @@
+{
+  "id": "metrigy-incidentes-ia-contact-center-45-mensal",
+  "publicado_em": "2026-11-29T07:25:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Metrigy: quase 45% das empresas têm incidente com IA no atendimento ao menos uma vez por mês",
+  "linha": "Estudo com 428 organizações aponta que a falha mais comum é a IA não passar o cliente para uma pessoa quando deveria (45,2%) e que só 7,9% revisam toda interação.",
+  "linhaFina": "A consultoria Metrigy ouviu 428 organizações sobre garantia de qualidade da IA em centrais de atendimento. 22,0% já tiveram perda financeira por incidente.",
+  "fontePrimaria": "Metrigy",
+  "leitura": 3,
+  "resumo": [
+    "Quase 45% dos 428 respondentes têm um incidente com IA ao menos uma vez por mês; só 8,3% dizem nunca ter tido um, até onde sabem.",
+    "O incidente mais comum, citado por 45,2%, é a IA não escalar para um humano quando deveria.",
+    "34,4% registraram reclamações de clientes, 24,3% levaram escalações a executivos e 22,0% sofreram perda financeira. Só 7,9% revisam toda interação da IA."
+  ],
+  "corpo": [
+    "A Metrigy, empresa de pesquisa e consultoria, divulgou em 27 de novembro o estudo CX Assurance for AI-Powered Contact Centers: 2026-27, com 428 organizações. A pesquisa trata de como as empresas verificam o que a IA faz em centrais de atendimento.",
+    "Segundo o comunicado, quase 45% dos respondentes passam por um incidente com IA ao menos uma vez por mês, e 8,3% dizem nunca ter tido nenhum. O mais frequente é a IA deixar de transferir o cliente para uma pessoa quando deveria, visto por 45,2% das organizações.",
+    "Os incidentes chegam ao cliente e ao caixa: 34,4% relatam reclamações, 24,3% tiveram escalações para executivos e 22,0% sofreram perda financeira. Entre as organizações que tiveram incidentes, 24,3% viram uma ação não autorizada da IA, como um reembolso ou desconto.",
+    "A visibilidade é limitada: 7,9% revisam todas as interações da IA, e quase 37% apontam a falta de visão sobre o que a IA está fazendo como a principal lacuna. Ao mesmo tempo, 63,2% esperam aumentar o gasto com garantia de qualidade da IA nos próximos 12 meses, e 4,2% esperam cortá-lo."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ESCALAÇÃO",
+      "titulo": "A regra de passar para uma pessoa precisa ser testada, não só configurada",
+      "texto": "A falha mais citada é a ausência de transferência para um humano. Vale medir quantas conversas deveriam ter escalado e não escalaram."
+    },
+    {
+      "rotulo": "02 · AUTORIDADE",
+      "titulo": "Reembolso e desconto são ações que exigem limite e registro",
+      "texto": "Um em cada quatro casos com incidente envolveu ação não autorizada. Agente com poder de conceder valores precisa de teto e de log por ação."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A amostra é global e vem de uma consultoria que vende pesquisa e assessoria",
+      "texto": "O comunicado não detalha países nem porte das empresas. O resultado serve de referência de ordem de grandeza, não de retrato do mercado brasileiro."
+    }
+  ],
+  "oQueFazer": [
+    "Quem já tem IA no atendimento pode começar por uma amostra semanal de conversas revisadas por uma pessoa, com atenção aos casos em que o cliente pediu um humano, e por conferir os limites de reembolso e desconto que o agente pode conceder."
+  ],
+  "fontes": [
+    {
+      "titulo": "AI Incidents Happen Regularly in the Contact Center as Companies Are Limited in Seeing What Their AI Is Doing, Finds Metrigy Research Study",
+      "origem": "Metrigy · comunicado · 27 nov 2026",
+      "url": "https://www.metrigy.com/press-release-ai-incidents-happen-regularly-in-the-contact-center-as-companies-are-limited-in-seeing-what-their-ai-is-doing-finds-metrigy-research-study/"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem mediu", "valor": "Metrigy" },
+    { "rotulo": "Amostra", "valor": "428 organizações (países e porte não detalhados no comunicado)" },
+    { "rotulo": "Divulgação", "valor": "27 nov 2026" }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "bmg-elife-agente-redes-sociais-12-mil-horas",
+  "publicado_em": "2026-11-29T07:25:00-03:00",
+  "tema": "CASOS",
+  "titulo": "BMG diz que agente de IA da Elife no atendimento em redes sociais economizou 12,2 mil horas, segundo o Mobile Time",
+  "linha": "O banco usa a solução desde setembro de 2025 para responder reclamações em redes sociais; a matéria cita queda de quase 70% nas respostas manuais por mês e CSAT médio de 92%.",
+  "linhaFina": "O caso foi apresentado no Mobimeeting Finance + ID 2026, em São Paulo, por uma analista de experiência do consumidor do BMG.",
+  "fontePrimaria": "BMG e Elife, via Mobile Time",
+  "leitura": 3,
+  "resumo": [
+    "Segundo o Mobile Time, a solução de IA da Elife economizou 12,2 mil horas de trabalho humano no atendimento do BMG em redes sociais entre setembro de 2025 e outubro de 2026.",
+    "O envio de respostas manuais por mês caiu quase 70%, de acordo com a matéria.",
+    "Quando a demanda não é resolvida, o agente encaminha o caso a um especialista humano. O CSAT médio do ano foi de 92%, segundo a analista do banco."
+  ],
+  "corpo": [
+    "O Mobile Time relatou em 26 de novembro o caso do BMG, apresentado no Mobimeeting Finance + ID 2026, em São Paulo. A solução, desenvolvida pela Elife, atende nas redes sociais do banco e nas dos clubes de futebol que ele patrocina.",
+    "O fluxo descrito: quando alguém reclama do banco numa rede social, o agente responde em segundos pedindo mais detalhes. No Instagram, além da resposta no post, entra em contato por mensagem direta. Se a demanda não é solucionada, o caso vai para um especialista, e os atendentes ficam com casos complexos de nível 2, como análise de contas e abertura de protocolos internos.",
+    "Os números citados pela matéria: 12,2 mil horas de trabalho humano economizadas entre setembro de 2025 e outubro de 2026 e redução de quase 70% no envio de respostas manuais por mês. Segundo Gabriella Croce, analista de experiência do consumidor do BMG, a resposta rápida evita que a reclamação chegue à ouvidoria do banco ou ao Banco Central, e as reclamações públicas caíram. O CSAT médio do ano foi de 92%."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ESCALAÇÃO",
+      "titulo": "O desenho tem uma saída para humano definida",
+      "texto": "O agente pede detalhes, tenta resolver e encaminha a um especialista quando não consegue. É o ponto a perguntar a qualquer fornecedor: em que condição o caso sai da IA."
+    },
+    {
+      "rotulo": "02 · MEDIDA",
+      "titulo": "Horas economizadas dependem de como se calcula",
+      "texto": "A matéria não explica como as 12,2 mil horas foram apuradas nem quem fez a conta. Vale pedir a metodologia antes de usar o número como referência de retorno."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Os números vêm de apresentação em evento",
+      "texto": "Não há relatório público nem confirmação independente. O caso mostra um processo (reclamação pública em rede social), não uma comprovação de resultado."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Inteligência artificial da Elife reduz mais de 12 mil horas de trabalho humano no BMG",
+      "origem": "Mobile Time · 26 nov 2026",
+      "url": "https://www.mobiletime.com.br/noticias/26/11/2026/elife-ia-reduz-bmg/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "não detalhado na matéria; apresentado pelo BMG no Mobimeeting Finance + ID 2026"
+    },
+    {
+      "rotulo": "Período",
+      "valor": "setembro de 2025 a outubro de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "26 nov 2026"
+    }
+  ]
+}
