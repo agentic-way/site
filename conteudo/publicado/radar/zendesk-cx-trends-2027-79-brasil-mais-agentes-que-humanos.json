@@ -1,0 +1,71 @@
+{
+  "id": "zendesk-cx-trends-2027-79-brasil-mais-agentes-que-humanos",
+  "publicado_em": "2026-12-01T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Zendesk: 79% dos líderes no Brasil esperam mais agentes de IA que atendentes humanos em até dois anos",
+  "linha": "No CX Trends 2027, 79% dos líderes brasileiros projetam mais agentes de IA que humanos no atendimento; 90% dos consumidores brasileiros querem uma pessoa disponível quando necessário.",
+  "linhaFina": "A Zendesk ouviu mais de 4.400 respondentes de empresas e mais de 3.100 consumidores em dez países. Os números do Brasil são percepção declarada, não resultado medido.",
+  "fontePrimaria": "Zendesk (CX Trends 2027), via Exame",
+  "leitura": 3,
+  "resumo": [
+    "79% dos líderes empresariais ouvidos no Brasil esperam mais agentes de IA que humanos no atendimento em até dois anos; no conjunto dos dez países, são 74%.",
+    "90% dos consumidores brasileiros querem uma pessoa disponível quando necessário, e 85% preferem esperar pela solução a receber uma resposta rápida que não resolva.",
+    "Entre os líderes brasileiros, 86% defendem que fornecedores de IA cobrem por resultados verificados, e 80% dizem que coordenar vários agentes na mesma demanda já é um desafio importante."
+  ],
+  "corpo": [
+    "A Zendesk, fornecedora de plataforma de atendimento, divulgou em 17 de novembro a nona edição do CX Trends. Segundo o relatório global, a pesquisa reuniu mais de 3.100 consumidores e mais de 4.400 respondentes de empresas em dez países, incluindo o Brasil, entre julho e agosto de 2026, com resultados ponderados para reduzir viés de amostra.",
+    "Os números brasileiros constam da cobertura da Exame, que cita a Zendesk: 79% dos líderes esperam mais agentes de IA que atendentes humanos em até dois anos (74% no conjunto dos países). É uma expectativa declarada pelos entrevistados, não projeção comprovada de demissões ou de substituição de pessoas.",
+    "Do lado do cliente, 90% dos consumidores brasileiros consideram importante ter uma pessoa disponível quando necessário (88% no conjunto dos países, segundo a Exame), 85% preferem esperar por um problema resolvido a receber resposta instantânea sem solução, e 79% dizem que a IA tornou o atendimento mais rápido, mas não necessariamente melhor. Além disso, 83% dizem que trocariam de marca após uma experiência ruim; é intenção declarada, não abandono medido.",
+    "Sobre gestão, 86% dos líderes brasileiros defendem que fornecedores de IA cobrem por resultados verificados, como demandas resolvidas, e 88% esperam acompanhar o custo por resolução em tempo real. Ainda segundo a Exame, 80% consideram urgente criar funções formais de supervisão. O relatório global registra 85% dos líderes a favor de preço por resultado verificado."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CONTRATO",
+      "titulo": "Preço por resolução entra na negociação",
+      "texto": "Se a maioria dos líderes quer pagar por demanda resolvida e acompanhar custo por resolução, vale perguntar ao fornecedor como ele define e audita uma resolução antes de assinar."
+    },
+    {
+      "rotulo": "02 · SAÍDA",
+      "titulo": "Atendente humano continua sendo requisito do cliente",
+      "texto": "A pesquisa mede preferência, mas o desenho do fluxo deve prever transferência para uma pessoa quando o agente não resolve."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem mede vende a plataforma",
+      "texto": "A Zendesk vende software de atendimento com IA. Expectativas dos líderes e percepção do consumidor são declaradas e não substituem a medição da sua própria operação."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem opera atendimento, o ponto de partida é medir hoje o custo por demanda resolvida e a taxa de transferência para humano, que são os indicadores que a própria pesquisa indica como cobrados."
+  ],
+  "fontes": [
+    {
+      "titulo": "79% dos líderes no Brasil esperam mais agentes de IA que humanos no atendimento",
+      "origem": "Exame · 27 nov 2026",
+      "url": "https://exame.com/tecnologia/zendesk-agentes-ia-atendimento-brasil/"
+    },
+    {
+      "titulo": "CX Trends 2027 (relatório global)",
+      "origem": "Zendesk · PDF",
+      "url": "https://web-assets.zendesk.com/zendesk/pages/cx-trends/report-pdfs/CX-Trends-2027-Global-report.pdf"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Zendesk"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "mais de 4.400 respondentes de empresas e mais de 3.100 consumidores, em 10 países; tamanho da amostra brasileira não informado nas fontes lidas"
+    },
+    {
+      "rotulo": "Campo",
+      "valor": "julho e agosto de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "17 nov 2026"
+    }
+  ]
+}
