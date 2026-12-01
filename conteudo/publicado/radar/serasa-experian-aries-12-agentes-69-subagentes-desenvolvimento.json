@@ -1,0 +1,59 @@
+{
+  "id": "serasa-experian-aries-12-agentes-69-subagentes-desenvolvimento",
+  "publicado_em": "2026-12-01T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Serasa Experian diz que plataforma ARIES, com 12 agentes e 69 subagentes, rende ganho estimado de 60% a 75% em projetos de software",
+  "linha": "Segundo a VC I.A., a Serasa Experian distribui o desenvolvimento de sistemas entre agentes especializados; pessoas revisam as entregas e autorizam as etapas críticas.",
+  "linhaFina": "Os ganhos são estimativas informadas pela empresa e relatadas pela VC I.A.; a matéria não traz medição independente.",
+  "fontePrimaria": "Serasa Experian, via VC I.A.",
+  "leitura": 3,
+  "resumo": [
+    "A Serasa Experian desenvolveu o ARIES, plataforma própria que distribui tarefas entre agentes de arquitetura, desenvolvimento, engenharia de dados, testes, gestão de produto e qualidade.",
+    "O primeiro modelo implantado tem 12 agentes e 69 subagentes, que trabalham em paralelo; profissionais da empresa revisam as entregas e autorizam o avanço para etapas críticas.",
+    "Nos projetos avaliados até agora, a empresa estima ganhos de produtividade de 60% a 75%; em uma aplicação, uma análise de cerca de três meses foi concluída em dez dias."
+  ],
+  "corpo": [
+    "Segundo a VC I.A., em reportagem de 30 de novembro, a Serasa Experian passou a dividir parte do trabalho de criar e modernizar sistemas entre agentes de IA com funções diferentes, que trocam informações e dão continuidade às atividades uns dos outros.",
+    "A empresa desenvolveu o ARIES (Autonomous Reasoning Intelligence for Experian Systems). No primeiro modelo implantado são 12 agentes e 69 subagentes, voltados a tarefas mais específicas, que podem trabalhar em paralelo e compartilhar informações durante o desenvolvimento.",
+    "Os profissionais da Serasa acompanham o processo, revisam as entregas e autorizam o avanço para etapas críticas. A reportagem registra o motivo: um erro de um agente pode ser incorporado ao trabalho dos seguintes e comprometer o resultado de toda a equipe, por isso há pontos de controle ao longo do processo.",
+    "Nos projetos avaliados até agora, os ganhos estimados de produtividade variam de 60% a 75%, conforme a complexidade. Em uma das aplicações, uma análise que exigiria aproximadamente três meses de trabalho foi concluída em dez dias. A matéria não informa como o ganho foi medido nem quantos projetos entraram na conta."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CONTROLE",
+      "titulo": "Vários agentes em cadeia pedem pontos de aprovação",
+      "texto": "O erro de um agente pode se propagar para os seguintes; o desenho da Serasa prevê revisão humana antes das etapas críticas."
+    },
+    {
+      "rotulo": "02 · MEDIDA",
+      "titulo": "Ganho estimado não é ganho medido",
+      "texto": "A faixa de 60% a 75% é estimativa da empresa, sem método divulgado. Para empresa média, vale pedir a mesma conta com base de comparação antes de copiar a meta."
+    },
+    {
+      "rotulo": "03 · ESCALA",
+      "titulo": "Caso de grande empresa, na área de desenvolvimento",
+      "texto": "O uso descrito é engenharia de software, não processo de back-office; a transferência para empresa média depende de equipe técnica própria."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Quando os agentes de IA começam a trabalhar em equipe",
+      "origem": "VC I.A. · 30 nov 2026",
+      "url": "https://vcia.abril.com.br/negocios/quando-os-agentes-de-ia-comecam-a-trabalhar-em-equipe/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem afirma",
+      "valor": "Serasa Experian, via VC I.A."
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "estimativa da própria empresa, sem método divulgado"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "30 nov 2026"
+    }
+  ]
+}
