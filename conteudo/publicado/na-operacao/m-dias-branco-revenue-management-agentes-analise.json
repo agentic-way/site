@@ -1,0 +1,146 @@
+{
+  "id": "m-dias-branco-revenue-management-agentes-analise",
+  "publicado_em": "2026-11-30T08:30:00-03:00",
+  "setor": "INDÚSTRIA",
+  "processo": "COMERCIAL",
+  "status": "em-operacao",
+  "empresa": "M. Dias Branco",
+  "titulo": "M. Dias Branco diz que a Manu Insights, solução com vários agentes, reduziu diagnósticos de preço e margem de cinco a sete dias para cerca de 20 minutos",
+  "linhaFina": "A fabricante de alimentos divulgou o resultado ao receber um prêmio de finanças, mas não informou como mediu, em que período, quanto custou nem quantas análises passam por pessoas.",
+  "resumo": "O time de Revenue Management da M. Dias Branco criou uma solução com vários agentes que reúne dados de preço, margem e mix. A empresa diz que as análises caíram de cinco a sete dias para cerca de 20 minutos.",
+  "leitura": 5,
+  "abertura": "A M. Dias Branco é uma fabricante brasileira de alimentos. Em 28 de outubro de 2026, o projeto \"Manu Insights: Agente de IA para Revenue Management\", do time de Revenue Management da empresa, venceu a 23ª edição do Prêmio Revelação em Finanças do IBEF-SP, cuja banca é composta por 40 CFOs de grandes empresas. Em 2025, a Manu, descrita pela empresa como agente de análises financeiras, já havia ficado entre os três primeiros colocados do mesmo prêmio.",
+  "problema": "Segundo a empresa, as áreas de Revenue Management, comercial, marketing e controladoria precisavam de diagnósticos e análises complexas sobre preços, margens, mix de produtos e desempenho comercial. A fonte diz que esse trabalho levava de cinco a sete dias. Ela não descreve de onde vinham os dados nem quantas análises eram pedidas por mês.",
+  "solucao": "A Manu Insights usa uma arquitetura de inteligência artificial com vários agentes (multiagentes) para integrar diferentes fontes de informação e automatizar as análises de preços, margens, mix de produtos e desempenho comercial. O resultado apoia as decisões das áreas de Revenue Management, comercial, marketing e controladoria. A empresa não informa quais sistemas alimentam os agentes, que modelos ou plataforma foram usados, nem em que formato a análise chega a quem decide.",
+  "resultado": "A M. Dias Branco afirma que diagnósticos e análises que levavam de cinco a sete dias passaram a ser feitos em cerca de 20 minutos. Em uma aplicação prática, a empresa diz que a solução contribuiu para um ganho de R$ 278 mil em margem de contribuição. O comunicado não explica como o ganho foi calculado, em que produto ou período ocorreu, nem quanto dele se deve à solução.",
+  "humano": "O comunicado diz que a solução amplia a capacidade analítica das equipes e apoia a tomada de decisão, o que indica que as decisões de preço continuam com as áreas. Ele não detalha quem revisa as análises dos agentes, nem o que mudou na rotina de quem fazia o trabalho antes.",
+  "citacao": {
+    "texto": "Mais do que desenvolver uma solução de inteligência artificial, buscamos criar uma ferramenta capaz de transformar dados em decisões mais rápidas e assertivas, gerando valor concreto para o negócio.",
+    "quem": "Thalia Ariely Marques Silva, uma das autoras do projeto, em comunicado da M. Dias Branco"
+  },
+  "numeros": [
+    {
+      "valor": "20 min",
+      "legenda": "para elaborar diagnósticos e análises que levavam de cinco a sete dias",
+      "quemMediu": "M. Dias Branco, em comunicado de 06/11/2026"
+    },
+    {
+      "valor": "R$ 278 mil",
+      "legenda": "de ganho em margem de contribuição em uma aplicação prática, sem período informado",
+      "quemMediu": "M. Dias Branco, em comunicado de 06/11/2026"
+    },
+    {
+      "valor": "36",
+      "legenda": "projetos inscritos por 26 empresas na edição do prêmio em que a Manu Insights venceu",
+      "quemMediu": "M. Dias Branco, relatando o prêmio do IBEF-SP"
+    }
+  ],
+  "fluxo": [
+    {
+      "tipo": "ENTRADA",
+      "nome": "Pedido de diagnóstico",
+      "faz": "Uma área (Revenue Management, comercial, marketing ou controladoria) precisa de análise de preços, margens, mix ou desempenho comercial. A fonte não diz como o pedido é feito."
+    },
+    {
+      "tipo": "AGENTE",
+      "nome": "Agentes da Manu Insights",
+      "faz": "Vários agentes integram diferentes fontes de informação e automatizam as análises, segundo a empresa."
+    },
+    {
+      "tipo": "SISTEMA",
+      "nome": "Fontes de dados da empresa (não informadas)",
+      "faz": "A fonte fala em integrar diferentes fontes de informação, sem dizer quais sistemas são consultados."
+    },
+    {
+      "tipo": "SAÍDA",
+      "nome": "Diagnóstico para decisão de preço",
+      "faz": "A análise fica pronta em cerca de 20 minutos e apoia as decisões das áreas. O formato da entrega não é descrito."
+    }
+  ],
+  "indicadores": [
+    {
+      "nome": "Tempo para elaborar diagnósticos e análises complexas",
+      "antes": "5 a 7 dias",
+      "depois": "cerca de 20 minutos",
+      "medida": "M. Dias Branco, em comunicado"
+    }
+  ],
+  "naoConta": [
+    {
+      "valor": "Medição",
+      "texto": "a empresa não disse como mediu os 20 minutos, em quantas análises, em que período, nem se o tempo inclui a conferência por uma pessoa."
+    },
+    {
+      "valor": "Custo",
+      "texto": "a M. Dias Branco não divulgou o investimento no projeto, o tempo de implantação nem o custo de operar os agentes."
+    },
+    {
+      "valor": "R$ 278 mil",
+      "texto": "o comunicado fala em uma aplicação prática, sem dizer qual decisão, que produto ou período, nem como separou o efeito da solução do de outros fatores."
+    }
+  ],
+  "licoes": [
+    {
+      "titulo": "Escolha uma análise que se repete",
+      "texto": "Diagnóstico de preço, margem e mix é trabalho recorrente, com dados em várias fontes e resposta que alguém confere. É o tipo de tarefa em que a espera pela montagem dos dados pesa mais do que a decisão."
+    },
+    {
+      "titulo": "Peça a conta por trás do tempo",
+      "texto": "\"Cinco a sete dias para 20 minutos\" só serve como meta se vier com o que foi contado: pedidos, conferência humana e período. Antes de copiar a promessa, peça a definição."
+    },
+    {
+      "titulo": "Prêmio não é auditoria",
+      "texto": "O resultado vem do comunicado da própria empresa sobre um prêmio que ela ganhou. Para a decisão de investir, vale pedir a medição, não o reconhecimento."
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Empresa",
+      "valor": "M. Dias Branco"
+    },
+    {
+      "rotulo": "Setor",
+      "valor": "Indústria (alimentos)"
+    },
+    {
+      "rotulo": "Processo",
+      "valor": "Análises de preço, margem e mix (Revenue Management)"
+    },
+    {
+      "rotulo": "Sistema",
+      "valor": "Solução multiagentes própria (Manu Insights); fontes de dados e plataforma não informadas"
+    },
+    {
+      "rotulo": "Quem fez",
+      "valor": "Time de Revenue Management da M. Dias Branco, sob a liderança de Renata Oliveira"
+    },
+    {
+      "rotulo": "Status",
+      "valor": "Em operação, segundo o comunicado; data de início não informada"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "Comunicado da empresa, 06/11/2026, sobre o Prêmio Revelação em Finanças do IBEF-SP"
+    }
+  ],
+  "comoApuramos": "Lemos o comunicado publicado pela M. Dias Branco em 6 de novembro de 2026 sobre o Prêmio Revelação em Finanças do IBEF-SP, e uma página de um diretório de casos que resume o mesmo comunicado e aponta a empresa como fonte. Todos os números, nomes e falas deste caso estão no comunicado e são atribuídos à empresa. Não encontramos reportagem independente nem medição de terceiros. Não houve visita nem entrevista: o caso foi montado apenas com fontes públicas.",
+  "transparencia": "A fonte é a própria M. Dias Branco, divulgando um projeto interno premiado, sem auditoria de terceiros. O diretório de casos apenas reproduz os números do comunicado e não é segunda fonte independente. A AgenticWay não tem relação comercial com a M. Dias Branco.",
+  "fontes": [
+    {
+      "titulo": "Inteligência artificial da M. Dias Branco conquista principal prêmio de inovação em finanças do IBEF-SP",
+      "origem": "M. Dias Branco, comunicado, 06/11/2026",
+      "url": "https://mdiasbranco.com.br/inteligencia-artificial-da-m-dias-branco-conquista-principal-premio-de-inovacao-em-financas-do-ibef-sp/"
+    },
+    {
+      "titulo": "Fazer as análises de preço, margem e mix de uma indústria de alimentos com agentes de IA e cortar de até 7 dias para cerca de 20 minutos",
+      "origem": "Casos de Agentes, 06/11/2026 (resume o comunicado)",
+      "url": "https://casosdeagentes.com.br/casos/185-fazer-as-analises-de-preco-margem-e-mix-de-uma-industria-de-alimentos-com-ag/"
+    }
+  ],
+  "imagem": {
+    "arquivo": "img/na-operacao/m-dias-branco-revenue-management-agentes-analise-ia.png",
+    "alt": "Mesa de madeira em um escritório, com um caderno aberto em branco, uma caneta e uma caneca azul; ao fundo, fora de foco, duas pessoas conversando em pé entre monitores virados de costas.",
+    "modelo": "gemini-3.1-flash-image",
+    "prompt": "A quiet commercial planning office of a food manufacturer seen from a desk in the foreground: an open blank notebook, a pen and a coffee cup on a wooden desk, in the blurred background two people seen from behind talking softly. All computer monitors are turned away from the camera, showing only their dark backs. No text, no lettering, no logos, no signage, no readable screens, no identifiable faces, no packaging. Style: realistic editorial photo, shallow depth of field, calm, not staged, not stock-photo, muted navy and warm paper tones"
+  }
+}
