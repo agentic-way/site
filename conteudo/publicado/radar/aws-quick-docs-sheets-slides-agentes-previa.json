@@ -1,0 +1,60 @@
+{
+  "id": "aws-quick-docs-sheets-slides-agentes-previa",
+  "publicado_em": "2026-11-30T10:30:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "AWS anuncia Quick Docs, Sheets e Slides, editores em que agentes alteram arquivos; prévia começa em dezembro, fora do Brasil",
+  "linha": "A Amazon apresentou três editores dentro do AWS Quick, nos quais agentes comentam e fazem alterações rastreadas. Quick Docs entra em prévia em dezembro; Sheets e Slides, em janeiro de 2027.",
+  "linhaFina": "A prévia do Quick Docs está disponível em cinco regiões da AWS, nenhuma delas no Brasil, e o acesso depende de pedido do administrador.",
+  "fontePrimaria": "AWS / Amazon",
+  "leitura": 3,
+  "resumo": [
+    "A AWS apresentou Quick Docs, Quick Sheets e Quick Slides, documentos, planilhas e apresentações feitos para pessoas e agentes trabalharem juntos.",
+    "Quick Docs terá prévia a partir de dezembro; Quick Sheets e Quick Slides, em janeiro de 2027.",
+    "A prévia do Quick Docs está nas regiões US East (N. Virginia), US West (Oregon), Europe (Ireland), Europe (London) e Asia Pacific (Sydney)."
+  ],
+  "corpo": [
+    "A AWS anunciou os três editores como parte do AWS Quick, sua plataforma de trabalho com IA, na semana da conferência re:Invent. Segundo a empresa, a arquitetura foi pensada para agentes: eles podem comentar, responder e fazer alterações rastreadas nos arquivos, e cada mudança mostra quem a fez e de onde veio a informação.",
+    "Segundo a AWS, o Quick Sheets suporta mais de 500 funções de planilha e recursos como tabelas dinâmicas. Os editores podem ligar dados de sistemas conectados ao Quick: no exemplo da empresa, quando a liderança aprova novas taxas de desconto, o Quick pode sugerir uma atualização na planilha de projeção mantida pelo financeiro.",
+    "O comunicado do Quick Docs diz que a prévia está disponível na web e no desktop nas cinco regiões citadas e que administradores precisam pedir acesso, que será liberado a partir de dezembro. A Exame, citando entrevista do vice-presidente de IA agêntica da AWS à CNBC, informa que os editores aceitarão importar e exportar arquivos do Word, Excel e PowerPoint e estarão incluídos na assinatura do Quick. O comunicado da AWS não detalha preço nem quais planos terão acesso às prévias."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · DISPONIBILIDADE",
+      "titulo": "Por ora, é um produto para acompanhar, não para contratar",
+      "texto": "Nenhuma das cinco regiões da prévia fica no Brasil, e Sheets e Slides só começam em janeiro de 2027. Uma empresa brasileira só consegue testar se a AWS aceitar o pedido do administrador."
+    },
+    {
+      "rotulo": "02 · CONTROLE",
+      "titulo": "Alteração rastreada por agente é o ponto a testar",
+      "texto": "A promessa de mostrar quem mudou o quê e de onde veio o dado é o que permite revisar o trabalho do agente. Vale pedir demonstração do histórico antes de qualquer piloto."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Os recursos descritos são do fornecedor",
+      "texto": "Tudo o que está acima vem da AWS e de entrevista de seu executivo. Não há ainda teste independente das funções nem informação de preço."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "AWS Quick now includes Quick Docs (Preview)",
+      "origem": "AWS · What's New · 29 nov 2026",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/"
+    },
+    {
+      "titulo": "AWS Quick's new AI-native productivity tools transform how work gets done",
+      "origem": "Amazon · aboutamazon.com · 30 nov 2026",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    },
+    {
+      "titulo": "Amazon lança seu próprio 'Office' com IA para editar textos, planilhas e slides",
+      "origem": "Exame · 30 nov 2026",
+      "url": "https://exame.com/inteligencia-artificial/amazon-aws-quick-docs-sheets-slides/"
+    }
+  ],
+  "ficha": [
+    {"rotulo": "Quem anunciou", "valor": "AWS (Amazon)"},
+    {"rotulo": "Prévia", "valor": "Quick Docs em dezembro de 2026; Sheets e Slides em janeiro de 2027"},
+    {"rotulo": "Regiões da prévia do Docs", "valor": "N. Virginia, Oregon, Irlanda, Londres e Sydney"},
+    {"rotulo": "Divulgação", "valor": "30 nov 2026"}
+  ]
+}
