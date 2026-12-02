@@ -1,0 +1,60 @@
+{
+  "id": "dynatrace-observabilidade-2026-brasil-95-agentes-27-decisoes",
+  "publicado_em": "2026-12-02T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Pesquisa da Dynatrace: 95% das grandes empresas brasileiras usam agentes em TI, mas só 27% acompanham como eles decidem",
+  "linha": "Recorte Brasil do State of Observability 2026 mostra adoção acima da média global (95% contra 87%) e visibilidade baixa sobre as decisões dos agentes.",
+  "linhaFina": "A Dynatrace ouviu 1.202 líderes de tecnologia de grandes empresas em 12 países em agosto de 2026. Os números são o que os entrevistados dizem das próprias empresas e vêm de uma fornecedora de monitoramento.",
+  "fontePrimaria": "Dynatrace, via Loup Brasil",
+  "leitura": 3,
+  "resumo": [
+    "95% das grandes empresas brasileiras ouvidas usam agentes de IA em observabilidade e operações de TI; a média global é 87%.",
+    "Só 27% acompanham como os agentes decidem e agem.",
+    "50% dos brasileiros querem operação totalmente autônoma em até cinco anos, e 13% já operam assim."
+  ],
+  "corpo": [
+    "A Dynatrace, fornecedora de software de monitoramento, publicou o State of Observability 2026. O levantamento ouviu 1.202 líderes de tecnologia de grandes empresas em 12 países, em agosto de 2026. O recorte do Brasil foi divulgado em 1º de dezembro pela Loup Brasil.",
+    "Segundo o recorte brasileiro, 95% usam agentes de IA em operações de TI, contra 87% na média global. Metade quer operação totalmente autônoma em até cinco anos (média global: 44%), e 13% já chegaram lá (global: 12%).",
+    "Pessoas conferem, em média, 65% das decisões tomadas com apoio da IA no Brasil (global: 66%). Na página global da pesquisa, a Dynatrace afirma que só 27% tratam hoje da visibilidade sobre como os agentes decidem e agem, e que na média dos nove recursos de observabilidade de IA medidos a execução fica 14 pontos percentuais abaixo da importância atribuída.",
+    "O custo também aparece: 82% dos brasileiros viram o gasto com computação subir por causa da IA, e 81% dizem precisar de mais visibilidade sobre esse gasto. Na média global, os números são 81% e 77%."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · REGISTRO",
+      "titulo": "Agente que age sem registro legível não pode ser auditado",
+      "texto": "A distância entre o que as empresas consideram importante e o que fazem é o dado central. Antes de ampliar a autonomia de um agente, vale exigir o registro de cada ação."
+    },
+    {
+      "rotulo": "02 · CUSTO",
+      "titulo": "A conta de computação sobe antes do resultado aparecer",
+      "texto": "Mais de 80% relatam gasto maior com IA e pedem visibilidade sobre ele. Custo por tarefa concluída é uma medida que a empresa média pode cobrar do fornecedor."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem publica vende observabilidade",
+      "texto": "A Dynatrace vende o tipo de software que a pesquisa conclui ser necessário. Os números podem estar corretos e ainda assim favorecer quem os divulgou. O público é de grandes empresas, não de médias."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem já usa agentes em TI ou atendimento, o mínimo indicado pelos números é registrar o que cada agente fez, com data e hora, e acompanhar o custo mensal junto com o resultado."
+  ],
+  "fontes": [
+    {
+      "titulo": "Agentes de IA: 95% das empresas usam, 27% veem como decidem",
+      "origem": "Loup Brasil · matéria · 1 dez 2026 (recorte Brasil)",
+      "url": "https://loupbr.com/agentes-de-ia-95-por-cento-empresas-27-por-cento-decisoes/"
+    },
+    {
+      "titulo": "State of Observability 2026: key insights",
+      "origem": "Dynatrace · blog · dados globais",
+      "url": "https://www.dynatrace.com/news/blog/state-of-observability-report-2026-key-insights/"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem mediu", "valor": "Dynatrace" },
+    { "rotulo": "Amostra", "valor": "1.202 líderes de tecnologia, grandes empresas, 12 países" },
+    { "rotulo": "Campo", "valor": "agosto de 2026" },
+    { "rotulo": "Divulgação", "valor": "1 dez 2026 (recorte Brasil)" },
+    { "rotulo": "Limite", "valor": "números do recorte Brasil vêm da matéria da Loup; o relatório completo não foi lido" }
+  ]
+}
