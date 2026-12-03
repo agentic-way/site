@@ -1,0 +1,59 @@
+{
+  "id": "aws-ai-cost-governance-bedrock-gateway-limites-gasto",
+  "publicado_em": "2026-12-03T07:20:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "AWS lança painel gratuito de gasto com IA e, em prévia fechada, o Bedrock Gateway com limite em dólar por usuário",
+  "linha": "O painel de custo de IA cobre Bedrock, AWS Quick e Kiro e vale para todas as regiões comerciais. O Bedrock Gateway, que barra gasto por usuário ou grupo, só está disponível para clientes selecionados.",
+  "linhaFina": "Segundo a AWS, o bloqueio automático de novo gasto existe apenas para o Bedrock e no nível da conta. O limite por usuário e grupo está em prévia.",
+  "fontePrimaria": "AWS",
+  "leitura": 3,
+  "resumo": [
+    "A AWS anunciou em 1º de dezembro o AI cost governance no Billing and Cost Management: painel e orçamentos de gasto com IA em Amazon Bedrock, AWS Quick e Kiro, sem custo adicional.",
+    "O recurso está disponível em todas as regiões comerciais da AWS, exceto GovCloud (EUA) e China. No lançamento, bloquear novo gasto só funciona para o Bedrock, no nível da conta.",
+    "O Amazon Bedrock Gateway, em prévia para clientes selecionados, define limites diários, semanais ou mensais em dólar por usuário, grupo ou função de acesso e registra cada pedido com quem chamou, modelo e custo."
+  ],
+  "corpo": [
+    "No anúncio do AI cost governance, a AWS afirma que cargas de trabalho de IA crescem de forma mais rápida e menos previsível que as de nuvem tradicional, e que um único pedido pode se desdobrar em muitas chamadas a modelos. O painel mostra o gasto por conta, região, serviço, modelo e identidade IAM, com acompanhamento por usuário e grupo do IAM Identity Center, segundo a AWS, em poucos minutos após o uso.",
+    "Os orçamentos de IA podem ser diários, semanais ou mensais, para toda a organização ou para contas selecionadas, com alertas nos limites escolhidos. O orçamento por usuário e grupo está em prévia. A AWS informa que, no lançamento, a opção de bloquear novo gasto só existe para o Bedrock e no nível da conta; para os demais serviços, o recurso alerta.",
+    "O Amazon Bedrock Gateway é outra peça: o cliente conecta o provedor de identidade (como Okta ou Microsoft Entra ID) ou o IAM, e aponta aplicações e ferramentas para o gateway. Ele associa cada pedido a quem o enviou, controla quais modelos cada usuário e grupo pode usar, aplica limites em dólar e permite definir modelos de reserva. Cada pedido é gravado em um bucket S3 do cliente. A AWS diz que está disponível em prévia para clientes selecionados, com inscrição pela página do produto.",
+    "Junto com o gateway, a AWS apresentou o roteamento inteligente, que envia tarefas complexas a modelos de ponta e as simples a modelos mais baratos. A AWS afirma que os primeiros resultados mostram qualidade comparável com custo de inferência 40% a 50% menor do que usar sempre o modelo mais capaz da família. O número é da própria AWS; a nota não encontrou teste independente."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · TETO",
+      "titulo": "Gasto de agente passa a poder ter teto, mas só em parte",
+      "texto": "O bloqueio automático existe apenas para o Bedrock e por conta. Para Quick e Kiro, o painel avisa, mas não impede. Quem usa esses serviços ainda depende de alguém ler o alerta."
+    },
+    {
+      "rotulo": "02 · ACESSO",
+      "titulo": "O painel já pode ser usado; o gateway ainda não",
+      "texto": "O AI cost governance vale para as regiões comerciais, o que inclui, em princípio, quem opera em São Paulo. O Bedrock Gateway exige entrar numa prévia fechada, sem preço divulgado nas páginas consultadas."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A economia de 40% a 50% é estimativa de quem vende o serviço",
+      "texto": "O número vem do anúncio da AWS e descreve resultados iniciais. Antes de contar com ele, a empresa pode rodar o roteador em modo sombra, que a própria AWS oferece para mostrar escolhas e economia projetada sem trocar o tráfego."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem já paga Bedrock, Quick ou Kiro, vale ativar o painel de gasto e definir um orçamento com alerta por conta, e registrar quem é o responsável por receber esse alerta. Sobre o gateway, o passo possível hoje é pedir inscrição na prévia e comparar o que ele exige de identidade (Okta, Entra ID ou IAM) com o que a empresa já tem."
+  ],
+  "fontes": [
+    {
+      "titulo": "AWS announces AI cost governance in AWS Billing and Cost Management",
+      "origem": "AWS · What's New · 1 dez 2026",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/"
+    },
+    {
+      "titulo": "Amazon Bedrock Gateway and smart routing are now available in gated preview",
+      "origem": "AWS · What's New · 1 dez 2026",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Divulgação", "valor": "1 dez 2026" },
+    { "rotulo": "Painel e orçamentos", "valor": "sem custo adicional; todas as regiões comerciais, exceto GovCloud (EUA) e China" },
+    { "rotulo": "Bedrock Gateway", "valor": "prévia para clientes selecionados" },
+    { "rotulo": "Economia de 40% a 50%", "valor": "afirmada pela AWS, resultados iniciais" }
+  ]
+}
