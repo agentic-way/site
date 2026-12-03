@@ -1,0 +1,66 @@
+{
+  "id": "meta-de-agentes-errada-meta-e-saida-para-humano",
+  "publicado_em": "2026-12-04T07:00:00-03:00",
+  "tema": "OPERAÇÃO",
+  "titulo": "No atendimento, a meta não é ter mais agentes que pessoas. É medir quando o cliente chega a uma pessoa.",
+  "linhaFina": "79% dos líderes brasileiros esperam mais agentes de IA que atendentes em até dois anos; 90% dos consumidores querem uma pessoa disponível. E a falha mais comum com IA no atendimento é não passar o cliente para um humano.",
+  "frase": "A empresa que vai ter mais agentes que atendentes precisa antes saber medir se o cliente que precisa de uma pessoa chega a ela.",
+  "leitura": 5,
+  "tese": [
+    "A meta que as empresas declaram, mais agentes que pessoas no atendimento, mede o tamanho da automação. Não mede se o cliente que precisa de uma pessoa chega a ela.",
+    "Na pesquisa da Metrigy, a falha mais comum com IA no atendimento é não escalar para um humano quando deveria. Os resultados que as empresas divulgam, como horas economizadas, não dizem nada sobre esse caso.",
+    "Antes de ampliar o agente, a empresa média deve medir três coisas: quantas conversas pedem uma pessoa, quanto o cliente espera por ela e quantas vezes o agente deveria ter passado a conversa e não passou."
+  ],
+  "p1": "No Zendesk CX Trends 2027, 79% dos líderes empresariais ouvidos no Brasil esperam ter mais agentes de IA do que atendentes humanos em até dois anos. Na média dos dez países, são 74%. A própria pesquisa avisa que é uma expectativa declarada, não uma projeção de demissões.",
+  "p2": "Na mesma pesquisa, 90% dos consumidores brasileiros dizem que é importante ter uma pessoa disponível quando necessário, e 85% preferem esperar por uma solução a receber uma resposta imediata que não resolva. Os dois números convivem sem conflito aparente. O que me interessa é o que acontece no ponto em que eles se encontram: a conversa em que o agente não resolve.",
+  "h1": "A falha mais comum é o agente não passar a conversa",
+  "p3": "A Metrigy ouviu 428 organizações em um estudo global sobre garantia de qualidade da IA em contact centers. Quase 45% têm um incidente com IA ao menos uma vez por mês, e só 8,3% dizem nunca ter tido um, até onde sabem. O incidente mais comum, citado por 45,2%, é a IA não escalar para um humano quando deveria.",
+  "p4": "Os incidentes chegam ao cliente e ao caixa: 34,4% registraram reclamações de clientes, 24,3% tiveram escalações a executivos e 22,0% sofreram perda financeira. Só 7,9% revisam toda interação da IA, e perto de 37% apontam a visibilidade sobre o que a IA faz como a maior lacuna. Se a falha mais comum é a que ninguém vê, o número de conversas resolvidas pelo agente esconde justamente o que mais custa.",
+  "destaque": "Uma conversa que o agente deveria ter passado e não passou não aparece na taxa de resolução. Aparece na reclamação, e só depois.",
+  "h2": "Os casos divulgados medem o que o agente tirou da fila, não o que ficou presa nela",
+  "p5": "Os resultados que as empresas apresentam costumam ser de volume. O Mobile Time relatou, a partir do Mobimeeting Finance + ID, que a solução da Elife economizou 12,2 mil horas de trabalho humano no atendimento do BMG em redes sociais entre setembro de 2025 e outubro de 2026, e que o envio de respostas manuais por mês caiu quase 70%. O CSAT médio do ano, segundo a analista do banco, foi de 92%.",
+  "p6": "O caso do BMG é um desenho que faz sentido: quando a demanda não é resolvida, o agente encaminha para um especialista, e a analista informou que o tempo médio de resposta humana caiu de uma hora para 24 minutos. Mas são números do banco e do fornecedor, sem método divulgado. Não se sabe quantas conversas pediram uma pessoa, quantas esperaram mais de 24 minutos nem quantas deveriam ter sido encaminhadas e não foram. É o dado que a Metrigy mostra ser o ponto mais frágil, e é o que falta na vitrine.",
+  "h3": "Quem escala quando a confiança é baixa colhe mais",
+  "p7": "A Metrigy separou as organizações que dizem obter os melhores resultados com IA das demais. As melhores têm quase três vezes mais probabilidade de escalar para um humano quando a confiança da IA é baixa (35,5% contra 13,0%) e 1,5 vez mais probabilidade de exigir aprovação antes de ações de alto risco, como um reembolso (60,5% contra 40,2%). Entre as organizações que tiveram incidentes, 24,3% viram uma ação não autorizada da IA, como reembolso ou desconto. A leitura da Metrigy é de correlação: não prova que escalar cause o resultado, mas mostra onde as empresas bem avaliadas põem o esforço.",
+  "contra": "Os dois estudos vêm de quem vende a solução. A Zendesk vende software de atendimento com agentes autônomos, e a meta de mais agentes que pessoas serve ao produto dela; a Metrigy vende relatórios e consultoria sobre garantia de qualidade da IA, e o comunicado é a vitrine de um relatório pago, cujo método completo eu não li. A Metrigy é global, não brasileira, e a pergunta é sobre incidentes que a organização conhece, o que pode subestimar ou superestimar o problema. Também é possível que a minha tese seja estreita: uma empresa com atendimento simples e repetitivo pode ter pouquíssimas conversas que exijam uma pessoa, e nesse caso a taxa de resolução já diz quase tudo. E o caso do BMG sugere que, bem desenhado, o encaminhamento funciona sem que a empresa precise de mais métrica do que já tem. Se o cliente que o agente deixa de resolver chega rápido a um especialista e reclama menos, o argumento perde força no caso dela.",
+  "fechamento": "Antes de aprovar a próxima expansão do agente de atendimento, eu pediria ao fornecedor e à própria equipe três números do último mês: quantas conversas terminaram numa pessoa, quanto o cliente esperou até ela e quantas conversas revisadas por amostra deveriam ter sido encaminhadas e não foram. Sem esses três, a taxa de resolução e as horas economizadas dizem quanto o agente fez, não se o cliente foi bem atendido.",
+  "pontos": [
+    {
+      "rotulo": "01 · PEDIDO DE PESSOA",
+      "titulo": "Quantas conversas pedem uma pessoa",
+      "texto": "Conte as conversas em que o cliente pediu um humano ou o agente encaminhou. Se o número é zero, o canal está escondido ou o registro está errado."
+    },
+    {
+      "rotulo": "02 · ESPERA",
+      "titulo": "Quanto o cliente espera até a pessoa",
+      "texto": "Meça o tempo entre o pedido e a primeira resposta humana, não só o tempo de resposta do agente. Esse é o tempo que o cliente sente."
+    },
+    {
+      "rotulo": "03 · AMOSTRA",
+      "titulo": "O que o agente deveria ter passado",
+      "texto": "Revise uma amostra semanal de conversas encerradas pelo agente e conte as que deveriam ter ido a uma pessoa. É a falha que a Metrigy aponta como mais comum e que a taxa de resolução não mostra."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "79% dos líderes no Brasil esperam mais agentes de IA que humanos no atendimento",
+      "origem": "Exame · pesquisa Zendesk CX Trends 2027 · 27 nov 2026",
+      "url": "https://exame.com/tecnologia/zendesk-agentes-ia-atendimento-brasil/"
+    },
+    {
+      "titulo": "Press Release – AI Incidents Happen Regularly in the Contact Center as Companies Are Limited in Seeing What Their AI Is Doing, Finds Metrigy Research Study",
+      "origem": "Metrigy · comunicado, n=428 · 27 nov 2026",
+      "url": "https://www.metrigy.com/press-release-ai-incidents-happen-regularly-in-the-contact-center-as-companies-are-limited-in-seeing-what-their-ai-is-doing-finds-metrigy-research-study/"
+    },
+    {
+      "titulo": "Inteligência artificial da Elife reduz mais de 12 mil horas de trabalho humano no BMG",
+      "origem": "Mobile Time · 26 nov 2026",
+      "url": "https://www.mobiletime.com.br/noticias/26/11/2026/elife-ia-reduz-bmg/"
+    }
+  ],
+  "baseadoEm": [
+    "zendesk-cx-trends-2027-79-brasil-mais-agentes-que-humanos",
+    "metrigy-incidentes-ia-contact-center-45-mensal",
+    "bmg-elife-agente-redes-sociais-12-mil-horas"
+  ]
+}
