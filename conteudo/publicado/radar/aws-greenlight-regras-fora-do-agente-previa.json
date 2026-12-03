@@ -1,0 +1,49 @@
+{
+  "id": "aws-greenlight-regras-fora-do-agente-previa",
+  "publicado_em": "2026-12-03T07:20:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "AWS lança o Greenlight em prévia: regras verificadas fora do agente, mas sem a região de São Paulo",
+  "linha": "O serviço transforma regras da empresa em checagens determinísticas aplicadas antes de cada ação do agente. Está em prévia em sete regiões, e a lista não inclui o Brasil.",
+  "linhaFina": "A AWS diz que o Greenlight permite, por exemplo, que um agente de atendimento emita reembolsos depois de cumprir as verificações exigidas.",
+  "fontePrimaria": "AWS",
+  "leitura": 3,
+  "resumo": [
+    "A AWS anunciou em 1º de dezembro a prévia do AWS Greenlight, serviço de raciocínio automatizado para manter agentes dentro de limites e da tarefa.",
+    "As regras aprovadas são aplicadas fora do agente, com checagens determinísticas a cada ação antes de ela ser executada.",
+    "A prévia está disponível em sete regiões: N. Virgínia, Ohio, Oregon, Frankfurt, Irlanda, Estocolmo e Sydney."
+  ],
+  "corpo": [
+    "Segundo a AWS, as regras de que um agente precisa estão espalhadas entre regulações, procedimentos e o conhecimento de especialistas. O Greenlight as redige para revisão, deduz a partir dos registros (traces) do agente as que ninguém escreveu e inicia cada agente numa configuração segura, apenas com as ferramentas e o acesso de rede aprovados.",
+    "A AWS afirma usar raciocínio automatizado há mais de uma década para provar o funcionamento de IAM e VPC, e diz que o Greenlight aplica a mesma técnica para achar lacunas e conflitos nas regras, inclusive combinações de acesso que poderiam levar a uma ação não pretendida. As regras aprovadas são aplicadas fora do agente, com verificações determinísticas antes de cada ação. Conforme o agente ganha ferramentas e dados, o serviço propõe regras atualizadas a partir dos registros mais recentes.",
+    "O Greenlight está em prévia como power do Kiro e plugin do Claude Code e do Codex, e publica as políticas no Amazon Bedrock AgentCore Gateway e no Strands Box. O comunicado não traz preço. A lista de regiões da prévia é N. Virgínia, Ohio, Oregon, Frankfurt, Irlanda, Estocolmo e Sydney."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CONTROLE",
+      "titulo": "A regra sai do prompt e vai para uma checagem externa",
+      "texto": "Regra escrita só na instrução do agente depende de ele obedecer. A proposta do Greenlight é que a verificação aconteça fora dele, o que é uma resposta ao problema de agentes que tomam ação errada. Se funciona como descrito, só a prévia dirá."
+    },
+    {
+      "rotulo": "02 · BRASIL",
+      "titulo": "Quem opera em São Paulo ainda não tem como testar",
+      "texto": "A região de São Paulo não consta da lista da prévia, e o comunicado não traz preço. Para empresa média brasileira, a consequência hoje é de acompanhamento, não de adoção."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Todas as afirmações vêm de quem vende o serviço",
+      "texto": "A descrição de como o Greenlight funciona é da AWS. A nota não encontrou avaliação independente do serviço."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "AWS Greenlight (Preview)",
+      "origem": "AWS · What's New · 1 dez 2026",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Divulgação", "valor": "1 dez 2026" },
+    { "rotulo": "Situação", "valor": "prévia" },
+    { "rotulo": "Regiões da prévia", "valor": "N. Virgínia, Ohio, Oregon, Frankfurt, Irlanda, Estocolmo e Sydney" }
+  ]
+}
