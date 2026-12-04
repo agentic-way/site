@@ -1,0 +1,54 @@
+{
+  "id": "ey-agentes-41-decisoes-6-cadeia-de-controle",
+  "publicado_em": "2026-12-04T07:12:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "EY: 41% das empresas deixam agentes tomar ou aprovar decisões relevantes, e só 6% conseguem monitorar, detectar e reverter erros",
+  "linha": "Pesquisa da EY com a Oxford Economics ouviu 1.754 executivos de empresas que já usam agentes: 99% relataram ao menos um erro ou quase erro em 12 meses.",
+  "linhaFina": "O levantamento ouviu líderes de 25 países, em organizações com receita ou orçamento de pelo menos US$ 250 milhões. Os resultados são autodeclarados e não ponderados.",
+  "fontePrimaria": "EY / Oxford Economics",
+  "leitura": 3,
+  "resumo": [
+    "41% dos respondentes dizem que suas organizações permitem que agentes tomem ou aprovem decisões de negócio relevantes; 21% permitem iniciar transações financeiras e 19%, assinar contratos.",
+    "99% relatam ao menos um problema ou quase erro com agentes nos últimos 12 meses, e 53% relatam um com impacto potencial, como exposição de dados.",
+    "65% dizem que conseguem interromper um agente ou revogar o acesso de imediato, mas só 6% têm o que a EY chama de cadeia de controle: monitoramento, detecção e recuperação conectados."
+  ],
+  "corpo": [
+    "A EY divulgou em 3 de dezembro o estudo \"The agentic AI paradox: control isn't a brake, it's an accelerator\". A pesquisa online anônima foi feita pela EY e pela Oxford Economics com 1.754 líderes seniores (1.606 executivos de nível C e 148 autoridades do governo) de organizações que já usam agentes, em 17 setores e 25 países: 48% na Europa, 29% na Ásia-Pacífico, 17% nas Américas e 6% no Oriente Médio.",
+    "Os respondentes são de organizações com receita ou orçamento anual de pelo menos US$ 250 milhões (US$ 1 bilhão em mercados maiores, como EUA, Reino Unido, Alemanha e Japão). A própria EY informa que os resultados são autodeclarados e não ponderados, e que as comparações entre grupos são associações, não prova de causa.",
+    "Sobre autonomia: 29% confiariam num agente para tarefas internas de baixo risco, com pessoas envolvidas só por exceção. Para transações financeiras, documentos regulatórios e contratos, o índice cai para 5% a 7%. Entre quem já usa agentes para iniciar transações financeiras, 94% aceitariam que o agente agisse sem aprovação prévia, com revisão humana depois ou só por exceção.",
+    "Sobre erros: entre os que relataram uma ação incorreta de agente no ano, 37% disseram que ao menos uma teve efeito e exigiu correção. Um terço de todos os respondentes (33%) relatou que um agente acessou, ou tentou acessar, dados, ferramentas ou sistemas fora do escopo pretendido; a conta inclui tentativas bloqueadas."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · AUTONOMIA",
+      "titulo": "Quem já delega decisão costuma confiar menos do que pratica",
+      "texto": "Mais organizações usam agentes em decisões, transações e contratos do que aceitariam deixá-los agir sem ninguém no circuito. Vale conferir, na própria empresa, onde a prática está à frente da política."
+    },
+    {
+      "rotulo": "02 · CONTROLE",
+      "titulo": "Poder desligar o agente é só parte do que a EY mede",
+      "texto": "A pesquisa separa a capacidade de interromper (65%) da cadeia completa de monitorar, detectar comportamento fora do esperado e recuperar (6%). A pergunta útil para a operação é quem percebe o erro e em quanto tempo."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem publica vende serviço de confiança em IA",
+      "texto": "A EY presta consultoria e garantia (assurance) e conclui que controle acelera resultado. A amostra é de empresas grandes e majoritariamente de fora do Brasil; empresa média brasileira deve ler os números como referência, não como retrato."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem já tem agentes em produção, os números sugerem checar três coisas: se há registro de cada ação do agente, se alguém recebe alerta de comportamento fora do padrão (repetição, consumo de recursos, acesso a sistema não previsto) e se existe um caminho testado para desfazer o que ele fez."
+  ],
+  "fontes": [
+    {
+      "titulo": "The agentic AI paradox: control isn't a brake, it's an accelerator",
+      "origem": "EY · estudo e metodologia · 3 dez 2026",
+      "url": "https://www.ey.com/en_gl/insights/ai/the-agentic-ai-paradox-control-isnt-a-brake-its-an-accelerator"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem mediu", "valor": "EY, com a Oxford Economics" },
+    { "rotulo": "Amostra", "valor": "1.754 líderes seniores em 25 países, de organizações que já usam agentes" },
+    { "rotulo": "Perfil", "valor": "Receita ou orçamento de ao menos US$ 250 milhões; resultados autodeclarados e não ponderados" },
+    { "rotulo": "Divulgação", "valor": "3 dez 2026" }
+  ]
+}
