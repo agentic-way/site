@@ -1,0 +1,52 @@
+{
+  "id": "salesforce-agent-identity-memory-disponibilidade",
+  "publicado_em": "2026-12-04T07:14:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Salesforce lança identidade própria e memória compartilhada para agentes; identidade chega em 8 de dezembro",
+  "linha": "Hoje muitos agentes usam o mesmo login do funcionário. Com o Agent Identity, o administrador define o que cada agente pode acessar e separa as ações dele das da pessoa.",
+  "linhaFina": "O Agent Memory já está disponível e funciona com agentes de terceiros, como Claude, ChatGPT, Copilot e Gemini. Os números de desempenho são testes internos da Salesforce.",
+  "fontePrimaria": "Salesforce",
+  "leitura": 3,
+  "resumo": [
+    "A Salesforce anunciou em 3 de dezembro o Agent Identity, que dá a cada agente uma identidade própria com acesso delimitado (Scoped Access), e o Agent Memory, memória compartilhada e governada entre agentes.",
+    "Agent Memory, Intelligent Context, Salesforce Catalog e Context Assembly estão disponíveis desde já. Agent Identity e Scoped Access, para agentes de terceiros que atuam em nome de um funcionário, ficam disponíveis em 8 de dezembro; a versão para agentes que atuam em nome da organização está prevista para o início de 2027.",
+    "Em testes internos, a Salesforce diz que o Agent Memory elevou em 32% o sucesso das tarefas e em 22% a economia de custos."
+  ],
+  "corpo": [
+    "Segundo o comunicado, hoje muitos agentes operam com o mesmo login do funcionário que representam, o que dificulta distinguir ações humanas de ações de agentes e gerir segurança e acesso de forma independente. Com o Agent Identity, administradores podem dar identidades distintas aos agentes, definir o que cada um pode acessar e fazer e distinguir suas ações das dos funcionários. A empresa afirma que o agente que atua em nome de um funcionário nunca excede as permissões dessa pessoa.",
+    "O Agent Memory, construído sobre o Data 360, acrescenta um grafo de conhecimento e uma memória compartilhada e governada, que registra fatos, preferências e aprendizados à medida que os agentes trabalham, e os disponibiliza a outros agentes conforme as permissões. A Salesforce diz que o recurso funciona com agentes próprios, personalizados e de parceiros, por APIs, SDKs e MCP, e conecta-se a dados em Snowflake, Databricks, AWS e Microsoft sem cópia.",
+    "A empresa cita mais de 100 clientes em adoção antecipada. No uso interno, diz que o Agent Memory serve o histórico de conversas do Agentforce Coworker, com cerca de 80.000 conversas e 36.000 usuários ativos por mês desde setembro. O comunicado traz a ressalva de que preço, pacote e disponibilidade podem variar por região, e não informa preços nem disponibilidade específica para o Brasil."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · AUDITORIA",
+      "titulo": "Separar o que o agente fez do que a pessoa fez muda o registro de auditoria",
+      "texto": "Com identidade própria, o log passa a mostrar qual ação veio de agente. Quem usa Salesforce deve perguntar ao fornecedor como isso aparece nos relatórios e quando chega à sua edição."
+    },
+    {
+      "rotulo": "02 · ACESSO",
+      "titulo": "O problema que a Salesforce descreve existe fora dela",
+      "texto": "Agentes rodando com o login de um funcionário herdam todo o acesso dele. A mesma pergunta vale para qualquer ERP ou CRM ligado a um assistente."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Os ganhos citados são medição da própria Salesforce",
+      "texto": "Os 32% e 22% vêm de testes internos, sem descrição de método. A Salesforce vende a plataforma onde esses recursos rodam."
+    }
+  ],
+  "oQueFazer": [
+    "Para empresas que usam Salesforce, vale pedir ao parceiro ou ao gerente de conta a data e a edição em que o Agent Identity estará disponível no contrato, e levantar quais agentes hoje usam login de pessoa."
+  ],
+  "fontes": [
+    {
+      "titulo": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+      "origem": "Salesforce · comunicado · 3 dez 2026",
+      "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem anunciou", "valor": "Salesforce" },
+    { "rotulo": "Disponibilidade", "valor": "Agent Memory: agora. Agent Identity (agentes em nome de um funcionário): 8 dez 2026. Em nome da organização: início de 2027" },
+    { "rotulo": "Divulgação", "valor": "3 dez 2026" }
+  ]
+}
