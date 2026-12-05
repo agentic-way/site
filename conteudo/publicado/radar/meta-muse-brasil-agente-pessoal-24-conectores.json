@@ -1,0 +1,71 @@
+{
+  "id": "meta-muse-brasil-agente-pessoal-24-conectores",
+  "publicado_em": "2026-12-05T07:10:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Meta lança no Brasil o Muse, agente pessoal que compra e reserva pelo WhatsApp, com mais de 20 parceiros",
+  "linha": "O Muse chega em português, no WhatsApp e em aplicativo próprio, com conectores de Magalu, Shopee, VTEX, Carrefour, Decolar e outras marcas. Os recursos dos conectores sairão aos poucos.",
+  "linhaFina": "Segundo a Meta, o agente é voltado ao consumidor e pede aprovação antes de ações sensíveis, como enviar e-mail ou fazer uma compra. Para quem vende, ele vira um canal novo.",
+  "fontePrimaria": "Meta",
+  "leitura": 3,
+  "resumo": [
+    "A Meta lançou o Muse no Brasil em 3 de dezembro, em português, no iOS, no Android, em muse.ai e pelo WhatsApp.",
+    "O agente chega com mais de 20 parceiros, entre eles Magalu, Shopee, VTEX, Renner, Carrefour, Rappi, Decolar, Localiza e RD Saúde, com recursos liberados gradualmente.",
+    "Segundo a Meta, o Muse pede aprovação antes de ações sensíveis, como enviar e-mail ou fazer uma compra, e guarda credenciais numa máquina virtual própria, sem expô-las ao agente."
+  ],
+  "corpo": [
+    "A Meta anunciou em 3 de dezembro que o Muse, seu agente pessoal de IA, está disponível no Brasil, um dos primeiros países a recebê-lo. O uso é em português, em aplicativos para iOS e Android, em muse.ai e em conversa pelo WhatsApp, para maiores de 18 anos. A empresa diz que o uso é gratuito para a maioria das necessidades do dia a dia, com planos de assinatura para quem quer fazer mais.",
+    "O Muse vai além de responder perguntas: segundo a Meta, ele pode abrir um navegador, preencher formulários, negociar e continuar trabalhando em tarefas longas depois que a pessoa fecha o aplicativo, voltando a falar com ela quando algo muda ou quando precisa de aprovação.",
+    "O lançamento vem com mais de 20 parceiros. Na lista da Meta estão Magalu, Shopee, VTEX, Gocase, Lojas Renner, Grupo Boticário, Natura/Avon, Grupo Soma, Arezzo&Co, Riachuelo, Ticketmaster, Carrefour (com Atacadão e Sam's Club), Rappi, Decolar, CVC, Localiza, Kavak, Movida, RD Saúde, Wellhub, Cogna e Cinépolis. A Meta descreve a VTEX como a plataforma por trás de lojas como C&A, Asics, Pague Menos, Whirlpool e Electrolux. O que cada conector faz varia: em vários casos, o texto da Meta fala em buscar e comparar produtos, e a decisão final fica com a pessoa. A empresa afirma que os recursos dos conectores serão disponibilizados gradualmente e que algumas experiências virão depois do lançamento.",
+    "Sobre segurança, a Meta diz que o Muse roda numa máquina virtual dedicada na nuvem (Muse Secure VM), que armazena os dados e as credenciais dos serviços conectados sem expor senhas e formas de pagamento ao agente, e que ele pede aprovação antes de ações sensíveis. Essas são descrições da própria empresa; a fonte não traz teste independente."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CANAL",
+      "titulo": "Quem vende online passa a ter um intermediário que não é o seu site",
+      "texto": "Se o cliente pedir ao agente que compare preços, o catálogo e o preço de cada loja ficam expostos a essa comparação. Vale conferir se o catálogo está completo e atualizado nas plataformas que já alimentam os conectores, como a VTEX."
+    },
+    {
+      "rotulo": "02 · WHATSAPP",
+      "titulo": "O mesmo aplicativo agora atende cliente e agente do cliente",
+      "texto": "Empresas que usam o WhatsApp para vender e atender podem passar a receber pedidos que partem de um agente, não de uma pessoa digitando. A nota não traz regra da Meta sobre isso; é um ponto a acompanhar."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "As garantias de segurança são as da Meta",
+      "texto": "A empresa descreve aprovação antes de compra e credenciais isoladas, mas ainda não há avaliação de terceiros. O produto é voltado ao consumidor, não à operação interna de uma empresa."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem tem loja virtual ou vende pelo WhatsApp, o passo imediato é perguntar à plataforma de comércio e ao provedor de atendimento se já há conector com o Muse e o que ele expõe: catálogo, preço, estoque, status de pedido."
+  ],
+  "fontes": [
+    {
+      "titulo": "Muse, o agente pessoal de IA da Meta, chega ao Brasil",
+      "origem": "Meta · newsroom · 3 dez 2026",
+      "url": "https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/"
+    },
+    {
+      "titulo": "Muse chega ao Brasil conectado às marcas que fazem parte do dia a dia dos brasileiros",
+      "origem": "Meta · newsroom · 3 dez 2026",
+      "url": "https://about.fb.com/br/news/2026/12/muse-chega-ao-brasil-conectado-as-marcas-que-fazem-parte-do-dia-a-dia-dos-brasileiros/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem anunciou",
+      "valor": "Meta"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "3 dez 2026"
+    },
+    {
+      "rotulo": "Disponibilidade",
+      "valor": "Brasil, em português; iOS, Android, muse.ai e WhatsApp; maiores de 18 anos"
+    },
+    {
+      "rotulo": "Conectores",
+      "valor": "mais de 20 parceiros; recursos liberados gradualmente"
+    }
+  ]
+}
