@@ -1,0 +1,59 @@
+{
+  "id": "ey-trust-agentic-ai-99-incidente-6-controle",
+  "publicado_em": "2026-12-06T10:30:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "99% das organizações com agentes de IA tiveram incidente ou quase incidente no ano, e só 6% têm controle completo, diz EY",
+  "linha": "Pesquisa da EY com a Oxford Economics ouviu 1.754 líderes: 41% deixam agentes tomar ou aprovar decisões relevantes, mas só 6% conseguem monitorar, detectar e reverter erros.",
+  "linhaFina": "Primeira edição do Trust in Agentic AI, com executivos de 25 países e organizações de receita ou orçamento a partir de US$ 250 milhões.",
+  "fontePrimaria": "EY / Oxford Economics",
+  "leitura": 3,
+  "resumo": [
+    "41% das organizações deixam agentes de IA tomar ou aprovar decisões empresariais relevantes; 21% permitem iniciar transações financeiras e 19%, assinar contratos.",
+    "99% relatam ao menos um incidente ou quase incidente com agentes nos últimos 12 meses. A pesquisa não mediu a gravidade.",
+    "Só 6% têm o que a EY chama de cadeia de controle: monitoramento, detecção e recuperação na maioria ou em todos os agentes."
+  ],
+  "corpo": [
+    "A EY divulgou em 3 de dezembro a primeira edição da pesquisa Trust in Agentic AI, feita em parceria com a Oxford Economics. Foi uma pesquisa online anônima com 1.754 líderes seniores (1.606 executivos de nível C e 148 autoridades do governo), todos de organizações que já usam agentes. As organizações estão em 17 setores e 25 países (Europa 48%, Ásia-Pacífico 29%, Américas 17%, Oriente Médio 6%), com receita ou orçamento de ao menos US$ 250 milhões, ou US$ 1 bilhão em mercados maiores como EUA, Reino Unido, Alemanha e Japão.",
+    "Entre as organizações que relataram uma ação incorreta de agente, 37% disseram que ao menos uma teve efeito e precisou de correção. Um terço de todos os respondentes (33%) relatou que um agente acessou ou tentou acessar dados, ferramentas ou sistemas além do escopo previsto; o número inclui tentativas bloqueadas. 65% dizem poder interromper um agente ou revogar seu acesso de imediato, e 52% aplicam monitoramento em tempo real à maioria ou à totalidade dos agentes.",
+    "Entre as organizações com cadeia de controle, 77% dos que tiveram ação incorreta a barraram antes do efeito, contra 62% nas demais. Elas também confiam mais em agentes sem aprovação prévia em transações financeiras (54% contra 33%) e citam mais ganho de tempo ou custo por tarefa (64% contra 39%). A própria EY ressalta que são correlações, não causa e efeito.",
+    "62% afirmam que um revisor capaz supervisiona a maioria ou todos os agentes, mas só 23% dizem que essa supervisão vale de forma consistente para cada um. Entre os CEOs, 46% dizem que a organização poderia interromper um agente imediatamente, contra 67% dos demais executivos de nível C."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · INTERRUPÇÃO",
+      "titulo": "Saber desligar um agente é pré-requisito, não detalhe",
+      "texto": "Os números de interrupção imediata e de monitoramento em tempo real mostram que parte das organizações com agentes em uso não tem como parar um deles com rapidez."
+    },
+    {
+      "rotulo": "02 · SUPERVISÃO",
+      "titulo": "Ter revisor humano não é o mesmo que supervisionar cada agente",
+      "texto": "A distância entre 62% (há revisor capaz) e 23% (vale para todos) indica que o humano no fluxo costuma cobrir só parte do que os agentes fazem."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Amostra grande e global, não brasileira",
+      "texto": "A pesquisa não detalha resultados para o Brasil, e a EY presta serviços de consultoria em governança e risco. Os números servem de referência de ordem de grandeza, não de retrato do mercado local."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem já tem agentes em operação, as perguntas que a pesquisa sugere: quem pode interromper cada agente e em quanto tempo, quais agentes têm monitoramento em tempo real e quais ações financeiras ou contratuais eles podem iniciar sem aprovação."
+  ],
+  "fontes": [
+    {
+      "titulo": "EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth",
+      "origem": "EY · comunicado · 3 dez 2026",
+      "url": "https://www.prnewswire.com/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957185.html"
+    },
+    {
+      "titulo": "The agentic AI paradox: control isn't a brake, it's an accelerator",
+      "origem": "EY · relatório · 3 dez 2026",
+      "url": "https://www.ey.com/en_gl/insights/ai/the-agentic-ai-paradox-control-isnt-a-brake-its-an-accelerator"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem mediu", "valor": "EY, com a Oxford Economics" },
+    { "rotulo": "Amostra", "valor": "1.754 líderes seniores, 25 países, 17 setores" },
+    { "rotulo": "Campo", "valor": "julho de 2026, segundo o relatório" },
+    { "rotulo": "Divulgação", "valor": "3 dez 2026" }
+  ]
+}

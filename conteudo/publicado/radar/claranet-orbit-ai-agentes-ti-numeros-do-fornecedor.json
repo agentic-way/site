@@ -1,0 +1,53 @@
+{
+  "id": "claranet-orbit-ai-agentes-ti-numeros-do-fornecedor",
+  "publicado_em": "2026-12-06T10:30:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Claranet lança no Brasil o Orbit.AI, agentes para operação de TI, e diz ter obtido retorno de 177% em 12 meses na própria operação",
+  "linha": "Segundo a Claranet, os agentes processam cerca de 16 mil chamados por mês e pedem aprovação humana nas ações sensíveis. Os números são da fornecedora e não foram confirmados por cliente.",
+  "linhaFina": "A plataforma também conecta agentes a ERP, CRM e sistemas legados para liberar acessos, consultar crédito e conduzir cotações.",
+  "fontePrimaria": "Claranet",
+  "leitura": 3,
+  "resumo": [
+    "A Claranet anunciou em 3 de dezembro o Orbit.AI, plataforma de agentes que executam tarefas operacionais de TI de ponta a ponta, com limites de execução e aprovação humana nas decisões sensíveis.",
+    "Na operação da própria empresa, a Claranet diz que os agentes custaram R$ 138,6 mil em 12 meses, contra R$ 384 mil estimados para o trabalho manual, retorno de 177%.",
+    "Em um cliente do setor de infraestrutura, não nomeado, diz que 86% das 1.085 requisições em 30 dias terminaram sem intervenção humana."
+  ],
+  "corpo": [
+    "A Claranet, empresa de serviços gerenciados de tecnologia, lançou no mercado brasileiro o Orbit.AI. Os agentes leem o chamado, executam a ação no ambiente, conferem o resultado e devolvem o caso encerrado com um resumo. Quando a ação é sensível, o agente aguarda a aprovação de uma pessoa designada antes de seguir.",
+    "Na operação da própria Claranet, o Command Center tem cerca de 16 mil chamados mensais passando pela plataforma, o equivalente a 1.230 horas de trabalho manual. A empresa afirma que as horas de suporte manual caíram 92% e que o tempo médio de resolução caiu 82%. Nos últimos 12 meses, a execução dos agentes custou R$ 138,6 mil, contra R$ 384 mil estimados para o mesmo trabalho manual; o ganho de R$ 245,4 mil representa, segundo a empresa, retorno de 177%.",
+    "O comunicado cita ainda um cliente brasileiro do setor de infraestrutura, sem dar o nome. Em 30 dias, os agentes executaram 1.085 requisições, com taxa de sucesso de 94% e precisão média de 98,25% nas decisões; 86% terminaram sem intervenção humana. O custo dos agentes foi de R$ 5.659, contra R$ 96 mil estimados para a execução manual. A Claranet também informa, em outro trecho, redução de 94% no custo da operação de TI desse cliente em 30 dias.",
+    "O módulo Orbit Enterprise Agents conecta agentes a ERP, CRM e sistemas legados para liberar acessos de novos colaboradores, consultar o crédito do cliente antes de um pedido ou conduzir cotações e aprovações de compras. Há ainda módulos de segurança (Orbit SOAR, em dois clientes) e de atendimento ao usuário (Orbit Service Desk)."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · COMPARAÇÃO",
+      "titulo": "O custo manual é estimativa da própria fornecedora",
+      "texto": "Os ganhos comparam o custo real dos agentes com um custo manual estimado pela Claranet. Quem avaliar a plataforma deve pedir o custo manual medido do próprio ambiente."
+    },
+    {
+      "rotulo": "02 · APROVAÇÃO",
+      "titulo": "86% sem intervenção significa 14% com intervenção",
+      "texto": "O que o comunicado chama de ação sensível e quem aprova cada uma é ponto a conferir antes de contratar."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Sem confirmação do cliente",
+      "texto": "O cliente de infraestrutura não é nomeado e nenhum número foi confirmado por ele. A Claranet vende o serviço que os números promovem."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem tem operação de TI com volume alto de chamados repetitivos, vale pedir à fornecedora o catálogo de ações que o agente executa sozinho, o registro de cada ação e uma referência de cliente que possa ser consultada."
+  ],
+  "fontes": [
+    {
+      "titulo": "Com IA em 16 mil chamados de TI por mês, Claranet leva tecnologia brasileira para operar no exterior",
+      "origem": "Claranet Brasil · comunicado · 3 dez 2026",
+      "url": "https://www.claranet.com/br/news/agentes-ia-claranet-reduzem-trabalho-manual-da-operacao-ti/"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem mediu", "valor": "Claranet (fornecedora)" },
+    { "rotulo": "Confirmação", "valor": "não confirmada pelo cliente" },
+    { "rotulo": "Divulgação", "valor": "3 dez 2026" }
+  ]
+}
