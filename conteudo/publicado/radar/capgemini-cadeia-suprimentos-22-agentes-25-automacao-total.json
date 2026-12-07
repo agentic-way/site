@@ -1,0 +1,56 @@
+{
+  "id": "capgemini-cadeia-suprimentos-22-agentes-25-automacao-total",
+  "publicado_em": "2026-12-02T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Capgemini: 22% das empresas já testam ou usam agentes na cadeia de suprimentos, e só 25% esperam automação total",
+  "linha": "Pesquisa com 1.000 executivos em 13 países mostra adoção de 22% (eram 16% em 2025) e queda de 37% para 25% na expectativa de cadeia totalmente automatizada.",
+  "linhaFina": "O relatório Resilient by design, do Capgemini Research Institute, ouviu 1.000 executivos seniores em julho de 2026. Para 84%, pessoas devem manter a autoridade de validar as decisões da IA.",
+  "fontePrimaria": "Capgemini Research Institute",
+  "leitura": 3,
+  "resumo": [
+    "22% das organizações pesquisadas têm agentes de IA em piloto ou implantados na cadeia de suprimentos, contra 16% em 2025.",
+    "25% esperam cadeias totalmente automatizadas em três a cinco anos; em 2025 eram 37%.",
+    "84% dizem que pessoas devem manter a autoridade de validar decisões geradas por IA, e 80% condicionam a confiança à capacidade de intervir."
+  ],
+  "corpo": [
+    "O Capgemini Research Institute publicou em novembro de 2026 o relatório Resilient by design, sobre agentes de IA em cadeias de suprimentos. A base é uma pesquisa de julho de 2026 com 1.000 executivos seniores de organizações em 13 países e quatro setores, somada a entrevistas com líderes da indústria.",
+    "A adoção avançou: 22% das organizações estão em piloto ou já implantaram agentes, ante 16% em 2025. Ao mesmo tempo, a fatia que espera uma cadeia totalmente automatizada em três a cinco anos caiu de 37% para 25%.",
+    "O relatório atribui o recuo a decisões autônomas complexas, exigências regulatórias, qualidade desigual de dados e exceções que pedem julgamento de contexto. 84% afirmam que pessoas devem manter a autoridade de validar decisões geradas por IA, e 80% dizem que a confiança em IA responsável precisa ser equilibrada com a capacidade de intervir.",
+    "A divulgação em português foi reproduzida pelo Brasil Inovador em 1º de dezembro, com declaração de Mauricio Andrade de Paula, diretor da Capgemini para a América Latina."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · SUPERVISÃO",
+      "titulo": "O desenho dominante é agente executando, pessoa validando",
+      "texto": "Quem for contratar agentes para compras ou estoque deve definir quem aprova o quê e com qual prazo antes de ligar o fluxo."
+    },
+    {
+      "rotulo": "02 · DADOS",
+      "titulo": "Cadastro e integração entre sistemas limitam o agente",
+      "texto": "O relatório cita qualidade desigual de dados como freio. Em empresa média, o cadastro de fornecedores e itens costuma ser o primeiro ponto a revisar."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem publica vende consultoria",
+      "texto": "A Capgemini presta serviços de transformação de cadeias de suprimentos. A amostra é de executivos seniores; o porte das empresas não foi verificado nesta apuração."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Resilient by design: Reinventing supply chains with human-agent operations",
+      "origem": "Capgemini Research Institute · relatório · nov 2026",
+      "url": "https://www.capgemini.com/wp-content/uploads/2026/11/Resilient-by-design-supply-chain-agentic-ai-report.pdf"
+    },
+    {
+      "titulo": "Adoção de agentes de IA avança em cadeias de suprimentos",
+      "origem": "Brasil Inovador · matéria · 1 dez 2026",
+      "url": "https://brasilinovador.com.br/adocao-de-agentes-de-inteligencia-artificial-avanca-em-cadeias-de-suprimentos-enquanto-expectativa-de-automacao-irrestrita-desacelera/"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem mediu", "valor": "Capgemini Research Institute" },
+    { "rotulo": "Amostra", "valor": "1.000 executivos seniores, 13 países, 4 setores" },
+    { "rotulo": "Campo", "valor": "julho de 2026" },
+    { "rotulo": "Divulgação", "valor": "30 nov 2026" }
+  ]
+}
