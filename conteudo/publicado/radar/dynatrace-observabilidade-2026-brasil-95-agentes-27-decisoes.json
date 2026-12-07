@@ -1,60 +1,76 @@
 {
   "id": "dynatrace-observabilidade-2026-brasil-95-agentes-27-decisoes",
-  "publicado_em": "2026-12-02T07:10:00-03:00",
+  "publicado_em": "2026-12-05T07:10:00-03:00",
   "tema": "PESQUISA",
-  "titulo": "Pesquisa da Dynatrace: 95% das grandes empresas brasileiras usam agentes em TI, mas só 27% acompanham como eles decidem",
-  "linha": "Recorte Brasil do State of Observability 2026 mostra adoção acima da média global (95% contra 87%) e visibilidade baixa sobre as decisões dos agentes.",
-  "linhaFina": "A Dynatrace ouviu 1.202 líderes de tecnologia de grandes empresas em 12 países em agosto de 2026. Os números são o que os entrevistados dizem das próprias empresas e vêm de uma fornecedora de monitoramento.",
-  "fontePrimaria": "Dynatrace, via Loup Brasil",
+  "titulo": "Dynatrace: 95% dos líderes de tecnologia ouvidos no Brasil usam agentes de IA em TI, mas só 27% tratam a visibilidade de como eles decidem",
+  "linha": "O recorte brasileiro da pesquisa State of Observability 2026 tem 100 respondentes. O 27% é igual ao da média global, e a Dynatrace vende plataforma de observabilidade.",
+  "linhaFina": "A pesquisa da Dynatrace ouviu 1.202 líderes de tecnologia de empresas em 12 países em agosto de 2026. No Brasil, 50% querem operação totalmente autônoma em cinco anos e 13% dizem já ter chegado lá.",
+  "fontePrimaria": "Dynatrace",
   "leitura": 3,
   "resumo": [
-    "95% das grandes empresas brasileiras ouvidas usam agentes de IA em observabilidade e operações de TI; a média global é 87%.",
-    "Só 27% acompanham como os agentes decidem e agem.",
-    "50% dos brasileiros querem operação totalmente autônoma em até cinco anos, e 13% já operam assim."
+    "No recorte do Brasil (100 respondentes), 95% usam agentes de IA em observabilidade e operações de TI, contra 87% na média global.",
+    "45% consideram importante ter visibilidade sobre como os agentes decidem e agem, mas só 27% já tratam do assunto, o mesmo percentual da média global.",
+    "50% têm como meta operações totalmente autônomas em até cinco anos (44% no mundo); 13% dizem já ter chegado a esse nível (12% no mundo)."
   ],
   "corpo": [
-    "A Dynatrace, fornecedora de software de monitoramento, publicou o State of Observability 2026. O levantamento ouviu 1.202 líderes de tecnologia de grandes empresas em 12 países, em agosto de 2026. O recorte do Brasil foi divulgado em 1º de dezembro pela Loup Brasil.",
-    "Segundo o recorte brasileiro, 95% usam agentes de IA em operações de TI, contra 87% na média global. Metade quer operação totalmente autônoma em até cinco anos (média global: 44%), e 13% já chegaram lá (global: 12%).",
-    "Pessoas conferem, em média, 65% das decisões tomadas com apoio da IA no Brasil (global: 66%). Na página global da pesquisa, a Dynatrace afirma que só 27% tratam hoje da visibilidade sobre como os agentes decidem e agem, e que na média dos nove recursos de observabilidade de IA medidos a execução fica 14 pontos percentuais abaixo da importância atribuída.",
-    "O custo também aparece: 82% dos brasileiros viram o gasto com computação subir por causa da IA, e 81% dizem precisar de mais visibilidade sobre esse gasto. Na média global, os números são 81% e 77%."
+    "A Dynatrace, que vende plataforma de observabilidade, encomendou uma pesquisa online com 1.202 líderes de tecnologia de empresas em 12 países, feita em agosto de 2026, e divulgou em 1º de dezembro o recorte do Brasil. Os resultados brasileiros se baseiam em 100 respondentes.",
+    "No Brasil, 95% dos respondentes usam agentes de IA em observabilidade e operações de TI, contra 87% na média global. Os respondentes brasileiros dizem que pessoas verificam, em média, 65% das decisões apoiadas por IA (66% no mundo). Para 45% é importante ter visibilidade sobre como os agentes decidem e agem, mas só 27% já trata disso; globalmente, o percentual é o mesmo, 27%.",
+    "Sobre custo, 85% esperam aumento do orçamento de observabilidade (78% no mundo), e 46% citam a expansão de IA, LLMs e agentes como uma das principais fontes de complexidade tecnológica (43% no mundo). Metade quer operação totalmente autônoma em cinco anos, e 13% dizem já ter alcançado esse nível.",
+    "O uso medido é de agentes na própria operação de TI, não de agentes em processos de negócio. Veículos que repercutiram a pesquisa resumiram o dado como 'empresas brasileiras', mas a amostra é de 100 líderes de tecnologia, e o 27% não distingue o Brasil do resto do mundo."
   ],
   "consequencias": [
     {
       "rotulo": "01 · REGISTRO",
-      "titulo": "Agente que age sem registro legível não pode ser auditado",
-      "texto": "A distância entre o que as empresas consideram importante e o que fazem é o dado central. Antes de ampliar a autonomia de um agente, vale exigir o registro de cada ação."
+      "titulo": "Usar agente e saber o que ele decidiu são tarefas separadas",
+      "texto": "O dado da pesquisa aponta a distância entre adoção e visibilidade. Antes de ampliar a autonomia de um agente, vale exigir um registro das ações que ele tomou."
     },
     {
       "rotulo": "02 · CUSTO",
-      "titulo": "A conta de computação sobe antes do resultado aparecer",
-      "texto": "Mais de 80% relatam gasto maior com IA e pedem visibilidade sobre ele. Custo por tarefa concluída é uma medida que a empresa média pode cobrar do fornecedor."
+      "titulo": "Agente em produção também aparece na conta de infraestrutura",
+      "texto": "A pesquisa associa IA a mais complexidade e a orçamento maior de observabilidade. Quem opera agentes deve prever esse custo, que não costuma estar no preço da licença."
     },
     {
       "rotulo": "03 · FONTE",
-      "titulo": "Quem publica vende observabilidade",
-      "texto": "A Dynatrace vende o tipo de software que a pesquisa conclui ser necessário. Os números podem estar corretos e ainda assim favorecer quem os divulgou. O público é de grandes empresas, não de médias."
+      "titulo": "Quem mede vende a solução",
+      "texto": "A Dynatrace comercializa observabilidade. Os números podem estar corretos e ainda assim reforçar a necessidade do produto da empresa; a amostra brasileira é pequena."
     }
   ],
   "oQueFazer": [
-    "Para quem já usa agentes em TI ou atendimento, o mínimo indicado pelos números é registrar o que cada agente fez, com data e hora, e acompanhar o custo mensal junto com o resultado."
+    "Se a empresa já usa agentes em TI, pergunte ao fornecedor onde ficam registradas as ações de cada agente e quem revisa esse registro. Se a resposta for 'em lugar nenhum', o número de 27% descreve a sua operação."
   ],
   "fontes": [
     {
-      "titulo": "Agentes de IA: 95% das empresas usam, 27% veem como decidem",
-      "origem": "Loup Brasil · matéria · 1 dez 2026 (recorte Brasil)",
-      "url": "https://loupbr.com/agentes-de-ia-95-por-cento-empresas-27-por-cento-decisoes/"
+      "titulo": "State of Observability 2026: principais resultados",
+      "origem": "Dynatrace · blog · 2026",
+      "url": "https://www.dynatrace.com/news/blog/state-of-observability-report-2026-key-insights/"
     },
     {
-      "titulo": "State of Observability 2026: key insights",
-      "origem": "Dynatrace · blog · dados globais",
-      "url": "https://www.dynatrace.com/news/blog/state-of-observability-report-2026-key-insights/"
+      "titulo": "Dynatrace research reveals Brazil's AI ambitions are outpacing operational capabilities",
+      "origem": "Intelligent CIO, reprodução do comunicado da Dynatrace · 1 dez 2026",
+      "url": "https://www.intelligentcio.com/north-america/2026/12/01/dynatrace-research-reveals-brazils-ai-ambitions-are-outpacing-operational-capabilities/"
+    },
+    {
+      "titulo": "Ambição em IA está avançando mais rápido do que a comprovação operacional",
+      "origem": "TI Inside · 1 dez 2026",
+      "url": "https://tiinside.com.br/01/12/2026/ambicao-em-ia-esta-avancando-mais-rapido-do-que-a-comprovacao-operacional/"
     }
   ],
   "ficha": [
-    { "rotulo": "Quem mediu", "valor": "Dynatrace" },
-    { "rotulo": "Amostra", "valor": "1.202 líderes de tecnologia, grandes empresas, 12 países" },
-    { "rotulo": "Campo", "valor": "agosto de 2026" },
-    { "rotulo": "Divulgação", "valor": "1 dez 2026 (recorte Brasil)" },
-    { "rotulo": "Limite", "valor": "números do recorte Brasil vêm da matéria da Loup; o relatório completo não foi lido" }
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Dynatrace (pesquisa online encomendada)"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "1.202 líderes de tecnologia em 12 países; Brasil: 100 respondentes"
+    },
+    {
+      "rotulo": "Período",
+      "valor": "agosto de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "1 dez 2026"
+    }
   ]
 }
