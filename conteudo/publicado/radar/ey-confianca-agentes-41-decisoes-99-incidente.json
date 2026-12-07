@@ -1,0 +1,66 @@
+{
+  "id": "ey-confianca-agentes-41-decisoes-99-incidente",
+  "publicado_em": "2026-12-07T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "EY: 41% das organizações deixam agentes tomar ou aprovar decisões importantes, e 99% tiveram ao menos um problema com agente no último ano",
+  "linha": "Pesquisa da EY com a Oxford Economics ouviu 1.754 altos dirigentes: só 6% dizem ter monitoramento, detecção e recuperação na maioria dos agentes, e 65% conseguem parar um agente de imediato.",
+  "linhaFina": "Os resultados são autodeclarados e sem ponderação; a própria EY diz que a ligação entre controle e ganho é correlação, não causa. A amostra só inclui organizações com receita ou orçamento de ao menos US$ 250 milhões.",
+  "fontePrimaria": "EY / Oxford Economics",
+  "leitura": 3,
+  "resumo": [
+    "41% das organizações ouvidas permitem que agentes de IA tomem ou aprovem decisões empresariais importantes.",
+    "99% relatam ao menos um problema ou incidente com agente que exigiu intervenção ou correção nos últimos 12 meses, incluindo ações erradas bloqueadas antes de causar efeito. A pesquisa não mediu a gravidade.",
+    "65% dizem poder parar um agente de imediato ou revogar o acesso dele, e 52% fazem monitoramento em tempo real da maioria ou da totalidade dos agentes."
+  ],
+  "corpo": [
+    "A EY divulgou em 4 de dezembro de 2026 a primeira edição da pesquisa Trust in Agentic AI, feita em parceria com a Oxford Economics entre 17 de julho e 19 de agosto. Foram 1.754 altos dirigentes (1.606 executivos e 148 autoridades de governo) de 17 setores e 25 países, todos com ao menos responsabilidade moderada por IA em organizações que já usam agentes. As organizações têm receita ou orçamento anual de ao menos US$ 250 milhões (US$ 1 bilhão nos maiores mercados).",
+    "A delegação já alcança decisões de peso: 21% dizem que agentes iniciam transações financeiras e 19%, que assinam e executam contratos. Ao mesmo tempo, 55% citam a confiabilidade ou o julgamento dos agentes entre os três principais obstáculos. O uso mais comum continua sendo de baixo risco: 83% usam agentes em tarefas internas como busca de informação e resumo de documentos, e 60% em atendimento ao cliente.",
+    "A EY chama de \"cadeia de controle de agentes\" a capacidade declarada de monitorar, detectar e se recuperar de erros na maioria ou em todos os agentes. Só 6% dos respondentes dizem tê-la. Entre quem a tem, 54% confiam em agentes agindo sem aprovação humana prévia em transações financeiras, contra 33% dos demais, e 64% citam economia de tempo ou custo por tarefa como resultado mais valioso, contra 39%. Entre quem relatou uma ação errada de agente, 77% a barraram antes do efeito, contra 62% nas organizações sem essa cadeia.",
+    "Sobre supervisão humana, 62% dizem que o julgamento humano qualificado cobre a maioria ou a totalidade dos agentes, mas só 23% o aplicam de forma consistente a todos. A EY adverte que os resultados são autodeclarados, sem ponderação, e que as comparações entre grupos mostram associação, não causalidade."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ESCALA",
+      "titulo": "A amostra é de empresas grandes",
+      "texto": "Receita ou orçamento a partir de US$ 250 milhões deixa de fora a maior parte das empresas médias brasileiras. Os números indicam o rumo de quem está à frente, não a média do mercado."
+    },
+    {
+      "rotulo": "02 · CONTROLE",
+      "titulo": "Parar o agente é pergunta de contratação, não de crise",
+      "texto": "Só 65% dizem poder interromper um agente de imediato ou revogar o acesso dele. Vale perguntar ao fornecedor, antes de assinar, quanto tempo leva para revogar o acesso e quem faz isso."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem publica vende consultoria",
+      "texto": "A EY vende serviços de consultoria e a conclusão de que controle acelera ganho favorece esse tipo de serviço. A própria pesquisa registra que é correlação."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem já tem agentes rodando, o teste sugerido pelos números é simples: escolher um agente e medir quanto tempo se leva para desligá-lo e quem consegue fazer isso. Se ninguém sabe responder, esse é o primeiro controle a montar."
+  ],
+  "fontes": [
+    {
+      "titulo": "Encuesta de EY: las organizaciones con controles de agentes de IA conectados tienen más probabilidades de reportar mayores ahorros",
+      "origem": "EY · comunicado via PR Newswire · 4 dez 2026",
+      "url": "https://www.prnewswire.com/news-releases/organizaciones-con-controles-de-agentes-de-ia-tienen-mas-probabilidades-de-reportar-mayores-ahorros-302957840.html"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "EY, com a Oxford Economics"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "1.754 altos dirigentes em 25 países"
+    },
+    {
+      "rotulo": "Campo",
+      "valor": "17 de julho a 19 de agosto de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "4 dez 2026"
+    }
+  ]
+}
