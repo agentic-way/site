@@ -1,0 +1,146 @@
+{
+  "id": "movecta-triagem-tickets-agente-khal",
+  "publicado_em": "2026-12-07T08:30:00-03:00",
+  "setor": "LOGÍSTICA",
+  "processo": "ATENDIMENTO",
+  "status": "em-operacao",
+  "empresa": "Movecta",
+  "titulo": "Fornecedor diz que a IA da Movecta tria um ticket de cliente em até 4 minutos, contra cerca de 18 de um consultor, com acurácia de cerca de 90%",
+  "linhaFina": "Os números são da KHAL, sem auditoria independente, e a fonte não traz custo do projeto, a definição de acurácia nem quantos casos ainda passam por pessoa.",
+  "resumo": "A operadora logística Movecta usa uma IA da KHAL para classificar no Salesforce os tickets dos clientes e encaminhá-los à fila certa. Segundo a KHAL, o sistema está no ar desde setembro de 2026 e já passou de 50 mil casos.",
+  "leitura": 5,
+  "abertura": "A Movecta é uma operadora logística com 73 anos de história, seis terminais alfandegados em São Paulo, Santa Catarina e Pernambuco e R$ 850 milhões de faturamento em 2025, segundo a KHAL. Os pedidos dos clientes chegam por e-mail, sobre importação, exportação, financeiro, armazenagem e aduaneiro, e quem escreve pode ser o importador, o exportador, o agente de carga ou o despachante.",
+  "problema": "Cada e-mail precisava ser classificado em três níveis (categoria, motivo e submotivo) e chegar à fila certa. Segundo a KHAL, até a entrada da IA todo caso esperava um consultor de relacionamento abrir, localizar o processo, conferir e corrigir a classificação, em cerca de 18 minutos por caso. Cada remetente identifica a carga de um jeito (número do contêiner, da nota fiscal ou da própria carga), o que dificulta achar o processo.",
+  "solucao": "A plataforma da KHAL sincroniza os casos do Salesforce da Movecta a cada cinco minutos. A IA lê o ticket, encontra o processo a partir do identificador que vier, consulta a base de conhecimento do cliente e preenche categoria, motivo, submotivo e mais de dez campos complementares pedidos pela Movecta. O caso segue já classificado para a fila de primeiro ou de segundo nível. Cada classificação vem com a explicação da IA, e quando a confiança é baixa o caso cai na triagem humana. A virada foi por etapas: quando a acurácia geral passou de 80%, as famílias de casos com mais acerto (as acima de 90%) foram as primeiras para o automático.",
+  "resultado": "Segundo a KHAL, a triagem automática está no ar desde setembro de 2026 e já passou de 50 mil casos. A IA tria um caso em até quatro minutos, contra cerca de 18 de um consultor, e a triagem dá vazão a quatro vezes mais casos por dia. A acurácia na classificação completa partiu de cerca de 70%, ganhou 8 pontos no primeiro mês e chegou a cerca de 90% em três meses. Hoje passam pela plataforma cerca de 700 casos por dia, e a Movecta quer chegar a 1.400.",
+  "humano": "A resposta e a resolução seguem com o consultor de relacionamento da Movecta, que passa a receber o caso classificado. Casos de baixa confiança vão para triagem humana, dentro da própria plataforma. Parte dos erros iniciais vinha de casos parecidos que recebiam conclusões diferentes; segundo a KHAL, a Movecta revisou a documentação interna e as duas equipes definiram o padrão que a IA segue.",
+  "citacao": {
+    "texto": "A tecnologia só faz sentido quando amplia a capacidade de atender com precisão, agilidade e segurança. A solução da KHAL transformou a triagem dos tickets em um processo mais ágil e confiável, permitindo que nossos consultores concentrem sua energia no relacionamento com o cliente.",
+    "quem": "Gustavo Paschoa, CCO da Movecta, em comunicado da KHAL"
+  },
+  "numeros": [
+    {
+      "valor": "4 min",
+      "legenda": "no máximo por caso triado pela IA, contra cerca de 18 minutos de um consultor",
+      "quemMediu": "KHAL, em comunicado de 01/dez/2026 e estudo de caso; sem auditoria independente"
+    },
+    {
+      "valor": "~90%",
+      "legenda": "de acurácia na classificação completa (categoria, motivo e submotivo), contra cerca de 70% no início da produção",
+      "quemMediu": "KHAL, em estudo de caso; a fonte não diz como a acurácia é calculada"
+    },
+    {
+      "valor": "50 mil",
+      "legenda": "casos já triados pela IA desde setembro de 2026 (\"mais de 50 mil\")",
+      "quemMediu": "KHAL, em comunicado de 01/dez/2026"
+    },
+    {
+      "valor": "4x",
+      "legenda": "mais casos triados por dia do que na triagem manual",
+      "quemMediu": "KHAL, em comunicado e estudo de caso"
+    },
+    {
+      "valor": "700",
+      "legenda": "casos por dia passam hoje pela plataforma; a meta é chegar a 1.400",
+      "quemMediu": "KHAL, em estudo de caso"
+    }
+  ],
+  "fluxo": [
+    {
+      "tipo": "ENTRADA",
+      "nome": "Ticket do cliente no Salesforce",
+      "faz": "O pedido chega por e-mail e vira caso no Salesforce da Movecta, que a plataforma da KHAL sincroniza a cada cinco minutos."
+    },
+    {
+      "tipo": "AGENTE",
+      "nome": "IA de triagem (KHAL)",
+      "faz": "Lê o ticket, encontra o processo pelo identificador que vier, consulta a base de conhecimento e preenche categoria, motivo, submotivo e mais de dez campos."
+    },
+    {
+      "tipo": "SISTEMA",
+      "nome": "Salesforce da Movecta",
+      "faz": "Recebe os campos preenchidos, cada um com a explicação da IA, o que permite à equipe auditar a decisão."
+    },
+    {
+      "tipo": "SAÍDA",
+      "nome": "Fila de nível 1 ou nível 2",
+      "faz": "O caso segue classificado para a fila de quem resolve, onde o consultor responde ao cliente."
+    },
+    {
+      "tipo": "EXCEÇÃO",
+      "nome": "Triagem humana",
+      "faz": "Quando a confiança na classificação é baixa, o caso vai para uma pessoa, dentro da plataforma."
+    }
+  ],
+  "indicadores": [
+    {
+      "nome": "Tempo de triagem por caso",
+      "antes": "cerca de 18 min",
+      "depois": "até 4 min",
+      "medida": "KHAL, em comunicado e estudo de caso"
+    },
+    {
+      "nome": "Acurácia da classificação completa",
+      "antes": "cerca de 70%",
+      "depois": "cerca de 90%",
+      "medida": "KHAL, em estudo de caso, em três meses de produção"
+    }
+  ],
+  "naoConta": [
+    {
+      "valor": "Custo",
+      "texto": "nem a Movecta nem a KHAL divulgaram o custo do projeto ou o valor por caso triado. A KHAL diz apenas que reduz o custo por caso com modelos próprios no lugar de LLMs de uso geral."
+    },
+    {
+      "valor": "Acurácia",
+      "texto": "a fonte não diz contra qual referência a acurácia é medida (a decisão do consultor, uma amostra auditada) nem em que volume. \"Cerca de 90%\" significa que cerca de um caso em dez ainda é classificado de forma diferente."
+    },
+    {
+      "valor": "Parcela automática",
+      "texto": "o estudo diz que \"quase todos\" os casos são classificados automaticamente, mas não dá a parcela que cai na triagem humana, nem o que acontece com os erros que chegam à fila."
+    }
+  ],
+  "licoes": [
+    {
+      "titulo": "Automatize por família de casos",
+      "texto": "A Movecta só passou ao automático os tipos de caso em que a IA já acertava mais de 90%, e manteve validação humana nos demais. Sem ligar tudo de uma vez, o erro de um tipo não contamina os outros."
+    },
+    {
+      "titulo": "Arrume a regra antes do modelo",
+      "texto": "Parte dos erros vinha de casos parecidos que recebiam conclusões diferentes. Se duas pessoas classificam o mesmo pedido de formas distintas, o agente copia a inconsistência. Revisar o padrão vem antes."
+    },
+    {
+      "titulo": "Exija a explicação de cada decisão",
+      "texto": "Cada classificação vem com o motivo, o que permite auditar. Em qualquer fornecedor, peça isso e a regra de confiança mínima que manda o caso para uma pessoa."
+    }
+  ],
+  "ficha": [
+    {"rotulo": "Empresa", "valor": "Movecta"},
+    {"rotulo": "Setor", "valor": "Logística (operador com terminais alfandegados)"},
+    {"rotulo": "Processo", "valor": "Triagem e classificação de tickets de clientes"},
+    {"rotulo": "Sistema", "valor": "Salesforce da Movecta"},
+    {"rotulo": "Quem fez", "valor": "KHAL, plataforma de atendimento da Namastex Labs"},
+    {"rotulo": "Status", "valor": "Em operação desde setembro de 2026"},
+    {"rotulo": "Divulgação", "valor": "Comunicado e estudo de caso do fornecedor, dez/2026"}
+  ],
+  "comoApuramos": "Montamos este caso a partir de duas páginas da KHAL, lidas em 07/dez/2026: o comunicado de 01/dez/2026 e o estudo de caso sobre a Movecta, sem data na página. Os números e a citação vêm dessas páginas, e nenhum foi calculado por nós. Não houve visita nem entrevista, e não achamos fonte independente que confirme os resultados.",
+  "transparencia": "A KHAL vende a plataforma e publicou os dois textos; a citação do executivo da Movecta aparece em material do próprio fornecedor. Os resultados são, portanto, divulgação comercial, sem auditoria. A AgenticWay não tem relação comercial com a KHAL nem com a Movecta.",
+  "imagem": {
+    "arquivo": "img/na-operacao/movecta-triagem-tickets-agente-khal-ia.png",
+    "alt": "Funcionário de costas diante de três monitores, numa mesa de escritório à porta de um armazém com contêineres e paletes ao fundo.",
+    "modelo": "Gemini (gemini-3.1-flash-image)",
+    "prompt": "A quiet customs bonded warehouse terminal interior with stacked pallets and shipping containers seen through a wide doorway, and a logistics coordinator at a desk in soft focus, seen from behind. Computer monitors turned away or out of focus with no readable content. No text, no lettering, no logos, no signage, no readable screens, no identifiable faces. Style: realistic editorial photo, shallow depth of field, calm, not staged, not stock-photo, muted navy and warm paper tones."
+  },
+  "fontes": [
+    {
+      "titulo": "Movecta automatiza com a KHAL a triagem dos tickets de clientes e já passa de 50 mil casos triados",
+      "origem": "KHAL, comunicado, 01/dez/2026",
+      "url": "https://khal.ai/en/newsroom/2026-12-01-movecta-triagem-khal"
+    },
+    {
+      "titulo": "Movecta: triagem de tickets com a KHAL",
+      "origem": "KHAL, estudo de caso",
+      "url": "https://khal.ai/en/casos-de-sucesso/movecta-triagem"
+    }
+  ]
+}
