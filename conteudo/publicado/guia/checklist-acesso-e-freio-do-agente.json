@@ -1,0 +1,85 @@
+{
+  "id": "checklist-acesso-e-freio-do-agente",
+  "publicado_em": "2026-12-02T08:00:00-03:00",
+  "atualizado_em": "2026-12-02T08:00:00-03:00",
+  "versao": "1.0",
+  "assunto": "INTEGRAÇÃO",
+  "formato": "CHECKLIST",
+  "titulo": "Seis itens para conferir o acesso e o freio do agente antes de ligá-lo aos seus sistemas",
+  "linhaFina": "Dois levantamentos de novembro de 2026 mostram o mesmo buraco: muitas empresas já têm agentes em operação, e poucas conseguem dizer o que cada um pode tocar, o que fez e como pará-lo. Esta lista ajuda a conferir isso antes de dar acesso.",
+  "resumo": "O que verificar antes de conectar um agente a e-mail, ERP ou CRM: identidade própria, permissão mínima, aprovação humana, limite de gasto, registro da sequência de ações e como parar.",
+  "leitura": 6,
+  "paraQuem": "Quem autoriza a conexão de um agente aos sistemas da empresa: diretor de TI, de operações ou financeiro. Não é preciso saber configurar; é preciso saber quais sistemas o agente vai alcançar e quem é o responsável por ele.",
+  "comoUsar": "Preencha a lista com o fornecedor ou com a equipe de TI, por agente e por sistema conectado, antes de liberar o acesso. Peça as respostas por escrito. O guia diz o que verificar; o que é exigido da sua empresa em proteção de dados é assunto para o jurídico.",
+  "abertura": "Em novembro de 2026, a Salt Security, que vende segurança de agentes e de APIs, publicou uma pesquisa com mais de 380 profissionais de segurança e tecnologia: 49,8% confirmaram ou suspeitam que um agente agiu, nos últimos 12 meses, fora do que a organização pretendia ou autorizou. No mesmo mês, a Bain ouviu 150 CFOs de empresas com mais de US$ 1 bilhão de faturamento: só 17% conseguem frear um agente automaticamente quando ele atinge um limite de gasto. As duas amostras não são de empresas médias brasileiras, mas as perguntas valem para qualquer empresa que vá conectar um agente a sistemas reais.",
+  "itens": [
+    {
+      "curta": "Identidade",
+      "pergunta": "O agente tem uma identidade própria, com um responsável, ou usa o login de uma pessoa ou uma conta compartilhada?",
+      "porque": "Na pesquisa da Salt, só 26,1% dão aos agentes identidade própria com permissões restritas; 8,1% usam contas de serviço compartilhadas, 5,2% credenciais de pessoas e 7,6% senhas ou chaves embutidas. Com login de pessoa ou conta comum, o registro não diz o que foi o agente e o que foi o humano.",
+      "boa": "Uma identidade só do agente, com nome de um responsável na empresa, que pode ser desativada sem afetar nenhuma pessoa.",
+      "ruim": "O agente entra com o login de um funcionário, com uma conta que várias ferramentas usam ou com uma senha guardada no código.",
+      "anote": "Nome da identidade, responsável, tipo de credencial, quem pode revogá-la."
+    },
+    {
+      "curta": "Permissão mínima",
+      "pergunta": "O que exatamente o agente pode ler e alterar em cada sistema, e isso é só o necessário para a tarefa?",
+      "porque": "A Salt ressalva que identidade própria é necessária, mas não basta: um agente identificável com privilégio demais ainda pode causar dano. Entre as empresas que relataram ação fora do previsto, 49,7% citaram mudança de configuração ou permissão e 41,9% alteração ou exclusão de dados.",
+      "boa": "Uma lista escrita, por sistema, de leitura e de escrita, começando pelo mínimo, com a empresa podendo reduzir sem chamar o fornecedor.",
+      "ruim": "Acesso de administrador \"para facilitar\", permissão para alterar permissões ou resposta de que o agente \"vê o que o usuário vê\" sem lista nenhuma.",
+      "anote": "Sistema, o que lê, o que escreve, o que não pode fazer."
+    },
+    {
+      "curta": "Aprovação humana",
+      "pergunta": "Quais ações exigem aprovação de uma pessoa antes de rodar, e quem decide esse limite?",
+      "porque": "A Bain diz que a aprovação humana para ações de maior custo ou risco é o controle mais comum, mas só 40% das empresas a têm totalmente implantada. A Salt lista a aprovação humana para operações sensíveis entre as camadas de proteção. O ponto é combinar de antemão quais ações exigem uma pessoa.",
+      "boa": "Uma lista de ações que sempre pedem aprovação (pagar, apagar, enviar a cliente, alterar permissão) e um limite de valor, definidos pela empresa.",
+      "ruim": "Aprovação só \"quando o agente tiver dúvida\", ou o fornecedor decide sozinho o que precisa de revisão.",
+      "anote": "Ações com aprovação, limite de valor, quem aprova, prazo para responder."
+    },
+    {
+      "curta": "Limite de gasto",
+      "pergunta": "Existe um teto de gasto por agente e por transação, e o que acontece quando o teto é atingido?",
+      "porque": "Segundo a Bain, 77% dos CFOs ouvidos tiveram custo de IA agêntica inesperado ou fora do orçamento. Só 30% têm limites de gasto por agente, só 17% podem desacelerar ou parar um agente automaticamente e só 13% acompanham o custo por equipe ou agente em tempo real.",
+      "boa": "Teto por agente, aviso antes de chegar nele e parada ou pedido de aprovação ao atingi-lo, com custo visível por agente.",
+      "ruim": "Só a fatura do mês seguinte mostra quanto foi gasto, ou o teto existe mas apenas avisa e não interrompe.",
+      "anote": "Teto por agente, o que ocorre ao atingi-lo, onde ver o custo por agente."
+    },
+    {
+      "curta": "Registro da sequência",
+      "pergunta": "O registro mostra o caminho inteiro do agente (pedido, ferramentas chamadas, sistemas tocados e resultado), e dá para ler o de ontem em poucos minutos?",
+      "porque": "Na pesquisa da Salt, só 12,5% rastreiam de forma consistente a sequência completa de ações de todos os agentes, e 15,7% reconstroem em minutos, com ferramenta automática, o que um agente fez no dia anterior. Sem isso, a empresa não consegue explicar um erro a um cliente, ao auditor ou à autoridade.",
+      "boa": "Registro por ação, com data, identidade do agente, sistema e resultado, que a empresa exporta e que o agente não pode editar.",
+      "ruim": "Só o texto da conversa, ou um registro que apenas o fornecedor acessa, ou que o agente consegue apagar.",
+      "anote": "O que o registro guarda, por quanto tempo, quem acessa, formato de exportação."
+    },
+    {
+      "curta": "Como parar",
+      "pergunta": "Quem pode parar o agente, em quanto tempo, e o que fica desfeito ou pela metade quando ele para?",
+      "porque": "Na Salt, 17,5% conseguem parar um agente automaticamente, 56,1% manualmente em minutos, 12% só derrubando a aplicação e 3,1% não conseguem. A própria Salt diz que o botão de parar ajuda, mas não deve ser a única barreira entre uma ação anômala e uma irreversível.",
+      "boa": "Um procedimento escrito, testado, com nome de quem aciona, que revoga o acesso do agente em minutos e diz o que fazer com tarefas interrompidas.",
+      "ruim": "A resposta é abrir um chamado ao fornecedor, ou ninguém testou a parada em ambiente real.",
+      "anote": "Quem aciona, tempo medido no teste, o que se refaz depois da parada."
+    }
+  ],
+  "fechamento": "Se duas ou mais respostas forem ruins, não libere o acesso a sistemas que movem dinheiro, dados de clientes ou contratos. Se forem boas, comece com um agente, um sistema e permissão de leitura, e só amplie depois de ler o registro das primeiras semanas. Faça um teste de parada antes de ampliar. Guarde as respostas: servem de base para a renovação do contrato e para o jurídico.",
+  "historico": [
+    {
+      "data": "dez/2026",
+      "versao": "1.0",
+      "texto": "Publicação. Parte das notas do Radar sobre a pesquisa da Salt Security (agentes que agem sem autorização) e sobre a pesquisa da Bain (custo e freio de agentes)."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "The State of Agentic AI and API Security, 2H 2026",
+      "origem": "Salt Security · relatório · 2H 2026",
+      "url": "https://content.salt.security/rs/352-UXR-417/images/Salt-Security-State-of-Agentic-AI-API-2H-2026.pdf"
+    },
+    {
+      "titulo": "AI Agents Are Spending. Are CFOs in Control?",
+      "origem": "Bain & Company · artigo · 23 nov 2026",
+      "url": "https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control/"
+    }
+  ]
+}
