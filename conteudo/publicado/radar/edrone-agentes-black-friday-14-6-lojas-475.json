@@ -1,0 +1,66 @@
+{
+  "id": "edrone-agentes-black-friday-14-6-lojas-475",
+  "publicado_em": "2026-12-07T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "edrone diz que lojas virtuais que usaram agentes de IA por ao menos dez dias antes da Black Friday tiveram receita mediana 14,6% maior, segundo a Central do Varejo",
+  "linha": "Levantamento da plataforma de CRM com 475 e-commerces brasileiros: o grupo sem agentes teve queda de 6,8%, mas a própria edrone diz que a associação não prova causa.",
+  "linhaFina": "O dado é da edrone, que vende a plataforma onde os agentes se conectam, e chegou ao leitor pela adaptação da Central do Varejo; o relatório original não foi localizado.",
+  "fontePrimaria": "edrone, via Central do Varejo",
+  "leitura": 3,
+  "resumo": [
+    "A edrone comparou 475 e-commerces brasileiros entre a Black Week de 2025 e a de 2026.",
+    "Entre as 56 lojas que usaram agentes de IA em ao menos dez dias antes da Black Friday, a receita mediana subiu 14,6%. Entre as 295 que não usaram, caiu 6,8%. As 124 que usaram de um a nove dias tiveram alta mediana de 2,5%.",
+    "A edrone afirma que a associação não comprova causalidade, porque quem usou mais agentes também teve mais atividade na plataforma."
+  ],
+  "corpo": [
+    "Segundo a Central do Varejo, que adaptou informações da edrone publicadas em 6 de dezembro de 2026, o levantamento cobre 475 lojas virtuais e compara as mesmas lojas nas edições de 2025 e 2026 da Black Week. A diferença entre o grupo de uso frequente e o sem uso é de 21,4 pontos percentuais.",
+    "Os agentes aparecem ligados à plataforma por MCP (Model Context Protocol), que permite ao lojista consultar vendas, clientes e campanhas em linguagem natural. Em novembro, as lojas fizeram 82,7 mil consultas e operações de IA por esse canal, 17 vezes o volume de julho. Foram 382 lojas brasileiras; na Black Week, 226 lojas fizeram 21,6 mil chamadas em seis dias. O Claude liderou, com 8,1 mil chamadas de 132 lojas, e o ChatGPT veio em seguida, com 1,6 mil chamadas de 33 lojas. Relatórios de disparos responderam por 31% das chamadas e desempenho de campanhas, por 18%.",
+    "O uso descrito é de consulta e preparo de campanha, não de agentes que vendem sozinhos. A receita atribuída às automações de mensagens da própria plataforma passou de R$ 1,02 milhão em 2025 para R$ 1,78 milhão em 2026 na Black Friday (alta de 74,5%), e é medida pela edrone.",
+    "A edrone ressalva que os lojistas que adotaram agentes com mais frequência também tinham mais atividade na plataforma, o que dificulta separar o efeito dos agentes do efeito de uma operação mais ativa."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CAUSA",
+      "titulo": "Loja mais ativa usa mais agente",
+      "texto": "O grupo de uso frequente já era mais ativo na plataforma. A diferença de 21,4 pontos não permite concluir que os agentes geraram o resultado."
+    },
+    {
+      "rotulo": "02 · USO",
+      "titulo": "O agente aqui consulta dados, não decide a venda",
+      "texto": "Os principais assuntos foram relatórios e desempenho de campanha. Para o lojista, o ganho citado é velocidade para preparar ações, não atendimento autônomo."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem mediu é o fornecedor",
+      "texto": "A edrone vende a plataforma que conecta os agentes e pretende estender o recurso a toda a base até a Black Friday de 2027. O número serve de hipótese a testar na própria loja, não de benchmark."
+    }
+  ],
+  "oQueFazer": [
+    "Quem opera loja virtual pode repetir o teste em escala menor: escolher uma rotina (relatório de campanha, por exemplo), medir o tempo antes e depois de conectar um agente e comparar com um período sem ele."
+  ],
+  "fontes": [
+    {
+      "titulo": "E-commerces que usaram agentes de IA cresceram 14,6% na Black Friday, enquanto lojas sem a tecnologia recuaram",
+      "origem": "Central do Varejo, com informações da edrone · 6 dez 2026",
+      "url": "https://centraldovarejo.com.br/e-commerces-que-usaram-agentes-de-ia-cresceram-146-na-black-friday-enquanto-lojas-sem-a-tecnologia-recuaram/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "edrone"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "475 e-commerces brasileiros"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "6 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada pelo cliente"
+    }
+  ]
+}
