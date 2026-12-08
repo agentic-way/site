@@ -1,0 +1,56 @@
+{
+  "id": "jabuti-agi-cobranca-48-recuperacao-banco-nao-nomeado",
+  "publicado_em": "2026-12-08T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Jabuti AGI diz que agentes de cobrança de um banco não nomeado recuperam 48% da carteira de curto prazo, contra 44% da operação humana",
+  "linha": "Segundo a fornecedora, agentes de voz e texto negociam e emitem boleto ou Pix na mesma conversa; a participação deles na carteira foi de 10% para 85% em seis meses.",
+  "linhaFina": "O número vem da Jabuti AGI, via TI Inside, e não foi confirmado pelo banco, que a matéria não identifica. A carteira é de atrasos de 5 a 15 dias.",
+  "fontePrimaria": "Jabuti AGI, via TI Inside",
+  "leitura": 3,
+  "resumo": [
+    "Agentes da Jabuti AGI elevaram para 48% a taxa de recuperação da carteira de inadimplência de curto prazo de um grande banco brasileiro, acima da média histórica de 44%.",
+    "A carteira reúne clientes com atrasos entre 5 e 15 dias. Em seis meses, a participação da IA na gestão da carteira passou de 10% para 85%.",
+    "Os atendimentos repassados a humanos caíram de 80% para 2%. A meta do banco é 53% até o fim de 2026, acima dos 51% dos melhores negociadores humanos."
+  ],
+  "corpo": [
+    "A TI Inside publicou em 4 de dezembro que agentes autônomos de IA desenvolvidos pela Jabuti AGI elevaram para 48% a taxa de recuperação de dívidas na carteira de curto prazo de um grande banco brasileiro. A média histórica da operação é de 44%. A matéria não nomeia o banco.",
+    "Os agentes negociam por voz e texto, do início ao pagamento. Segundo Cecílio Cosac Fraguas, CEO da Jabuti AGI, quando o cliente decide negociar o agente emite o boleto ou o Pix, parcela o débito e altera a data de vencimento na mesma conversa, dentro das regras definidas pela instituição financeira.",
+    "Em seis meses, a participação da IA na gestão da carteira passou de 10% para 85%, e os atendimentos repassados a atendentes humanos caíram de 80% para 2%. A meta é chegar a 53% até o fim de 2026, índice superior aos 51% alcançados pelos melhores negociadores humanos da operação.",
+    "Em 29 de julho, o Mobile Time havia noticiado que agentes autônomos do Banco BV, no programa Cobrança 5.0, atingiram 48% de recuperação em seis meses, com 5% da carteira atendida pelos agentes. A matéria de dezembro não diz que se trata do mesmo banco, e os percentuais de participação da carteira são diferentes."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · FONTE",
+      "titulo": "O número é da fornecedora, e o cliente não aparece",
+      "texto": "Quem divulga o resultado vende o agente, e o banco não é identificado. Sem nome, sem metodologia e sem período de comparação para os 44%, o dado serve como indício, não como referência para orçar."
+    },
+    {
+      "rotulo": "02 · CARTEIRA",
+      "titulo": "O resultado vale para atraso curto, a parte mais fácil da cobrança",
+      "texto": "A carteira é de 5 a 15 dias de atraso. Quem tem dívida mais antiga não deve esperar o mesmo ganho sem teste próprio."
+    },
+    {
+      "rotulo": "03 · REGRA",
+      "titulo": "O agente emite boleto e parcela dentro de regras definidas pela empresa",
+      "texto": "Quando o agente altera vencimento e parcelamento, as regras de desconto e prazo passam a ser o controle principal. Vale saber quem as define e como cada acordo fica registrado."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Agentes de IA elevam para 48% a recuperação de dívidas, acima da média histórica de 44%",
+      "origem": "TI Inside · 4 dez 2026",
+      "url": "https://tiinside.com.br/04/12/2026/agentes-de-ia-elevam-para-48-a-recuperacao-de-dividas-acima-da-media-historica-de-44/"
+    },
+    {
+      "titulo": "Em seis meses, agentes autônomos do banco BV elevaram taxa de recuperação de crédito a 48%",
+      "origem": "Mobile Time · 29 jul 2026",
+      "url": "https://www.mobiletime.com.br/terra-externa/29/07/2026/bv-eleva-recuperacao-de/"
+    }
+  ],
+  "ficha": [
+    {"rotulo": "Quem afirma", "valor": "Jabuti AGI, fornecedora dos agentes"},
+    {"rotulo": "Carteira", "valor": "inadimplência de curto prazo, atrasos de 5 a 15 dias"},
+    {"rotulo": "Divulgação", "valor": "4 dez 2026"},
+    {"rotulo": "Confirmação", "valor": "não confirmada pelo cliente"}
+  ]
+}
