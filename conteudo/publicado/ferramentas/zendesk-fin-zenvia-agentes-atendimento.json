@@ -1,0 +1,282 @@
+{
+  "id": "zendesk-fin-zenvia-agentes-atendimento",
+  "publicado_em": "2026-12-08T08:00:00-03:00",
+  "consultadoEm": "dez/2026",
+  "tipo": "COMPARATIVO",
+  "categoria": "ATENDIMENTO",
+  "titulo": "Zendesk, Fin ou Zenvia: o que cada agente de atendimento documenta sobre integração e custo",
+  "linhaFina": "Os três cobram ou passaram a cobrar pelo resultado do agente, não pela mensagem. Lemos preços, ajuda e páginas de produto, critério por critério, para ver o que está escrito e o que falta.",
+  "linha": "Zendesk e Fin publicam preço por resolução em dólar; a Zenvia publica a tabela de InteractionZ em reais, mas não liga o preço ao Zenvia Agents na página lida.",
+  "leitura": 7,
+  "abertura": "Quem tem um time de atendimento por chat, e-mail e WhatsApp recebe hoje três ofertas parecidas: um agente de IA que resolve o pedido do cliente sem passar por uma pessoa e cobra só quando resolve. A diferença está no que fica fora da demonstração: com que acesso o agente entra nos sistemas, se a empresa consegue ver o que ele fez, se ele só lê ou também escreve no ERP e no CRM, para onde vão as conversas e o que conta como uma resolução na fatura.",
+  "metodo": "Lemos, em dezembro de 2026, as páginas de preços e de ajuda de cada fornecedor: da Zendesk, a tabela de preços, o artigo sobre resoluções automatizadas e quatro artigos da central de ajuda do complemento AI agents - Advanced (logs, ações, autorização e privacidade); da Fin (Intercom), a página de preços, o artigo sobre como o resultado é contado, a ajuda sobre conversas, conectores de dados, SSO e o motor de IA; da Zenvia, a página do Zenvia Agents, a tabela de preços da Customer Cloud e a notícia de lançamento do IT Section. Escolhemos as três porque vendem agente de atendimento com cobrança ligada ao resultado e têm preço ou tabela públicos; a Zenvia entra por ser a opção brasileira com lançamento recente. Ficaram de fora fornecedores que não publicam preço e plataformas de agentes que não são de atendimento. Quatro dos artigos da Zendesk estão numa central de ajuda com data de 2025 e tratam do complemento AI agents - Advanced; a plataforma mais nova de resoluções automatizadas pode se comportar diferente, e isso está dito nas células. Nenhuma ferramenta foi instalada ou usada.",
+  "ferramentas": [
+    {
+      "nome": "Zendesk AI agents",
+      "fornecedor": "Zendesk",
+      "tipo": "Agentes de IA dentro da plataforma de atendimento Zendesk",
+      "preco": "Plano por agente humano: Suite Team US$ 55 e Suite Professional US$ 115 por agente/mês na cobrança anual. Resolução automatizada: US$ 1,50 com volume contratado e US$ 2,00 sem compromisso, além de um número incluído por plano",
+      "resumo": "Cobra por resolução sem escalonamento; log das ações executadas, mas leitura de privacidade é de 2025",
+      "texto": "A Zendesk inclui agentes de IA em todos os planos e mede o uso em resoluções automatizadas: só conta o pedido que o agente resolveu sem passar para uma pessoa. A ajuda diz que a conversa precisa ter um caso de uso identificado, não pode ter sido escalada e passa por uma verificação por modelo de linguagem de que o cliente ficou atendido; a avaliação acontece quando a conversa termina, 72 horas depois da última interação em mensagens e e-mail. Há um limite de resoluções por mês, que pode ser comprado antecipadamente ou travado para pausar o agente. No complemento AI agents - Advanced, o construtor de integrações aceita chave de API, token, usuário e senha e OAuth 2.0, e o log de conversas mostra as ações executadas com a configuração de quando rodaram."
+    },
+    {
+      "nome": "Fin",
+      "fornecedor": "Intercom",
+      "tipo": "Agente de IA de atendimento que funciona com o helpdesk da Intercom ou com outro",
+      "preco": "US$ 0,99 por resultado (resolução ou transferência por procedimento), no máximo um por conversa; US$ 1,99 por resultado de voz. Helpdesk da Intercom: assento a partir de US$ 19/mês no cálculo da página, sem dizer se é cobrança anual",
+      "resumo": "Preço por resultado claro, com limite de gasto; conector de dados só lê e a ajuda diz que escrita ainda não existe",
+      "texto": "A página de preços da Fin diz que só cobra quando há resultado, cobra no máximo uma vez por conversa, devolve o valor se a conversa for reaberta e permite definir limite de gasto e alertas. A ajuda detalha o que conta: resolução (o cliente confirma ou sai sem pedir mais ajuda), transferência por procedimento configurado, desqualificação e qualificação, esta a US$ 9,99. Pedido do cliente para falar com uma pessoa não é cobrado. A central lista as conversas da Fin com eventos, inclusive se a transferência para uma pessoa deu certo, e diz que ficam guardadas por tempo indeterminado. Os conectores de dados, que ligam a Fin a sistemas externos por chamada de API, só leem dados, e a ajuda afirma que atualizar dados em sistemas externos ainda não é suportado."
+    },
+    {
+      "nome": "Zenvia Agents",
+      "fornecedor": "Zenvia",
+      "tipo": "Camada de agentes de IA da Zenvia Customer Cloud, voltada a vendas e atendimento no WhatsApp",
+      "preco": "Preço do Zenvia Agents não encontrado. A tabela da Customer Cloud (R$ 0 a R$ 3.900/mês por plano) cobra InteractionZ adicional de R$ 2,50 a R$ 0,86, conforme o plano, e a Zenvia diz ao IT Section que o agente é cobrado por InteractionZ",
+      "resumo": "Promete atualizar CRM e ERP e escalar exceções, mas a documentação lida é a página de produto e a notícia",
+      "texto": "A Zenvia descreve agentes sem código que consultam e atualizam CRM e ERP pela conversa no WhatsApp, abrem chamados e escalam para pessoas só na exceção. A página lista edição visual de prompts, ferramentas e limites, histórico de conversas com versões por tags de produção, conexão a sistemas por API REST ou MCP, autenticação 2FA ou OAuth e proteções contra manipulação. A notícia de lançamento do IT Section acrescenta que a cobrança passou de mensagem para InteractionZ, unidade em reais que cobre a janela de 24 horas necessária para o agente resolver a demanda. Não encontramos central de ajuda técnica do Zenvia Agents, política de dados específica do produto nem a lista de conectores nomeados de CRM e ERP."
+    }
+  ],
+  "criterios": [
+    {
+      "criterio": "Autenticação",
+      "pergunta": "O agente entra nos sistemas da empresa com credencial controlada, e a equipe acessa a ferramenta por SSO?",
+      "celulas": [
+        {
+          "marca": "ressalva",
+          "nota": "Integrações aceitam chave, token e OAuth 2.0; SSO da equipe não foi lido. Artigo do complemento Advanced, de 2025",
+          "fonte": 5
+        },
+        {
+          "marca": "documentado",
+          "nota": "SAML SSO para a equipe; conector de dados exige autenticação do usuário por JWT antes de ir ao ar",
+          "fonte": 11
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Página cita 2FA, OAuth e isolamento entre contas, sem detalhar SSO, perfis ou a credencial usada nos sistemas",
+          "fonte": 14
+        }
+      ]
+    },
+    {
+      "criterio": "Log por ação",
+      "pergunta": "A empresa consegue consultar o que o agente respondeu e que ações executou em cada conversa, e por quanto tempo?",
+      "celulas": [
+        {
+          "marca": "documentado",
+          "nota": "Log mostra a ação executada e a configuração de quando rodou. Prazo de guarda não encontrado; artigo é de 2025",
+          "fonte": 6
+        },
+        {
+          "marca": "documentado",
+          "nota": "Conversas e eventos consultáveis na Analyze, guardados por tempo indeterminado, com a transferência registrada",
+          "fonte": 9
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Há histórico de conversas e de versões do agente; registro por ação executada não aparece na página",
+          "fonte": 14
+        }
+      ]
+    },
+    {
+      "criterio": "Conector",
+      "pergunta": "Liga ao ERP, CRM ou WhatsApp sem código, com conector mantido pelo fornecedor, lendo e escrevendo?",
+      "celulas": [
+        {
+          "marca": "ressalva",
+          "nota": "Construtor de integrações por API; a página de produto cita APIs e MCP. Não há conector de ERP nomeado nas fontes lidas",
+          "fonte": 17
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Conector de dados é chamada de API configurada pela empresa e só lê; a ajuda diz que escrever ainda não é suportado",
+          "fonte": 12
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Diz atualizar CRM e ERP por REST, webhooks e MCP; não lista conectores nomeados nem limites",
+          "fonte": 16
+        }
+      ]
+    },
+    {
+      "criterio": "Humano no fluxo",
+      "pergunta": "Escala a exceção para uma pessoa, com motivo, antes de agir?",
+      "celulas": [
+        {
+          "marca": "ressalva",
+          "nota": "Resolução só conta sem escalonamento, o que pressupõe a transferência; aprovação antes de ação não foi lida",
+          "fonte": 2
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Escala por pedido do cliente ou regra, com sucesso da transferência registrado; aprovação antes de ação não encontrada",
+          "fonte": 13
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Diz escalar só exceções e pedir 2FA antes de ação crítica; a segunda parte vem da notícia, não da ajuda",
+          "fonte": 16
+        }
+      ]
+    },
+    {
+      "criterio": "Dados",
+      "pergunta": "Onde ficam os dados das conversas, o que vai para o modelo e se são usados para treino?",
+      "celulas": [
+        {
+          "marca": "documentado",
+          "nota": "Respostas generativas: OpenAI como subprocessador, UE, DPA, sem treino. Vale para o complemento Advanced; artigo de 2025",
+          "fonte": 4
+        },
+        {
+          "marca": "documentado",
+          "nota": "Dados não treinam modelos de terceiros; hospedagem em US, UE ou AU; SOC 2 Tipo II e ISO 27001. DPA não lido",
+          "fonte": 10
+        },
+        {
+          "marca": "nao-documentado",
+          "nota": "Procuramos política de dados, DPA e treino do Zenvia Agents nas páginas do produto e da notícia; só há menção a isolamento entre contas",
+          "fonte": null
+        }
+      ]
+    },
+    {
+      "criterio": "Custo por tarefa",
+      "pergunta": "O preço é público e previsível com o volume?",
+      "celulas": [
+        {
+          "marca": "documentado",
+          "nota": "US$ 1,50 por resolução com volume contratado, US$ 2,00 sem; pode travar o limite e pausar o agente. Soma-se o assento",
+          "fonte": 1
+        },
+        {
+          "marca": "documentado",
+          "nota": "US$ 0,99 por resultado, um por conversa, com limite de gasto. Transferência por procedimento também é cobrada",
+          "fonte": 8
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Tabela de InteractionZ adicional é pública (R$ 2,50 a R$ 0,86); o vínculo com o Agents vem da notícia e o preço do Agents não foi achado",
+          "fonte": 15
+        }
+      ]
+    }
+  ],
+  "conclusao1": "Para quem já usa Zendesk ou Intercom e quer pagar por resultado, o preço está publicado e é possível fazer a conta antes de contratar. A definição de resultado muda a fatura: na Zendesk a resolução exige que não haja escalonamento e passa por verificação por modelo; na Fin, a transferência por um procedimento configurado também é cobrada. Vale perguntar ao fornecedor como o volume histórico de atendimento seria contado.",
+  "conclusao2": "Quem precisa que o agente escreva no ERP deve tratar o conector como o ponto aberto nas três. A Fin diz que o conector de dados só lê; a Zendesk e a Zenvia falam em APIs e MCP, sem conector nomeado de ERP nas fontes lidas. Para a Zenvia, o que falta é documentação técnica, política de dados e preço do produto novo: antes de decidir, peça os três por escrito.",
+  "ficha": [
+    {
+      "rotulo": "Ferramentas",
+      "valor": "Zendesk AI agents, Fin (Intercom) e Zenvia Agents"
+    },
+    {
+      "rotulo": "Categoria",
+      "valor": "Atendimento"
+    },
+    {
+      "rotulo": "Documentação consultada",
+      "valor": "Preços, ajuda, página de produto e notícia de lançamento, em dez/2026"
+    },
+    {
+      "rotulo": "Fontes",
+      "valor": "17 páginas públicas, listadas abaixo"
+    },
+    {
+      "rotulo": "Método",
+      "valor": "Leitura de documentação. Nenhuma ferramenta foi instalada ou usada"
+    },
+    {
+      "rotulo": "Limite",
+      "valor": "Quatro artigos da Zendesk são de 2025 e tratam do complemento AI agents - Advanced"
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Zendesk: preços",
+      "origem": "Zendesk",
+      "url": "https://www.zendesk.com/pricing/"
+    },
+    {
+      "titulo": "About automated resolutions for AI agents",
+      "origem": "Central de ajuda da Zendesk",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5352026794010-About-automated-resolutions-for-AI-agents"
+    },
+    {
+      "titulo": "Reviewing conversation logs for advanced AI agents",
+      "origem": "Central de ajuda da Zendesk (2025)",
+      "url": "https://second-brand.zendesk.com/hc/en-us/articles/38390947475092-Reviewing-conversation-logs-for-advanced-AI-agents"
+    },
+    {
+      "titulo": "Generative replies FAQs: Privacy and security",
+      "origem": "Central de ajuda da Zendesk (2025)",
+      "url": "https://second-brand.zendesk.com/hc/en-us/articles/38390885784596-Generative-replies-FAQs-Privacy-and-security"
+    },
+    {
+      "titulo": "Using custom authorization with the integration builder",
+      "origem": "Central de ajuda da Zendesk (2025)",
+      "url": "https://second-brand.zendesk.com/hc/en-us/articles/38391132536340-Using-custom-authorization-with-the-integration-builder"
+    },
+    {
+      "titulo": "Reviewing and managing actions for advanced AI agents",
+      "origem": "Central de ajuda da Zendesk (2025)",
+      "url": "https://second-brand.zendesk.com/hc/en-us/articles/38390940550804-Reviewing-and-managing-actions-for-advanced-AI-agents"
+    },
+    {
+      "titulo": "Fin: preços",
+      "origem": "Fin (Intercom)",
+      "url": "https://fin.ai/pricing"
+    },
+    {
+      "titulo": "Fin AI Agent outcomes",
+      "origem": "Central de ajuda da Intercom",
+      "url": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes"
+    },
+    {
+      "titulo": "View Fin AI Agent's conversations",
+      "origem": "Central de ajuda da Fin",
+      "url": "https://fin.ai/help/en/articles/13975861-view-fin-ai-agent-s-conversations"
+    },
+    {
+      "titulo": "The Fin AI Engine",
+      "origem": "Central de ajuda da Fin",
+      "url": "https://fin.ai/help/en/articles/13975771-the-fin-ai-engine"
+    },
+    {
+      "titulo": "Integrate with an identity provider and log in with SAML SSO",
+      "origem": "Central de ajuda da Fin",
+      "url": "https://fin.ai/help/en/articles/13975998-integrate-with-an-identity-provider-and-log-in-with-saml-ss"
+    },
+    {
+      "titulo": "Create data connectors for Fin",
+      "origem": "Central de ajuda da Fin",
+      "url": "https://intercom.help/fin4all/en/articles/10751648-create-data-connectors-for-fin"
+    },
+    {
+      "titulo": "Fin AI Agent explained",
+      "origem": "Central de ajuda da Intercom",
+      "url": "https://www.intercom.com/help/en/articles/7120684-fin-ai-agent-explained"
+    },
+    {
+      "titulo": "Zenvia Agents: agentes de IA autônomos",
+      "origem": "Zenvia",
+      "url": "https://zenvia.com/customer-cloud/agents/"
+    },
+    {
+      "titulo": "Zenvia: planos e preços",
+      "origem": "Zenvia",
+      "url": "https://www.zenvia.com/precos/"
+    },
+    {
+      "titulo": "Zenvia lança agentes de IA para vendas e atendimento",
+      "origem": "IT Section",
+      "url": "https://itsection.com.br/2026/11/16/zenvia-lanca-agentes-de-ia-para-vendas-e-atendimento/"
+    },
+    {
+      "titulo": "Zendesk AI agents",
+      "origem": "Zendesk",
+      "url": "https://www.zendesk.com/service/ai/ai-agents/"
+    }
+  ]
+}
