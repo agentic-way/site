@@ -1,0 +1,55 @@
+{
+  "id": "bridge-co-20-lideres-nao-sabem-quantos-agentes-75-governanca",
+  "publicado_em": "2026-12-09T07:15:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Bridge & Co.: 1 em cada 5 líderes de tecnologia não sabe quantos agentes de IA operam na empresa, e 75% veem governança inexistente ou reativa",
+  "linha": "Pesquisa brasileira com 48 lideranças de 12 setores: 67% já têm ao menos um agente em produção, 88% pretendem investir mais em IA em 2027.",
+  "linhaFina": "A amostra é pequena e não probabilística, como a própria consultoria declara; serve de indício sobre o descompasso entre investimento e controle, não de retrato do país.",
+  "fontePrimaria": "Bridge & Co., via Inforchannel",
+  "leitura": 3,
+  "resumo": [
+    "Um em cada cinco líderes de tecnologia ouvidos não sabe quantos agentes de IA operam na própria empresa, embora 67% digam ter ao menos um agente em produção.",
+    "88% preveem ampliar o investimento em IA em 2027, e 75% classificam a governança da tecnologia como inexistente ou reativa.",
+    "Os ganhos mais citados são de produtividade (83%); redução de custos aparece em 38% das respostas e novos produtos ou receita em 21%."
+  ],
+  "corpo": [
+    "A Bridge & Co., consultoria brasileira de automação, IA e dados, divulgou a pesquisa \"Avanço da IA nas empresas brasileiras\", noticiada pelo Inforchannel em 8 de dezembro. O levantamento ouviu 48 lideranças de tecnologia e negócios de 12 setores entre 7 de outubro e 13 de novembro de 2026.",
+    "Segundo a pesquisa, 67% dos entrevistados afirmam que a organização usa ao menos um agente em produção, mas um em cada cinco não sabe quantos agentes estão em operação. O CEO da consultoria, Carlos Eduardo Carvalho, atribui parte da falta de visibilidade à criação de agentes em áreas como Marketing, Vendas e Recursos Humanos, fora do fluxo tradicional de TI.",
+    "Sobre benefícios, 83% citam produtividade, 38% redução de custos e 21% novos produtos ou receita. Sobre obstáculos, 67% apontam a maturidade dos dados como desafio, contra 35% que citam limitação de orçamento; entre empresas com mais de mil funcionários, a preocupação com dados chega a 80%. Além disso, 73% dizem usar alguma ferramenta particular de IA no trabalho, índice que sobe a 86% entre executivos C-level.",
+    "A nota metodológica da fonte diz que a amostra é não probabilística e que os resultados indicam tendências entre os participantes, sem poder ser extrapolados estatisticamente para o conjunto das empresas brasileiras."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · INVENTÁRIO",
+      "titulo": "Quem não sabe quantos agentes tem não consegue medir o retorno",
+      "texto": "O próprio CEO da consultoria liga a falta de visibilidade à dificuldade de medir o retorno total do investimento. Um registro simples de agentes, donos e sistemas acessados é o primeiro controle."
+    },
+    {
+      "rotulo": "02 · CUSTO",
+      "titulo": "Produtividade individual ainda não vira resultado financeiro",
+      "texto": "A distância entre 83% (produtividade) e 38% (redução de custos) sugere ganhos pontuais por tarefa que não chegam ao caixa. Vale definir, antes de ampliar, qual custo ou receita cada agente deve mover."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Amostra pequena, autora com serviço a vender",
+      "texto": "A Bridge & Co. presta consultoria em IA e dados, e a amostra tem 48 pessoas. Os números indicam tendência entre os ouvidos; não representam as empresas brasileiras."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem tem agentes em uso, a pesquisa aponta três perguntas básicas: quantos existem, quem responde por cada um e quem paga o consumo de tokens. Se alguma ficar sem resposta, é o ponto de partida."
+  ],
+  "fontes": [
+    {
+      "titulo": "Pesquisa indica que um em cada cinco líderes não sabe quantos agentes de IA operam na própria empresa",
+      "origem": "Inforchannel · matéria sobre pesquisa da Bridge & Co. · 8 dez 2026",
+      "url": "https://inforchannel.com.br/2026/12/08/pesquisa-indica-que-um-em-cada-cinco-lideres-nao-sabe-quantos-agentes-de-ia-operam-na-propria-empresa/"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem mediu", "valor": "Bridge & Co." },
+    { "rotulo": "Amostra", "valor": "48 lideranças de tecnologia e negócios, 12 setores, Brasil" },
+    { "rotulo": "Campo", "valor": "7 de outubro a 13 de novembro de 2026" },
+    { "rotulo": "Tipo de amostra", "valor": "não probabilística; sem extrapolação estatística, segundo a fonte" },
+    { "rotulo": "Divulgação", "valor": "8 dez 2026" }
+  ]
+}
