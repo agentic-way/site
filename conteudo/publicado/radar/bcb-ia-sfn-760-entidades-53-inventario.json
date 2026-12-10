@@ -1,0 +1,59 @@
+{
+  "id": "bcb-ia-sfn-760-entidades-53-inventario",
+  "publicado_em": "2026-12-10T07:10:00-03:00",
+  "tema": "REGULAÇÃO",
+  "titulo": "Banco Central: só 53,4% das entidades financeiras que usam IA mantêm inventário dos modelos, e 27,8% passaram por auditoria interna",
+  "linha": "Levantamento do BC com 1.365 instituições achou 760 que usam IA; 91,8% querem ampliar o uso. O regulador aponta o risco de \"shadow IA\" e a lacuna de avaliação independente.",
+  "linhaFina": "Artigo do blog do Banco Central, de 8 de dezembro, apresenta os resultados dos levantamentos de 2025 e 2026 sobre IA no Sistema Financeiro Nacional. O texto trata de IA em geral, não só de agentes.",
+  "fontePrimaria": "Banco Central do Brasil",
+  "leitura": 3,
+  "resumo": [
+    "O levantamento de 2026 do BC considerou 1.365 entidades supervisionadas e identificou 760 que usam inteligência artificial; 91,8% delas pretendem ampliar o uso.",
+    "Só 53,4% das entidades que usam IA declararam ter processo para manter inventário dos modelos empregados, e 27,8% indicaram avaliação pela auditoria interna.",
+    "O BC chama a ausência de inventário de risco de \"shadow IA\": soluções fora dos fluxos formais de aprovação, gestão de riscos, segurança, conformidade e auditoria."
+  ],
+  "corpo": [
+    "O Banco Central publicou em 8 de dezembro, no BC Blog, o artigo \"Inteligência Artificial no Sistema Financeiro Nacional: da adoção acelerada à governança responsável\", de Jefferson Umebara Pelegrini e Aristides Andrade Cavalcante Neto. O texto traz os resultados dos levantamentos de 2025 e 2026. O de 2026 usou um questionário de 426 questões e considerou 1.365 entidades; o de 2025 havia considerado 606. O blog avisa que as opiniões são dos autores e não refletem necessariamente a visão do BC.",
+    "Entre as 760 entidades que usam IA em 2026, os usos mais comuns são geração de scripts e automações (75,8%), geração de código-fonte (74,5%), análise de documentos (71,3%) e chatbots para atendimento (64,3%). Na área de negócios aparecem a avaliação de risco de crédito (51,6%), a modelagem de risco de crédito (49,9%) e a análise de histórico de crédito (49,0%). O percentual de entidades com IA generativa ficou em torno de 62%, sem variação significativa.",
+    "Sobre governança, o artigo informa que 53,4% das entidades que usam IA declararam ter processo para manter inventário de modelos; 57,1% têm procedimentos complementares para gerenciar riscos; 57,8% relataram avaliações pela segunda linha de defesa nos últimos 12 meses e 27,8%, pela auditoria interna. Os autores descrevem a ausência de avaliações independentes como \"lacuna crítica\", sobretudo quando a IA passa a apoiar processos decisórios.",
+    "Em dados, 46,4% têm processo de gestão da qualidade dos dados e 32,9% têm indicadores de qualidade monitorados pela alta administração. Além disso, 43,3% dependem de dados ou informações de terceiros para operar suas soluções, contra 44% em 2025."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · INVENTÁRIO",
+      "titulo": "O regulador trata o inventário como pré-requisito de controle",
+      "texto": "O BC liga a falta de catálogo à dificuldade de saber quem responde pela ferramenta, que dados usa e que impacto pode ter. A lógica vale para qualquer empresa que tenha agentes criados por áreas diferentes."
+    },
+    {
+      "rotulo": "02 · ASSEGURAÇÃO",
+      "titulo": "Quem fornece IA a instituições financeiras deve esperar mais perguntas",
+      "texto": "Com a auditoria interna presente em 27,8% das entidades, a cobrança por avaliação independente tende a chegar aos fornecedores. Isso é leitura editorial: o artigo não anuncia nova norma."
+    },
+    {
+      "rotulo": "03 · ESCOPO",
+      "titulo": "Os números são de IA em geral, não de agentes",
+      "texto": "Os usos listados misturam geração de código, chatbots e modelos de crédito. O levantamento não mede agentes autônomos, e a amostra é de entidades supervisionadas pelo BC, não de empresas médias de outros setores."
+    }
+  ],
+  "oQueFazer": [
+    "Empresa que atende instituições financeiras, ou que vende a elas, pode antecipar o pedido: ter à mão a lista dos modelos e agentes em uso, o responsável por cada um, os dados que acessam e a última avaliação independente."
+  ],
+  "fontes": [
+    {
+      "titulo": "Inteligência Artificial no Sistema Financeiro Nacional: da adoção acelerada à governança responsável",
+      "origem": "Banco Central do Brasil · BC Blog · 8 dez 2026",
+      "url": "https://www.bcb.gov.br/noticiablogbc/54/noticia"
+    },
+    {
+      "titulo": "De crédito a combate a fraudes: BC mapeia uso de IA no sistema financeiro e alerta sobre riscos",
+      "origem": "Valor Investe · 8 dez 2026",
+      "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/noticia/2026/12/08/de-credito-a-combate-a-fraudes-bc-mapeia-uso-de-ia-no-sistema-financeiro-e-alerta-sobre-riscos.ghtml"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem mediu", "valor": "Banco Central do Brasil" },
+    { "rotulo": "Amostra", "valor": "1.365 entidades supervisionadas; 760 usam IA" },
+    { "rotulo": "Ano do levantamento", "valor": "2026 (questionário de 426 questões)" },
+    { "rotulo": "Divulgação", "valor": "8 dez 2026" }
+  ]
+}

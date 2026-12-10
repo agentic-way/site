@@ -1,0 +1,50 @@
+{
+  "id": "bridge-co-67-agente-producao-1-em-5-nao-sabe-quantos",
+  "publicado_em": "2026-12-10T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Bridge & Co.: um em cada cinco líderes de tecnologia não sabe quantos agentes de IA há na empresa; 75% veem governança inexistente ou reativa",
+  "linha": "Pesquisa da consultoria brasileira ouviu 48 líderes em 12 setores: 67% têm ao menos um agente em produção e 88% pretendem ampliar investimentos em IA em 2027.",
+  "linhaFina": "Amostra pequena e feita por empresa que vende consultoria em IA e dados. Os números servem como indício, não como retrato do mercado brasileiro.",
+  "fontePrimaria": "Bridge & Co., via Inforchannel",
+  "leitura": 3,
+  "resumo": [
+    "Um em cada cinco líderes de tecnologia ouvidos não sabe quantos agentes de IA operam na própria empresa, embora 67% digam ter ao menos um agente em produção.",
+    "88% pretendem ampliar investimentos em IA em 2027, e 75% classificam a governança da tecnologia como inexistente ou reativa.",
+    "73% usam alguma ferramenta particular de IA no trabalho, índice que chega a 86% entre os C-levels."
+  ],
+  "corpo": [
+    "A Bridge & Co., consultoria brasileira de automação, IA e dados, divulgou a pesquisa \"Avanço da IA nas empresas brasileiras\". Segundo a Inforchannel, que publicou os resultados em 8 de dezembro, o levantamento ouviu 48 lideranças de tecnologia e negócios de 12 setores, entre 7 de outubro e 13 de novembro de 2026.",
+    "Dos entrevistados, 67% afirmam que a organização já usa ao menos um agente em produção, e um em cada cinco não sabe quantos agentes estão em operação. O CEO da empresa, Carlos Eduardo Carvalho, atribui parte da falta de visibilidade à descentralização: áreas como Marketing, Vendas e Recursos Humanos criam aplicações fora do fluxo tradicional da TI. Ele também cita a dúvida sobre quem é dono do orçamento de consumo de tokens.",
+    "Sobre resultado, 83% citam ganho de produtividade, 38% redução de custos e 21% novos produtos ou receita. Para 67%, a maturidade dos dados é desafio para adotar IA, contra 35% que citam limite de orçamento; entre empresas com mais de mil funcionários, a preocupação com dados chega a 80%."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · VISIBILIDADE",
+      "titulo": "Contar os agentes vem antes de medir o retorno",
+      "texto": "O próprio CEO da pesquisadora liga a falta de inventário à dificuldade de medir o retorno total do investimento. O mesmo ponto aparece no levantamento do Banco Central sobre IA no sistema financeiro, publicado no mesmo dia."
+    },
+    {
+      "rotulo": "02 · CUSTO",
+      "titulo": "Alguém precisa responder pelo gasto com tokens",
+      "texto": "Com agentes espalhados por áreas, o consumo se fragmenta. Definir o dono do orçamento é uma decisão de gestão, não de tecnologia."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Amostra pequena, autor com interesse",
+      "texto": "48 respondentes não permitem generalizar, e a Bridge & Co. vende serviços de IA e dados. Os percentuais indicam tendência entre lideranças que aceitaram responder, não o comportamento do mercado."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Um em cada cinco líderes não sabe quantos agentes de IA operam na própria empresa",
+      "origem": "Inforchannel · 8 dez 2026",
+      "url": "https://inforchannel.com.br/2026/12/08/pesquisa-indica-que-um-em-cada-cinco-lideres-nao-sabe-quantos-agentes-de-ia-operam-na-propria-empresa/"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem mediu", "valor": "Bridge & Co." },
+    { "rotulo": "Amostra", "valor": "48 lideranças de tecnologia e negócios, 12 setores, Brasil" },
+    { "rotulo": "Campo", "valor": "7 de outubro a 13 de novembro de 2026" },
+    { "rotulo": "Divulgação", "valor": "8 dez 2026" }
+  ]
+}
