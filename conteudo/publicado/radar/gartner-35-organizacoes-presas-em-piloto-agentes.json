@@ -1,0 +1,54 @@
+{
+  "id": "gartner-35-organizacoes-presas-em-piloto-agentes",
+  "publicado_em": "2026-12-09T07:15:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Gartner: 35% das organizações restringem a IA a poucas áreas de produção e seguem presas na fase de piloto",
+  "linha": "Pesquisa com 298 líderes de infraestrutura e operações aponta modelo operacional, não tecnologia, como gargalo; 31% citam a falta de ROI mensurável como principal barreira.",
+  "linhaFina": "A Gartner recomenda governança para sistemas autônomos, métricas de valor além do ROI e redesenho do modelo operacional, e projeta que 70% das empresas terão agentes na operação de TI até 2029.",
+  "fontePrimaria": "Gartner",
+  "leitura": 3,
+  "resumo": [
+    "35% das organizações restringem a IA a poucas áreas específicas de produção, o que a Gartner interpreta como estar presa na fase de piloto.",
+    "31% dos líderes de infraestrutura e operações citam a incapacidade de demonstrar valor ou ROI mensurável como principal barreira para escalar.",
+    "A Gartner projeta que, até 2029, 70% das empresas terão agentes de IA na operação de infraestrutura de TI, contra menos de 5% em 2025."
+  ],
+  "corpo": [
+    "A Gartner divulgou em 8 de dezembro, na conferência de Infraestrutura, Operações e Nuvem em Las Vegas, uma pesquisa com 298 líderes seniores de tecnologia responsáveis por infraestrutura e operações (I&O) e estratégia de IA. O levantamento foi feito entre junho e agosto de 2026.",
+    "Segundo a consultoria, as empresas continuam investindo em IA e em sistemas agênticos, mas têm dificuldade para escalar além de casos de uso restritos. O vice-presidente analista Mark Margevicius afirma que muitas firmas \"acreditam ter um problema de IA quando na verdade têm um problema de modelo operacional\", e que tentam escalar sistemas autônomos com processos desenhados para pessoas.",
+    "A Gartner recomenda três ações: estabelecer governança para sistemas autônomos, com regras sobre como agentes decidem e quando um humano intervém; trocar o foco de métricas de ROI para métricas de valor, como velocidade de decisão e resiliência; e redesenhar o modelo operacional para a era agêntica.",
+    "A previsão de que 70% das empresas terão agentes na operação de infraestrutura de TI em 2029 vem da própria Gartner, assim como a definição de \"preso em piloto\" usada no título."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ESCALA",
+      "titulo": "O limite pode estar no processo, não no modelo",
+      "texto": "Se a leitura da Gartner estiver certa, trocar de ferramenta não destrava a escala: é preciso rever quem decide, quem aprova e como o trabalho é coordenado entre pessoas e agentes."
+    },
+    {
+      "rotulo": "02 · MEDIDA",
+      "titulo": "Sem métrica de valor, o piloto não vira programa",
+      "texto": "Quase um terço cita a falta de valor demonstrável como barreira. Definir de antemão o que cada agente deve mudar na operação ajuda a decidir se ele sai do piloto."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Pesquisa global, sem recorte para o Brasil",
+      "texto": "O comunicado não informa países nem tamanho das empresas. A leitura para empresa média brasileira é por analogia, e a Gartner vende aconselhamento sobre o tema."
+    }
+  ],
+  "oQueFazer": [
+    "Quem tem pilotos de agentes pode listar, para cada um, a área em que roda, o responsável, o critério para ampliar e o que seria preciso mudar no processo para isso acontecer."
+  ],
+  "fontes": [
+    {
+      "titulo": "Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase",
+      "origem": "Gartner · comunicado · 8 dez 2026",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem mediu", "valor": "Gartner" },
+    { "rotulo": "Amostra", "valor": "298 líderes seniores de infraestrutura e operações e estratégia de IA" },
+    { "rotulo": "Campo", "valor": "junho a agosto de 2026" },
+    { "rotulo": "Divulgação", "valor": "8 dez 2026" }
+  ]
+}
