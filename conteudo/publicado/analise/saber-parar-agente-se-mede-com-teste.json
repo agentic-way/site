@@ -1,0 +1,67 @@
+{
+  "id": "saber-parar-agente-se-mede-com-teste",
+  "publicado_em": "2026-12-11T07:00:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "A empresa que diz saber parar o agente ainda não testou",
+  "linhaFina": "Na EY, 65% dizem poder parar um agente de imediato. Na RSA, só 21,4% revogam o acesso de um agente comprometido em menos de uma hora. A diferença está entre dizer e medir.",
+  "frase": "Confiança declarada não para um agente. O que para é uma revogação que alguém já cronometrou.",
+  "leitura": 5,
+  "tese": [
+    "A resposta mais comum sobre controle de agentes, \"sim, conseguimos parar\", é autodeclarada. Quando uma pesquisa mede o tempo de revogação em vez de perguntar, o número cai muito.",
+    "Ter regras, responsáveis e estruturas de governança, sem capacidade operacional de detectar e reverter, quase não mudou o resultado nos dados da EY: 39% relatam erro de agente que chegou a produzir efeito, contra 41% sem governança.",
+    "Antes de ampliar a autonomia de qualquer agente, a empresa média deve fazer um teste de parada: escolher um agente, revogar o acesso e anotar quanto tempo levou e quem executou."
+  ],
+  "p1": "Duas pesquisas divulgadas na primeira semana de dezembro fazem perguntas parecidas sobre controle de agentes de IA e chegam a números que parecem de mundos diferentes. Na EY, 65% dos respondentes dizem que a organização consegue parar um agente de imediato ou revogar o acesso dele. Na RSA, só 21,4% conseguem revogar totalmente o acesso de um agente comprometido em menos de uma hora; 27% levam mais de um dia e 2,2% não têm como fazer isso.",
+  "p2": "As duas pesquisas não medem a mesma coisa, e vou tratar essa diferença como parte do argumento, não como nota de rodapé. Mas a distância entre elas aponta para algo que decisores de empresa média costumam tratar como resolvido: a certeza de que, se der errado, alguém desliga. Meu argumento é que essa certeza raramente foi testada.",
+  "h1": "A confiança aparece onde a medição não chegou",
+  "p3": "A EY ouviu 1.754 executivos de organizações com receita anual de pelo menos US$ 250 milhões e avisa que os resultados são autodeclarados. A pergunta é se a organização diz poder parar o agente. A própria EY registra uma pista sobre o valor dessa resposta: só 46% dos CEOs dizem que a empresa poderia parar um agente de imediato, contra 67% dos demais executivos do alto escalão. A EY lê isso como distância do detalhe operacional ou como um critério mais exigente do que significa \"imediato\".",
+  "p4": "A RSA, com 2.551 líderes de TI, segurança, IA, identidade e conformidade em nove países, mostra o mesmo padrão por outro caminho. Cerca de três quartos se dizem muito confiantes de que identificam todos os agentes do ambiente (74%) e controlam o que eles podem fazer (73%). Só um terço vincula a maioria dos agentes a um responsável humano identificável. E os mais confiantes relataram mais incidentes com agentes (49%) do que os menos confiantes (17%).",
+  "destaque": "A confiança de quem responde à pesquisa não é um mecanismo de controle.",
+  "h2": "Ter regra não é ter capacidade de parar",
+  "p5": "O dado da EY que mais me interessa está em outro ponto do estudo. A EY separou as organizações em grupos conforme tenham controles consistentes (regras, responsáveis, estruturas), capacidade operacional (monitorar, detectar, reverter) ou os dois. Entre as que têm controles consistentes mas capacidade operacional mais fraca, 17% do total, 39% relatam que um erro de agente chegou a produzir efeito. Entre as que têm governança fraca nos dois eixos, são 41%. Entre as que têm os dois, 23%.",
+  "p6": "Lido com cuidado, porque a EY lembra que todas as comparações são associações e não provam causa, o resultado sugere que escrever a política muda pouco o desfecho. A diferença aparece quando a empresa consegue ver o que o agente faz agora, detectar o desvio e desfazer. Só 6% das organizações da pesquisa têm essa cadeia completa. E esse grupo não erra menos: a EY diz que ele relata erros e quase erros com a mesma frequência dos demais. A diferença é que, entre os que relataram uma ação incorreta, 77% pararam cada uma antes de produzir efeito, contra 62% nas outras.",
+  "h3": "O teste custa uma tarde, e a resposta vale mais que o questionário",
+  "p7": "A RSA, que vende produto de identidade para agentes, termina o relatório com uma sugestão que dispensa produto: escolher um agente, revogar o acesso e cronometrar. Se passar de uma hora, a empresa já sabe por onde começar. A EY recomenda o mesmo em outras palavras: ensaiar a parada em condições realistas, testando também a pessoa de plantão, se ela distingue comportamento normal de descontrole e se tem autoridade para agir. Para uma empresa média, a versão mínima é pequena. Quem revoga? Em que sistema? O agente continua acessando algo por outro caminho, como uma chave guardada em outra ferramenta? Quanto tempo passa até a última porta fechar?",
+  "contra": "Os dois números não são comparáveis e eu os pus lado a lado de propósito. A EY pergunta se a organização pode parar um agente de imediato ou revogar o acesso; a RSA mede em quanto tempo ela revoga totalmente o acesso de um agente comprometido. Parar uma execução pode ser rápido mesmo quando a revogação completa de credenciais espalhadas leva dias. As amostras também diferem: a EY ouviu executivos de empresas grandes em 25 países, a RSA, líderes técnicos em nove países, e nenhuma delas é recorte do Brasil nem de empresa média. Há ainda o interesse de quem publica: a RSA vende identidade de agentes e a EY presta consultoria sobre controles, e ambas têm motivo para mostrar que o problema é grande. A correlação entre confiança e incidentes tem leitura inversa possível, que a própria RSA admite: quem já teve incidente pode ter investido em controle depois, e por isso reportar mais incidentes não prova que a confiança causa o problema. Se o teste de parada na sua empresa der minutos, a tese não se aplica ao seu caso, e é para isso que ele serve.",
+  "fechamento": "Antes de ampliar a autonomia do próximo agente, eu faria o teste de parada e anotaria o tempo, quem executou e o que sobrou ativo. Repetiria depois de cada mudança relevante de acesso ou de fornecedor, como se faz com o teste de restauração de backup. Se o resultado for ruim, ele diz onde investir antes de comprar mais um agente. Se for bom, a empresa passa a ter um número próprio, e não o de uma pesquisa, para responder quando alguém perguntar se dá para parar.",
+  "pontos": [
+    {
+      "rotulo": "01 · TESTE",
+      "titulo": "Revogue um agente de verdade",
+      "texto": "Escolha um agente em produção, em horário combinado, e revogue o acesso dele. Cronometre até a última credencial deixar de funcionar, inclusive as guardadas em outras ferramentas."
+    },
+    {
+      "rotulo": "02 · RESPONSÁVEL",
+      "titulo": "Nomeie quem aperta o botão",
+      "texto": "Cada agente precisa de uma pessoa identificada, com autoridade para parar sem pedir licença. Na RSA, só um terço das organizações liga a maioria dos agentes a um responsável."
+    },
+    {
+      "rotulo": "03 · REPETIÇÃO",
+      "titulo": "Refaça a cada mudança de acesso",
+      "texto": "Troca de fornecedor, nova integração ou nova permissão mudam o tempo de parada. Guarde o resultado de cada teste para comparar com o seguinte."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "The agentic AI paradox: control isn't a brake, it's an accelerator",
+      "origem": "EY · relatório, n=1.754 · 3 dez 2026",
+      "url": "https://www.ey.com/en_gl/insights/ai/the-agentic-ai-paradox-control-isnt-a-brake-its-an-accelerator"
+    },
+    {
+      "titulo": "Todo agente de IA precisa de um responsável: o que 2.551 líderes de segurança nos disseram sobre os riscos dos agentes",
+      "origem": "RSA · blog oficial sobre o relatório RSA ID IQ 2027 · 4 dez 2026",
+      "url": "https://www.rsa.com/pt_br/resources/blog/zero-trust/ai-agent-security-risks-2027-rsa-id-iq-report/"
+    },
+    {
+      "titulo": "EY Survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth",
+      "origem": "EY · comunicado via PR Newswire · 3 dez 2026",
+      "url": "https://www.prnewswire.com/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957185.html"
+    }
+  ],
+  "baseadoEm": [
+    "ey-trust-agentic-ai-99-incidente-6-controle",
+    "ey-agentes-41-decisoes-6-cadeia-de-controle",
+    "ey-confianca-agentes-41-decisoes-99-incidente",
+    "rsa-id-iq-2027-40-incidente-agente-21-revogam-1-hora"
+  ]
+}
