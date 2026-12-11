@@ -1,0 +1,61 @@
+{
+  "id": "algar-142-agentes-59-milhoes-ebitda-460-mil-horas",
+  "publicado_em": "2026-12-11T07:30:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Algar diz ter 142 agentes de IA em operação, com R$ 59 milhões de impacto no Ebitda em três anos",
+  "linha": "Segundo a operadora, em entrevista ao Mobile Time, os agentes somam economia de 460 mil horas de trabalho. Os números são da própria Algar.",
+  "linhaFina": "A Algar descreve agentes sob medida para faturamento, atendimento B2B, banda larga e equipe de campo, criados por um centro de excelência interno.",
+  "fontePrimaria": "Algar, via Mobile Time",
+  "leitura": 3,
+  "resumo": [
+    "A Algar informa ao Mobile Time que tem 142 agentes de IA em operação em suporte técnico, vendas e emissão de faturas.",
+    "Em três anos, segundo a empresa, os agentes somam R$ 59 milhões de impacto positivo no Ebitda e economia de 460 mil horas de trabalho.",
+    "Os casos mais detalhados são o Billy (faturas B2B), a Ana (atendimento empresarial) e o Taos (diagnóstico de banda larga)."
+  ],
+  "corpo": [
+    "Em reportagem publicada em 10 de dezembro, o Mobile Time relata que a Algar tem 142 agentes de inteligência artificial na operação. Os números de impacto são informados pela própria operadora ao veículo: R$ 59 milhões de impacto positivo no Ebitda e 460 mil horas de trabalho economizadas em três anos.",
+    "A estratégia descrita é identificar casos de uso específicos nos processos e desenvolver agentes sob medida, a cargo de um Centro de Excelência em IA e Automação. O Billy confere a primeira fatura emitida para clientes pessoa jurídica: segundo a Algar, resolveu preventivamente mais de 70% dos erros de faturamento antes de chegarem ao cliente, reduziu a análise de faturas complexas de 30 minutos para 1 minuto e cortou em 50% as contestações no segmento B2B, com R$ 8 milhões de ganho em Opex.",
+    "A Ana atende clientes empresariais, foi desenvolvida com apoio de parceiros como a Logicallis e, de acordo com a empresa, reduziu em 75% o custo operacional de atendimento e em 30% o tempo médio de atendimento. Na banda larga, o Taos, conectado aos sistemas do serviço, tenta resolver problemas remotamente: no primeiro mês fez 57 mil ordens de serviço, com economia de R$ 8,3 milhões e payback de 15 dias, segundo a Algar. Quando não resolve, aciona a Lina, que abre a ordem de serviço e confirma a visita com o cliente, e a empresa diz ter cortado em 30% as visitas técnicas improdutivas."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · MODELO",
+      "titulo": "Muitos agentes pequenos, cada um ligado a um processo",
+      "texto": "O relato descreve agentes encadeados (Taos aciona Lina) e restritos a uma tarefa, em vez de um único assistente genérico."
+    },
+    {
+      "rotulo": "02 · MEDIDA",
+      "titulo": "Cada agente tem um indicador próprio",
+      "texto": "Erros de fatura, custo de atendimento, visitas improdutivas: o ganho é medido no processo, o que facilita comparar com a situação anterior."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Os números não foram auditados por terceiros",
+      "texto": "Todos os resultados vêm da Algar, em entrevista. A reportagem não informa metodologia nem o período de cada medição."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem avalia agentes na própria empresa, o caso sugere escolher um processo com indicador já medido (erro, tempo, custo por atendimento) antes de definir o agente."
+  ],
+  "fontes": [
+    {
+      "titulo": "Algar tem 142 agentes de IA em operação",
+      "origem": "Mobile Time · reportagem · 10 dez 2026",
+      "url": "https://www.mobiletime.com.br/noticias/10/12/2026/algar-142-agentes-de-ia/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Algar (informado ao Mobile Time)"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada por terceiros"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "10 dez 2026"
+    }
+  ]
+}
