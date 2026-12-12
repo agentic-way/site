@@ -1,0 +1,67 @@
+{
+  "id": "uipath-febraban-52-bancos-agentes-4-larga-escala",
+  "publicado_em": "2026-12-11T07:30:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "UiPath, citando a Pesquisa Febraban 2026: 13 de 25 bancos têm agentes de IA, e só quatro operam em larga escala",
+  "linha": "Dos 13 bancos com agentes, nove estão em escala pequena ou piloto. A leitura é da UiPath, fornecedora de automação, sobre dados da Febraban com a Deloitte.",
+  "linhaFina": "Automação de processos internos lidera os usos citados (76% de 17 entidades); a barreira apontada é ligar sistemas e etapas, não colocar o agente para funcionar.",
+  "fontePrimaria": "UiPath, sobre a Pesquisa Febraban de Tecnologia Bancária 2026 (Deloitte)",
+  "leitura": 3,
+  "resumo": [
+    "Segundo a UiPath, 13 dos 25 bancos da Pesquisa Febraban de Tecnologia Bancária 2026 têm agentes autônomos ou semiautônomos (52%).",
+    "Nove mantêm iniciativas pequenas ou pilotos; quatro operam em larga escala, com valor econômico mensurável.",
+    "Em um recorte de 17 entidades, 76% citam automação de processos internos, 71% atendimento a clientes e suporte a equipes, e 47% risco e conformidade."
+  ],
+  "corpo": [
+    "Em dezembro, a UiPath divulgou leituras da Pesquisa Febraban de Tecnologia Bancária 2026, feita com a Deloitte. A notícia chegou pelo Brasil Inovador e pelo Specs, publicados em 10 de dezembro; o relatório da Febraban em si não foi consultado, e a UiPath vende automação, o que a interessa no tema.",
+    "Segundo a UiPath, 13 dos 25 bancos avaliados têm agentes autônomos ou semiautônomos em funcionamento. Desses, nove mantêm iniciativas de pequena escala ou fase piloto e apenas quatro relatam maturidade corporativa com geração mensurável de valor econômico.",
+    "A principal barreira apontada é passar de tarefas isoladas para fluxos contínuos, o que exige conectar sistemas legados e áreas diferentes. No recorte de 17 entidades, a automação de processos internos aparece em 76% das menções, atendimento a clientes e suporte a equipes em 71% cada, e análise de risco e conformidade em 47%."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ESCALA",
+      "titulo": "Ter agente não é o mesmo que ter processo automatizado",
+      "texto": "A maioria dos bancos com agentes continua em piloto ou escala pequena, segundo a leitura da UiPath."
+    },
+    {
+      "rotulo": "02 · INTEGRAÇÃO",
+      "titulo": "O gargalo citado é a ligação entre sistemas",
+      "texto": "Empresas médias com ERP e planilhas separados enfrentam a mesma barreira, em outra proporção."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Leitura de fornecedor, sobre pesquisa que não lemos",
+      "texto": "Os percentuais vêm da UiPath via imprensa. Vale conferir no relatório da Febraban antes de usá-los em decisão."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "UiPath relata que 52% dos bancos usam agentes de IA no Brasil e detalha gargalos de escala",
+      "origem": "Brasil Inovador · reportagem · 10 dez 2026",
+      "url": "https://brasilinovador.com.br/uipath-relata-que-52-dos-bancos-usam-agentes-de-ia-no-brasil-e-detalha-gargalos-de-escala"
+    },
+    {
+      "titulo": "Agentes de IA chegam a 52% dos bancos consultados, mas só quatro operam em larga escala",
+      "origem": "Specs · reportagem · 10 dez 2026",
+      "url": "https://specs.ia.br/noticia/agentes-de-ia-chegam-a-52-dos-bancos-consultados-mas-so-quatro-operam-em-larga-escala"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Febraban, com a Deloitte (via UiPath)"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "25 bancos; recorte de 17 entidades para os usos"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "relatório original não consultado"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "10 dez 2026"
+    }
+  ]
+}

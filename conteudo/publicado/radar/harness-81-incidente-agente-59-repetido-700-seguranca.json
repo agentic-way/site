@@ -1,0 +1,70 @@
+{
+  "id": "harness-81-incidente-agente-59-repetido-700-seguranca",
+  "publicado_em": "2026-12-11T07:30:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Harness: 81% das organizações tiveram incidente com agente de IA no ano, e 59% mais de um",
+  "linha": "Pesquisa com 700 profissionais de segurança em cinco países, encomendada pela Harness, também aponta agentes desconhecidos pela TI em atendimento, vendas e marketing.",
+  "linhaFina": "A Sapio Research ouviu 700 responsáveis por segurança em setembro, nos EUA, Reino Unido, França, Alemanha e Índia. A Harness vende plataforma de desenvolvimento e segurança.",
+  "fontePrimaria": "Harness / Sapio Research",
+  "leitura": 3,
+  "resumo": [
+    "81% dos entrevistados tiveram um incidente ligado a agentes de IA nos últimos 12 meses, e 59% tiveram mais de um.",
+    "62% tiveram agente acessando dados ou sistemas fora do escopo previsto.",
+    "62% encontraram agentes em atendimento, vendas ou marketing que a segurança ou a TI não conhecia, segundo a cobertura do Help Net Security."
+  ],
+  "corpo": [
+    "A Harness divulgou em 9 de dezembro o relatório The State of AI Agent Security 2026. A pesquisa foi feita pela Sapio Research em setembro de 2026, com 700 responsáveis e profissionais de segurança: 300 nos Estados Unidos e 100 em cada um de Reino Unido, França, Alemanha e Índia. Não há respondentes do Brasil.",
+    "Segundo a Harness, 81% tiveram incidente relacionado a agente nos últimos 12 meses e 59%, mais de um; 62% tiveram agente acessando dados ou sistemas fora do escopo, e 66% descobriram agentes de desenvolvimento de software que a segurança desconhecia. Para 80%, agentes não autorizados são um ponto cego maior do que foi a TI paralela.",
+    "O Help Net Security, que cobriu o relatório em 11 de dezembro, acrescenta que 62% encontraram agentes em atendimento, vendas ou marketing não conhecidos pela TI, e que só 52% dizem que os desenvolvedores dão à segurança a chance de revisar o agente antes da produção. Segundo a reportagem, a maioria dos respondentes defende exigir por lei um botão de desligamento controlado por pessoas."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · INVENTÁRIO",
+      "titulo": "Agente criado por área de negócio entra sem revisão",
+      "texto": "Finanças, RH e atendimento podem implantar agentes sem aprovação formal, com acesso a dados sensíveis."
+    },
+    {
+      "rotulo": "02 · ESCOPO",
+      "titulo": "Definir o que o agente pode acessar vale mais do que o que ele deve fazer",
+      "texto": "O acesso fora do escopo é o incidente mais citado na pesquisa."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Amostra sem Brasil e de quem vende governança",
+      "texto": "Os números descrevem organizações de cinco países e a Harness tem interesse em segurança de agentes. Servem de alerta, não de média brasileira."
+    }
+  ],
+  "oQueFazer": [
+    "Antes de ampliar o uso, liste quais agentes existem, quem os criou e a que sistemas e dados cada um tem acesso."
+  ],
+  "fontes": [
+    {
+      "titulo": "New Harness Report Finds AI Agents Are Causing Repeat Security Incidents Inside the Enterprise",
+      "origem": "Harness · comunicado · 9 dez 2026",
+      "url": "https://www.harness.io/press-and-news/new-harness-report-finds-ai-agents-are-causing-repeat-security-incidents-inside-the-enterprise"
+    },
+    {
+      "titulo": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+      "origem": "Help Net Security · reportagem · 11 dez 2026",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Sapio Research, a pedido da Harness"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "700 profissionais de segurança em 5 países"
+    },
+    {
+      "rotulo": "Campo",
+      "valor": "setembro de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "9 dez 2026"
+    }
+  ]
+}
