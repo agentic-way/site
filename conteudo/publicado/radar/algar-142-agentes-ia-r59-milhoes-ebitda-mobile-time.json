@@ -1,0 +1,62 @@
+{
+  "id": "algar-142-agentes-ia-r59-milhoes-ebitda-mobile-time",
+  "publicado_em": "2026-12-12T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Algar diz ao Mobile Time que 142 agentes de IA somam R$ 59 milhões de impacto no Ebitda em três anos",
+  "linha": "A operadora informa 460 mil horas economizadas e detalha agentes de faturamento, atendimento B2B e banda larga, como o Billy e o Taos. Os números são da própria empresa.",
+  "linhaFina": "Em entrevista ao Mobile Time, a diretora Zaima Milazzo descreve agentes feitos sob medida por um Centro de Excelência, mais uma ferramenta liberada para as áreas criarem os seus.",
+  "fontePrimaria": "Algar, via Mobile Time",
+  "leitura": 3,
+  "resumo": [
+    "A Algar diz ter 142 agentes de IA em operação, com R$ 59 milhões de impacto positivo no Ebitda e 460 mil horas de trabalho economizadas em três anos.",
+    "O agente Billy confere a primeira fatura de clientes empresariais e, segundo a empresa, resolveu preventivamente mais de 70% dos erros e reduziu em 50% as contestações no B2B.",
+    "Os números foram informados pela Algar ao Mobile Time; a matéria não cita auditoria externa."
+  ],
+  "corpo": [
+    "A Algar informou ao Mobile Time, em matéria de 10 de dezembro de 2026, que tem 142 agentes de inteligência artificial em operação em áreas como suporte técnico, vendas e emissão de faturas. Em três anos, eles somam R$ 59 milhões de impacto positivo no Ebitda e 460 mil horas de trabalho economizadas, segundo a operadora.",
+    "A estratégia citada é identificar casos de uso específicos e desenvolver agentes sob medida, por meio de um Centro de Excelência em IA e Automação. O Billy, o primeiro, confere a primeira fatura de clientes pessoa jurídica: resolveu preventivamente mais de 70% dos erros de faturamento, reduziu a análise de faturas complexas de 30 minutos para 1 minuto, diminuiu em 50% as contestações no B2B e gerou R$ 8 milhões em ganhos de Opex. A Ana, agente de atendimento a clientes empresariais feita com apoio da Logicallis, reduziu em 75% o custo operacional de atendimento e em 30% o tempo médio de atendimento.",
+    "Na banda larga fixa, o Taos analisa a causa dos problemas e tenta resolvê-los remotamente: no primeiro mês fez 57 mil ordens de serviço, com economia de R$ 8,3 milhões e payback de 15 dias. A Lina abre a ordem de serviço quando o Taos não resolve e confirma a visita com o cliente, o que reduziu em 30% as visitas técnicas improdutivas. A Manu, no aplicativo dos técnicos, cortou em 60% o tempo de configuração de modems em campo, com 9 mil atendimentos de maio a agosto.",
+    "A Algar também liberou uma ferramenta de vibe coding para que as áreas criem seus próprios agentes mais simples. O Max, que acompanha as metas dos técnicos, foi feito assim, segundo a diretora."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · MÉTODO",
+      "titulo": "Um agente por problema, cada um com sua medida",
+      "texto": "Os resultados são citados por agente e por processo, e não como ganho genérico de IA. É o formato que permite a outra empresa comparar com o próprio caso."
+    },
+    {
+      "rotulo": "02 · GOVERNANÇA",
+      "titulo": "Centro de Excelência e liberdade para as áreas convivem",
+      "texto": "A empresa mantém uma equipe central para os casos complexos e libera ferramenta para casos simples. A matéria não diz como controla os agentes criados pelas áreas."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Número da empresa, sem conferência externa",
+      "texto": "R$ 59 milhões e 460 mil horas são estimativas da Algar. A matéria não informa como o impacto no Ebitda foi calculado."
+    }
+  ],
+  "oQueFazer": [
+    "Ao comparar com a sua operação, peça o mesmo recorte: processo, medida antes e depois, e quem calculou o ganho."
+  ],
+  "fontes": [
+    {
+      "titulo": "Algar tem 142 agentes de IA em operação",
+      "origem": "Mobile Time · 10 dez 2026",
+      "url": "https://www.mobiletime.com.br/noticias/10/12/2026/algar-142-agentes-de-ia/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem afirma",
+      "valor": "Algar, em entrevista ao Mobile Time"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "números informados pela empresa, sem auditoria externa citada"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "10 dez 2026"
+    }
+  ]
+}
