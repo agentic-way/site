@@ -1,0 +1,65 @@
+{
+  "id": "hpe-sapio-82-agentes-21-acoes-autonomas-producao",
+  "publicado_em": "2026-12-12T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Pesquisa da HPE: 82% testam ou usam agentes de IA, mas só 21% deixam que ajam sozinhos em produção",
+  "linha": "Levantamento com 2.450 gestores de TI: 60% veem valor de negócio medido na IA, mas só 20% enxergam de ponta a ponta a relação entre custo, uso e valor.",
+  "linhaFina": "A HPE contratou a Sapio Research em setembro de 2026 para ouvir decisores de TI em empresas com mais de 200 funcionários na América do Norte, Europa e Ásia-Pacífico.",
+  "fontePrimaria": "HPE / Sapio Research",
+  "leitura": 3,
+  "resumo": [
+    "82% das organizações pilotam ou usam IA agêntica, mas só 21% permitem ações autônomas em fluxos de produção.",
+    "Só 10% permitem decisão totalmente autônoma da IA, e em fluxos selecionados.",
+    "60% relatam valor de negócio medido com IA, mas só 20% têm visão de ponta a ponta de custo, uso e valor."
+  ],
+  "corpo": [
+    "A HPE divulgou em 9 de dezembro de 2026 a terceira edição anual da sua pesquisa sobre adoção de IA. A Sapio Research ouviu, em setembro, 2.450 decisores seniores de TI de organizações com mais de 200 funcionários na América do Norte, Europa e Ásia-Pacífico. O Brasil não é citado como mercado separado.",
+    "Oito em cada dez organizações pilotam ou usam IA agêntica, contra 48% que diziam explorar o tema na edição anterior. Só 21% permitem que ações autônomas sejam disparadas ou executadas em fluxos de produção e só 10% aceitam decisão totalmente autônoma, em fluxos selecionados. 62% mantêm as decisões com humanos ou compartilhadas.",
+    "Sobre controle: 93% dizem confiar que detectam, respondem e se recuperam de comportamento não intencional da IA, e 80% dizem ter visibilidade e controle suficientes, mas só 38% têm procedimentos de resposta a incidentes. Em economia, 60% relatam valor de negócio medido e 20% têm visão de ponta a ponta de custo, uso e valor. Quase 90% têm estratégia formal de IA, mas só 50% a ligam a um modelo operacional para toda a empresa, e só 36% atrelam metas de IA a resultados de negócio mensuráveis."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · AUTORIDADE",
+      "titulo": "A decisão de dar autonomia ao agente ainda é mais rara que o piloto",
+      "texto": "A distância entre 82% e 21% mostra que a maioria mantém uma pessoa no fluxo. Para a empresa média, isso reforça começar com aprovação humana e ampliar com histórico."
+    },
+    {
+      "rotulo": "02 · CUSTO",
+      "titulo": "Valor medido sem custo visível pouco ajuda",
+      "texto": "Dizer que a IA gera valor é diferente de saber quanto custa cada uso. Só um em cada cinco enxerga a relação completa."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A HPE vende infraestrutura e propõe o roteiro de prontidão",
+      "texto": "A pesquisa termina em cinco testes de prontidão, incluindo infraestrutura, proposta pela própria fornecedora. Os números podem estar corretos, e o enquadramento favorece quem vende o que a pesquisa recomenda."
+    }
+  ],
+  "oQueFazer": [
+    "Liste os fluxos em que o agente já executa ação sem aprovação e confirme se há procedimento de resposta a incidente para cada um."
+  ],
+  "fontes": [
+    {
+      "titulo": "HPE Research Highlights Agentic AI Deployment Is Moving Faster Than Enterprise Readiness",
+      "origem": "HPE · comunicado · 9 dez 2026",
+      "url": "https://www.businesswire.com/news/home/20261209655131/en/HPE-Research-Highlights-Agentic-AI-Deployment-Is-Moving-Faster-Than-Enterprise-Readiness"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Sapio Research, contratada pela HPE"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "2.450 decisores de TI, empresas com 200+ funcionários"
+    },
+    {
+      "rotulo": "Campo",
+      "valor": "setembro de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "9 dez 2026"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "febraban-deloitte-agentes-bancos-16-larga-escala",
+  "publicado_em": "2026-12-12T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Pesquisa Febraban/Deloitte: só 16% dos bancos usam agentes de IA em larga escala com captura de valor",
+  "linha": "Dos 25 bancos da pesquisa, 16% usam agentes em larga escala e 36% em pequena escala. Automação de processos internos (76%) e atendimento (71%) lideram os usos.",
+  "linhaFina": "Volume 2 da Pesquisa Febraban de Tecnologia Bancária 2026, feita pela Deloitte, trata a adoção de agentes como estágio inicial e a escala como principal desafio.",
+  "fontePrimaria": "Febraban / Deloitte",
+  "leitura": 3,
+  "resumo": [
+    "16% dos bancos pesquisados usam agentes de IA em grande escala, com captura efetiva de valor; 36% usam em pequena escala e 16% em caráter experimental.",
+    "Os usos mais citados, em recorte de 17 bancos, são automação de processos internos (76%), atendimento ao cliente (71%) e suporte a equipes (71%).",
+    "A própria pesquisa descreve a adoção como estágio inicial e a escalabilidade como o principal desafio."
+  ],
+  "corpo": [
+    "O segundo volume da Pesquisa Febraban de Tecnologia Bancária 2026, em sua 34ª edição, traz um capítulo sobre agentes de IA. O estudo foi conduzido pela Deloitte: a primeira etapa de coleta, de dezembro de 2025 a março de 2026, teve 25 bancos, cerca de 85% dos ativos do setor, e 53 entrevistas com executivos de tecnologia.",
+    "Na pergunta sobre nível de adoção de agentes (amostra de 25 bancos), 16% reportam uso em grande escala com real captura de valor, 36% em pequena escala e 16% em caráter experimental. Outros 20% não adotaram, mas têm planos de curto ou médio prazo, e 12% não têm adoção. Somando grande e pequena escala, são 52% dos bancos com agentes em operação, o que a imprensa traduziu como 13 de 25.",
+    "Num recorte de 17 bancos, as aplicações mais citadas são automação de processos internos (76%), atendimento ao cliente (71%), suporte a equipes (71%), geração de relatórios e documentos (53%), interpretação de relatórios (53%) e análise de risco e compliance (47%). O texto do estudo diz que a adoção \"ainda se encontra em estágios iniciais\" e que a maior parte dos bancos permanece em experimentação, implementação em pequena escala ou planejamento.",
+    "A pesquisa mede bancos, que previram R$ 50 bilhões em tecnologia em 2026 segundo o volume 1; não mede empresas médias de outros setores."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ESCALA",
+      "titulo": "Operar um agente não é o mesmo que ter ganho de escala",
+      "texto": "A diferença entre os 52% com agentes em operação e os 16% em grande escala, com valor capturado, mostra onde os projetos travam: depois do primeiro uso."
+    },
+    {
+      "rotulo": "02 · ONDE COMEÇAR",
+      "titulo": "Processo interno e atendimento lideram, também fora dos bancos",
+      "texto": "Os dois usos mais citados são os de regra mais clara e volume alto. Servem de referência para quem escolhe o primeiro processo, com a ressalva de que o setor é outro."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A pesquisa foi apresentada por um fornecedor",
+      "texto": "Segundo a imprensa, os dados foram apresentados pela UiPath, que vende automação. Os números vêm da pesquisa Febraban/Deloitte, mas a ênfase em adoção favorece quem vende a tecnologia."
+    }
+  ],
+  "oQueFazer": [
+    "Para empresas médias, o dado útil é a proporção: pouco mais de uma em cada seis instituições, num setor com orçamento alto, chegou à escala. Antes de ampliar um piloto, defina que medida de valor ele precisa mostrar."
+  ],
+  "fontes": [
+    {
+      "titulo": "Pesquisa Febraban de Tecnologia Bancária 2026 — Volume 2 (versão completa)",
+      "origem": "Febraban / Deloitte · relatório",
+      "url": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Pesquisa%20de%20Tecnologia%20Banc%C3%A1ria%202026%20-%20Vol_%202%20Vers%C3%A3o%20Completa.pdf"
+    },
+    {
+      "titulo": "Pesquisa da Febraban encontra agentes de IA em 13 de 25 bancos, mas só quatro usam a tecnologia em larga escala",
+      "origem": "Financial News · 11 dez 2026",
+      "url": "https://financialnews.com.br/post?name=pesquisa-da-febraban-encontra-agentes-de-ia"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Deloitte, para a Febraban"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "25 bancos (adoção); 17 bancos (aplicações)"
+    },
+    {
+      "rotulo": "Campo",
+      "valor": "dez 2025 a mar 2026 (1ª etapa)"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "volume 2 da pesquisa, noticiado em 11 dez 2026"
+    }
+  ]
+}
