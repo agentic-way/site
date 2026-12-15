@@ -1,0 +1,136 @@
+{
+  "id": "cielo-discovery-produto-agentes",
+  "publicado_em": "2026-12-14T08:30:00-03:00",
+  "setor": "FINANÇAS",
+  "processo": "OPERAÇÃO",
+  "status": "em-operacao",
+  "empresa": "Cielo",
+  "titulo": "Cielo diz que agentes cortaram de 50,5 para 12,3 dias o tempo médio para preparar novas funcionalidades numa gerência de produtos",
+  "linhaFina": "A empresa de pagamentos usa o sistema desde julho de 2026 em mais de 20 iniciativas, mas não divulgou as datas da base histórica, o custo nem o resultado financeiro das funções lançadas.",
+  "resumo": "Agentes reúnem relatos de clientes e conferem se cada projeto está pronto antes de seguir para desenvolvimento. Segundo a Cielo, o tempo médio caiu de 50,5 para 12,3 dias em mais de 20 iniciativas; o período da base histórica não foi informado.",
+  "leitura": 5,
+  "abertura": "A Cielo é uma empresa de meios de pagamento. Desde julho de 2026, uma de suas gerências de produtos passou a usar agentes de IA para preparar novas funcionalidades antes de o desenvolvimento começar. A empresa diz usar mais de 500 agentes em diferentes áreas; o caso aqui é só o dessa gerência.",
+  "problema": "Transformar uma reclamação ou uma oportunidade em algo que possa ser construído e testado era a etapa que mais atrasava. No histórico usado pela empresa, 51,2% das demandas passavam mais de 30 dias nessa fase anterior ao desenvolvimento, e 23,3% ultrapassavam 45 dias. Um pedido como facilitar a devolução de um Pix precisa virar regras sobre quais transações podem ser devolvidas e como o lojista acompanha a operação.",
+  "solucao": "O sistema parte de sinais deixados pelos clientes em pesquisas de satisfação, interações com o atendimento e uso dos produtos. Um agente chamado Assistente de Discovery coordena os demais e reúne o resultado numa interface para o time de produto, que usa o material para definir o problema, comparar alternativas e preparar um protótipo. Antes de o projeto seguir para desenvolvimento, outro agente confere se há evidências, regras de negócio, protótipo e critérios para avaliar se a função está pronta, e se a equipe já definiu como acompanhar o resultado depois do lançamento. Se algo estiver em aberto, o sistema indica o que falta e a gravidade da lacuna. O sistema foi construído internamente e passou por mais de 150 atualizações desde a primeira versão.",
+  "resultado": "Segundo a Cielo, o tempo médio para desenvolver novas funcionalidades caiu de 50,5 para 12,3 dias, redução de 76%, e a mediana passou de 39 para 12 dias, em mais de 20 iniciativas desde julho de 2026. Depois da adoção, nenhuma das iniciativas acompanhadas ficou acima de 30 dias na fase anterior ao desenvolvimento, e cerca de 15% foram concluídas em menos de cinco dias. A devolução de Pix no aplicativo Cielo Gestão ficou pronta em menos de uma semana. Em outro projeto, uma nova versão do fluxo de antecipação de recebíveis na Assistente Cielo ficou disponível em menos de 30 dias e, segundo a empresa, o volume antecipado por esse canal dobrou.",
+  "humano": "A decisão de priorizar cada iniciativa continua com o time de produto. Os designers revisam os protótipos iniciais produzidos com apoio dos agentes, e a equipe de dados participa da definição das métricas desde o planejamento.",
+  "citacao": {
+    "texto": "A tecnologia só muda o resultado quando muda o jeito de trabalhar. O ganho não veio de criar agentes, veio de redesenhar como uma decisão de produto é preparada, para que ela chegue ao cliente com mais evidência e menos tempo de espera.",
+    "quem": "Carlos Alves, vice-presidente de Tecnologia e Negócios da Cielo, em comunicado citado pela Exame"
+  },
+  "numeros": [
+    {
+      "valor": "−76%",
+      "legenda": "no tempo médio para desenvolver novas funcionalidades, de 50,5 para 12,3 dias, em mais de 20 iniciativas",
+      "quemMediu": "Cielo, segundo a Exame"
+    },
+    {
+      "valor": "12 dias",
+      "legenda": "é a mediana depois dos agentes, contra 39 dias antes",
+      "quemMediu": "Cielo, segundo a Exame"
+    },
+    {
+      "valor": "51,2%",
+      "legenda": "das demandas do histórico passavam mais de 30 dias na fase anterior ao desenvolvimento; depois, nenhuma ficou acima disso",
+      "quemMediu": "Cielo, segundo a Exame"
+    },
+    {
+      "valor": "2x",
+      "legenda": "no volume de antecipação de recebíveis pela Assistente Cielo após a mudança no fluxo, sem valores nem período informados",
+      "quemMediu": "Cielo, segundo a Exame"
+    }
+  ],
+  "fluxo": [
+    {
+      "tipo": "ENTRADA",
+      "nome": "Sinais dos clientes",
+      "faz": "Pesquisas de satisfação, interações com o atendimento e dados de uso dos produtos."
+    },
+    {
+      "tipo": "AGENTE",
+      "nome": "Assistente de Discovery",
+      "faz": "Coordena os demais agentes, reúne evidências e propostas de solução numa interface para o time de produto."
+    },
+    {
+      "tipo": "AGENTE",
+      "nome": "Agente de conferência",
+      "faz": "Antes do desenvolvimento, confere evidências, regras de negócio, protótipo, critérios de avaliação e plano de acompanhamento, e aponta o que falta e a gravidade."
+    },
+    {
+      "tipo": "SAÍDA",
+      "nome": "Iniciativa pronta para desenvolver",
+      "faz": "O projeto segue para desenvolvimento com o material reunido e as lacunas conhecidas."
+    },
+    {
+      "tipo": "EXCEÇÃO",
+      "nome": "Decisão do time de produto",
+      "faz": "Priorizar ou não a iniciativa fica com pessoas; designers revisam protótipos e a equipe de dados define as métricas."
+    }
+  ],
+  "indicadores": [
+    {
+      "nome": "Tempo médio para desenvolver novas funcionalidades",
+      "antes": "50,5 dias",
+      "depois": "12,3 dias",
+      "medida": "Cielo, segundo a Exame"
+    },
+    {
+      "nome": "Mediana do tempo para desenvolver novas funcionalidades",
+      "antes": "39 dias",
+      "depois": "12 dias",
+      "medida": "Cielo, segundo a Exame"
+    }
+  ],
+  "naoConta": [
+    {
+      "valor": "Período",
+      "texto": "segundo a própria Exame, o material da Cielo não especifica as datas da base histórica nem os marcos de início e fim da medição que gerou a redução de 76%. Sem isso, não dá para saber se a comparação é entre períodos equivalentes."
+    },
+    {
+      "valor": "Custo e retorno",
+      "texto": "a empresa não divulgou o custo de construir e manter o sistema, nem o resultado financeiro das funções lançadas. Tempo de preparação menor não diz, sozinho, se as funções entregaram valor ao lojista."
+    },
+    {
+      "valor": "Escopo",
+      "texto": "o sistema roda em uma gerência de produtos. A fonte não informa quantas pessoas a compõem nem como foram escolhidas as mais de 20 iniciativas, e o dobro no volume antecipado vem sem valores em reais ou intervalo de comparação."
+    }
+  ],
+  "licoes": [
+    {
+      "titulo": "Atacar a espera antes do código",
+      "texto": "O ganho declarado está na fase de preparação, onde 51,2% das demandas passavam mais de 30 dias. Mapear onde o trabalho fica parado, e não só onde ele é executado, indica onde um agente pode ajudar."
+    },
+    {
+      "titulo": "Um agente que confere o que falta",
+      "texto": "Um dos agentes verifica se há evidência, regra de negócio, protótipo e plano de medição antes de o projeto avançar. É um item de checklist que qualquer área pode exigir, com ou sem IA."
+    },
+    {
+      "titulo": "Peça a base da comparação",
+      "texto": "Média e mediana ajudam a ler o número, mas a Cielo não informou o período do histórico. Antes de usar 76% como meta, peça as datas e o critério de contagem."
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Empresa", "valor": "Cielo" },
+    { "rotulo": "Setor", "valor": "Finanças (meios de pagamento)" },
+    { "rotulo": "Processo", "valor": "Preparação de novas funcionalidades numa gerência de produtos" },
+    { "rotulo": "Sistema", "valor": "Sistema próprio de agentes, com Assistente de Discovery; integrações não informadas" },
+    { "rotulo": "Quem fez", "valor": "Equipes da Cielo (construído internamente)" },
+    { "rotulo": "Status", "valor": "Em operação desde julho de 2026" },
+    { "rotulo": "Divulgação", "valor": "Reportagem da Exame, 18/nov/2026 (atualizada em 24/nov/2026), com números e fala em comunicado da empresa" }
+  ],
+  "comoApuramos": "Lemos a reportagem da Exame publicada em 18 de novembro de 2026 e atualizada em 24 de novembro, com uma seção de perguntas frequentes. Os números, datas e a fala deste caso estão nela e são atribuídos à Cielo. Não encontramos a íntegra do comunicado da empresa nem segunda fonte independente. Não houve visita nem entrevista: o caso foi montado apenas com fontes públicas.",
+  "transparencia": "A reportagem traz números divulgados pela própria Cielo, sem auditoria de terceiros. A Exame cita o comunicado da empresa e não informa relação comercial com a Cielo. A AgenticWay não tem relação comercial com a Cielo.",
+  "imagem": {
+    "arquivo": "img/na-operacao/cielo-discovery-produto-agentes-ia.png",
+    "alt": "Escritório aberto e vazio, com mesas de madeira, cadernos fechados, xícaras, plantas e janelas grandes com luz natural; monitores desfocados, sem conteúdo legível.",
+    "modelo": "Gemini (gemini-3.1-flash-image)",
+    "prompt": "A calm modern open office of a financial services company, empty desks with closed notebooks and coffee cups, plants, soft daylight through large windows, plain blank walls. Computer monitors turned away or out of focus with no readable content. No text, no lettering, no handwriting, no sticky notes, no whiteboards, no logos, no signage, no readable screens, no identifiable faces. Style: realistic editorial photo, shallow depth of field, calm, not staged, not stock-photo, muted navy and warm paper tones."
+  },
+  "fontes": [
+    {
+      "titulo": "Como a Cielo usa agentes de IA para transformar reclamações de clientes em produtos em 12 dias",
+      "origem": "Exame, 18/nov/2026, atualizada em 24/nov/2026",
+      "url": "https://exame.com/tecnologia/como-a-cielo-usa-agentes-de-ia-para-transformar-reclamacoes-de-clientes-em-produtos-em-12-dias/"
+    }
+  ]
+}
