@@ -1,0 +1,66 @@
+{
+  "id": "kpmg-60-confiam-desligar-agente-45-testaram",
+  "publicado_em": "2026-12-15T07:15:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "KPMG: 60% das empresas com agentes confiam que conseguem desligá-los, mas só 45% fizeram o teste",
+  "linha": "Pesquisa com 300 decisores de empresas de capital aberto dos EUA: só um terço guarda registro completo do que os agentes fazem.",
+  "linhaFina": "O levantamento não cobre o Brasil e foi feito por uma firma que vende auditoria e certificação de controles de IA. A pergunta sobre desligar o agente vale para qualquer operação.",
+  "fontePrimaria": "KPMG",
+  "leitura": 3,
+  "resumo": [
+    "Entre empresas que usam IA agêntica, 60% confiam que conseguiriam desligar um agente que agisse fora do esperado; 45% testaram isso em simulação ou ao vivo, 40% não testaram e 15% não sabem.",
+    "Só um terço mantém registros completos e auditáveis do que os agentes fazem, e 54% confiam que conseguiriam reconstruir as ações de um agente numa investigação.",
+    "49% mantêm inventário de sistemas e usos de IA, e 51% avaliam os riscos de IA trazidos por fornecedores, embora 83% usem IA de terceiros."
+  ],
+  "corpo": [
+    "A KPMG LLP, firma de auditoria, tributação e consultoria dos Estados Unidos, divulgou em 14 de dezembro o relatório “Realizing AI Value: Governance and Assurance”. A pesquisa ouviu 300 decisores de IA em empresas de capital aberto dos EUA com receita anual acima de US$ 1 bilhão; 48% usam IA agêntica ou autônoma.",
+    "Entre as que usam, 60% dizem confiar que conseguiriam desligar um agente com comportamento inesperado. Só 45% testaram essa capacidade em exercício real ou simulado; 40% não testaram e 15% não sabem. Em registro, cerca de um terço mantém trilha completa e auditável do que os agentes fazem.",
+    "Na visão de conjunto, 49% mantêm inventário dos sistemas de IA e dos casos de uso, e 46% têm procedimentos para identificar uso de IA não autorizado. Mais de oito em cada dez (83%) usam software, modelos ou plataformas de IA de terceiros, mas só 51% avaliam os riscos que esses fornecedores introduzem. Além disso, 77% dizem ser importante medir o risco de IA em termos financeiros, mas só 49% afirmam que a área financeira está bem preparada para estimar o impacto de um incidente grave."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · TESTE",
+      "titulo": "Confiança sem teste não é controle",
+      "texto": "A distância entre 60% e 45% mostra a diferença entre achar que dá para desligar o agente e ter feito isso uma vez. Para uma empresa média, o teste pode ser simples: revogar a credencial do agente e ver o que para."
+    },
+    {
+      "rotulo": "02 · REGISTRO",
+      "titulo": "Sem trilha de ações, não há como investigar",
+      "texto": "Se só um terço guarda registro completo, a maioria dependeria da memória de quem operava o agente para explicar um erro."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem mediu vende o remédio",
+      "texto": "A KPMG presta serviços de auditoria e garantia sobre controles de IA. Os dados são de grandes empresas americanas e não descrevem o Brasil nem empresas médias."
+    }
+  ],
+  "oQueFazer": [
+    "Escolha um agente em uso e responda por escrito: quem pode desligá-lo, em quanto tempo, e onde fica o registro do que ele fez na última semana. Se alguma resposta for “não sei”, esse é o primeiro ponto a resolver."
+  ],
+  "fontes": [
+    {
+      "titulo": "KPMG Survey: Fewer Than Half of Public Companies Using AI Agents Have Tested Whether They Can Stop Them",
+      "origem": "KPMG · comunicado · 14 dez 2026",
+      "url": "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html"
+    },
+    {
+      "titulo": "Realizing AI Value: Governance and assurance",
+      "origem": "KPMG · relatório",
+      "url": "https://kpmg.com/us/en/articles/2026/realizing-ai-value-governance-assurance.html"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "KPMG LLP (EUA)"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "300 decisores de IA em empresas de capital aberto dos EUA com receita acima de US$ 1 bilhão"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "14 dez 2026"
+    }
+  ]
+}
