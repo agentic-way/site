@@ -1,0 +1,63 @@
+{
+  "id": "northway-pegn-82-atendimentos-sem-humano-numeros-da-startup",
+  "publicado_em": "2026-12-13T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Northway diz à PEGN que agentes resolvem 82% das interações sem humano em 13 empresas; os números são da própria startup",
+  "linha": "A startup paulistana vende agentes integrados a WhatsApp, CRM e ERP para empresas de R$ 50 milhões a R$ 200 milhões de faturamento, com setup de R$ 10 mil a R$ 20 mil.",
+  "linhaFina": "Segundo a Pequenas Empresas & Grandes Negócios, a Northway registra 14,4 mil conversas em seis meses. Faturamento acumulado até novembro: R$ 210 mil.",
+  "fontePrimaria": "Northway, via PEGN",
+  "leitura": 3,
+  "resumo": [
+    "A Northway afirma que, em seis meses, 82% das mais de 14,4 mil conversas atendidas em 13 empresas foram resolvidas sem intervenção humana.",
+    "Segundo a startup, os agentes participaram de cerca de R$ 4 milhões em propostas de venda e negociações de cobrança.",
+    "O modelo cobra setup de R$ 10 mil a R$ 20 mil (até R$ 100 mil em projetos maiores) e mensalidades de R$ 3 mil a R$ 15 mil."
+  ],
+  "corpo": [
+    "A Pequenas Empresas & Grandes Negócios publicou em 11 de dezembro perfil da Northway, fundada em fevereiro de 2026 em São Paulo. A startup desenvolve agentes de IA para atendimento, vendas, cobrança, suporte técnico e compras, integrados a sistemas que o cliente já usa, como WhatsApp, CRM e ERP, com pontos de aprovação quando necessário.",
+    "Segundo a startup, nos últimos seis meses foram mais de 14,4 mil conversas atendidas em 13 empresas, 82% delas resolvidas sem intervenção humana, com tempo médio de resposta de 15 segundos. O CEO, Vinicius Reis, diz que os agentes participaram de cerca de R$ 4 milhões em propostas de venda e negociações de cobrança.",
+    "Entre os exemplos citados, um escritório de cobrança condominial teve 94 acordos assinados pelo WhatsApp, somando mais de R$ 150 mil, e um agente de suporte técnico treinado com mais de cem manuais de uma fabricante de plataformas elevatórias resolve mais da metade dos chamados no primeiro contato. Todos os números são atribuídos à startup.",
+    "A reportagem informa que o faturamento acumulado da Northway foi de R$ 210 mil até novembro, com dez clientes ativos. O preço combina setup, de R$ 10 mil a R$ 20 mil, podendo chegar a R$ 100 mil, e mensalidade de R$ 3 mil a R$ 15 mil, conforme o volume de interações."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · PREÇO",
+      "titulo": "Há uma faixa de preço pública para a empresa média",
+      "texto": "Setup e mensalidade informados servem de referência ao comparar propostas, sabendo que o valor final depende do volume de interações."
+    },
+    {
+      "rotulo": "02 · MEDIDA",
+      "titulo": "Resolvido sem humano não é o mesmo que resolvido",
+      "texto": "A taxa de 82% mede interações encerradas sem intervenção, não satisfação nem acordo cumprido. Vale pedir ao fornecedor o critério de contagem."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Número do fornecedor, escala pequena",
+      "texto": "São 13 empresas e dez clientes ativos, e os resultados foram informados pela própria Northway, sem confirmação dos clientes."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Startup brasileira que chamou atenção da OpenAI já resolve 82% dos atendimentos sem humanos",
+      "origem": "Pequenas Empresas & Grandes Negócios · reportagem · 11 dez 2026",
+      "url": "https://revistapegn.globo.com/startups/noticia/2026/12/startup-brasileira-que-chamou-atencao-da-openai-ja-resolve-82percent-dos-atendimentos-sem-humanos.ghtml"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Northway (informado à PEGN)"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "14,4 mil conversas em 13 empresas, em seis meses"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "11 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada pelo cliente"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "geneva-association-seguradoras-60-agentes-71-semiautonomos",
+  "publicado_em": "2026-12-13T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Geneva Association: 60% das seguradoras pesquisadas já operam ou ampliam agentes de IA, e 71% dos adotantes mantêm aprovação humana",
+  "linha": "Pesquisa com 53 seguradoras: dois terços de quem adotou relatam retorno positivo, sobretudo em produtividade, e 71% não vão além de sistemas semiautônomos.",
+  "linhaFina": "A Geneva Association ouviu 53 seguradoras associadas no mundo. Menos da metade dos adotantes viu redução de custo ou aumento de receita até agora.",
+  "fontePrimaria": "Geneva Association",
+  "leitura": 3,
+  "resumo": [
+    "Cerca de 60% das 53 seguradoras pesquisadas já têm agentes de IA em produção ou estão ampliando o uso.",
+    "Dois terços dos adotantes relatam retorno positivo, principalmente em produtividade; menos da metade registrou queda de custo ou aumento de receita.",
+    "71% dos adotantes não passam de sistemas semiautônomos, com aprovação humana em pontos definidos, e 42% esperam que agentes sejam capacidade central em três anos."
+  ],
+  "corpo": [
+    "A Geneva Association, entidade de pesquisa do setor de seguros com sede em Zurique, divulgou em 10 de dezembro o relatório Navigating Agentic AI Adoption in Insurance. Os dados vêm de uma pesquisa com 53 seguradoras associadas, em várias regiões do mundo.",
+    "Segundo a entidade, cerca de seis em dez seguradoras têm agentes de IA em produção ou estão ampliando o uso. Dois terços das que adotaram relatam retorno positivo, principalmente em produtividade; o comunicado cita ganhos de produtividade em mais de 80% dos adotantes, redução de custo em metade e ganho de receita em cerca de um quarto.",
+    "O relatório destaca a cautela: 71% dos adotantes não vão além de sistemas semiautônomos, que exigem aprovação humana em pontos definidos. Privacidade de dados, segurança cibernética e conformidade regulatória aparecem entre as maiores preocupações.",
+    "Nos próximos três anos, 42% das seguradoras esperam que agentes de IA se tornem capacidade central, e outras 34% esperam ter ampliado o uso. Os principais obstáculos citados são o redesenho dos fluxos de trabalho e a falta de talento."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · RETORNO",
+      "titulo": "O ganho medido é de produtividade, não de caixa",
+      "texto": "Menos da metade dos adotantes relata redução de custo ou aumento de receita. Quem for justificar um projeto de agentes deve definir de antemão qual dessas duas medidas vai acompanhar."
+    },
+    {
+      "rotulo": "02 · CONTROLE",
+      "titulo": "Aprovação humana é o padrão do setor regulado",
+      "texto": "A maioria dos adotantes mantém checkpoints de aprovação. Em seguros, como em crédito, isso tende a ser requisito de conformidade e não só prudência."
+    },
+    {
+      "rotulo": "03 · AMOSTRA",
+      "titulo": "Pequena, associada e global",
+      "texto": "São 53 seguradoras membros da própria entidade, sem recorte por país. O resultado indica tendência do setor, não retrato do mercado brasileiro."
+    }
+  ],
+  "oQueFazer": [
+    "Para seguradoras e corretoras brasileiras, o relatório serve de referência para perguntar ao fornecedor onde ficam os pontos de aprovação humana e como o ganho de produtividade vira custo ou receita medidos."
+  ],
+  "fontes": [
+    {
+      "titulo": "Six in ten insurers already deploying or scaling agentic AI, new Geneva Association survey finds",
+      "origem": "Geneva Association · comunicado · 10 dez 2026",
+      "url": "https://www.genevaassociation.org/press-releases/six-ten-insurers-already-deploying-or-scaling-agentic-ai-new-geneva-association"
+    },
+    {
+      "titulo": "Navigating Agentic AI Adoption in Insurance",
+      "origem": "Geneva Association · relatório · 10 dez 2026",
+      "url": "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Geneva Association"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "53 seguradoras associadas, em várias regiões do mundo"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "10 dez 2026"
+    }
+  ]
+}
