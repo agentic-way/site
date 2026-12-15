@@ -1,0 +1,86 @@
+{
+  "id": "google-gemini-agent-lancamento-global-minis-beta-workspace",
+  "publicado_em": "2026-12-14T07:15:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Google abre o Gemini agent a empresas de todos os portes, com colegas de IA com e-mail próprio ainda em prévia",
+  "linha": "A liberação começou em 9 de dezembro e é gradual: clientes atuais do Workspace recebem ao longo das próximas semanas. Os agentes colegas (minis) e a versão em Workspace estão em beta, com limites de segurança que a própria documentação lista.",
+  "linhaFina": "Em outubro o Gemini agent estava em prévia privada e sem data. Agora o Google Cloud fala em liberação global em fases, planos para equipes pequenas e Claude Opus 5.5 e Sonnet 5.5 ativáveis pelo administrador.",
+  "fontePrimaria": "Google Cloud",
+  "leitura": 4,
+  "resumo": [
+    "Em 9 de dezembro, o Google Cloud anunciou que o Gemini agent começa uma liberação global em fases, na web e no celular, e que clientes atuais do Workspace passarão a vê-lo ao longo das próximas semanas.",
+    "Os minis, agentes colegas com identidade, e-mail e conta próprios, estão em prévia e chegam em cerca de 10 dias. Administradores podem ativar o Claude Opus 5.5 e o Claude Sonnet 5.5; modelos da OpenAI entram em prévia na semana seguinte, segundo o Google.",
+    "A documentação do Workspace classifica os recursos de agentes pessoais e colegas como beta, sem SLA, e lista o que ainda não funciona com eles, como a leitura de arquivos com criptografia no lado do cliente e a varredura de prevenção contra perda de dados sobre saídas dos agentes."
+  ],
+  "corpo": [
+    "O Google Cloud publicou em 9 de dezembro, em texto assinado por Thomas Kurian, que o Gemini agent, apresentado em prévia privada em outubro, passa a ser liberado em fases para organizações de todos os portes, na web e no celular, com aplicativo de computador previsto para depois. Segundo o texto, clientes atuais do Workspace verão o agente em suas contas ao longo das próximas semanas, e quem quiser acesso antecipado pode se inscrever no programa Gemini Beta. Clientes grandes devem combinar a liberação com a equipe de conta, e os controles de residência de dados e conformidade para setores regulados só se ampliam no início de 2027. O texto não traz lista de países.",
+    "Para equipes pequenas, o Google criou dois planos de contratação direta: o Team Standard, com 30 dias de teste gratuito para até 5 licenças, e o Team Premium, com 5 vezes mais uso para usuários avançados. O Google diz que esses planos servem também a quem usa outra suíte de produtividade que não o Workspace. O texto não informa preços.",
+    "A novidade de produto são os minis. Os minis pessoais agem em nome do usuário, apenas nos sistemas que ele autoriza. Os minis de equipe têm identidade corporativa verificada, e-mail próprio (por exemplo, nome@agents.suaempresa.com) e, por padrão, acesso zero a e-mails, conversas e arquivos privados: só veem o que for compartilhado com eles. Segundo o Google, cada mini tem um responsável humano, aparece em um registro de agentes, tem acesso restrito e pede aprovação de uma pessoa antes de ações sensíveis. Ambos estão em prévia e, de acordo com o texto, serão liberados nos próximos 10 dias.",
+    "Sobre modelos, o Google diz que o administrador pode ativar, desde já, o Claude Opus 5.5 e o Claude Sonnet 5.5 da Anthropic dentro do mesmo perímetro de segurança, e que modelos da OpenAI entram em prévia no Gemini agent na semana seguinte. A empresa afirma que o agente roteia as etapas entre modelos mais baratos e mais fortes, e cita testes internos em que agentes ligados ao Knowledge Catalog, camada de definições e origem dos dados, ficaram quase 4 vezes mais precisos, com até 33% menos latência e até 75% menos tokens. São números do próprio fornecedor, sem metodologia publicada na página.",
+    "A página de ajuda do Workspace, que trata dos recursos de agentes pessoais e colegas, diz que a liberação gradual começou em 7 de dezembro para as edições Enterprise Plus, Enterprise Standard, Business Plus e Business Standard; que o recurso é beta, sem SLA, garantias ou suporte técnico, e que não se destina a cargas críticas nem a repositórios sensíveis. Entre as limitações listadas: criptografia no lado do cliente e Access Transparency não valem para dados de agentes; regras de acesso por contexto não são aplicadas a ações de agentes em segundo plano; e a prevenção contra perda de dados do Workspace não varre comandos, memória, saídas dos agentes nem dados de conectores de terceiros. O limite de uso maior vale durante o beta, até 31 de janeiro de 2027."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ADMINISTRAÇÃO",
+      "titulo": "Quem tem Workspace vai encontrar o agente ligado ou ligável sem ter pedido",
+      "texto": "Como a liberação é gradual e há programa beta para acesso antecipado, vale o administrador decidir antes quais grupos podem ativar, em vez de descobrir pelos usuários."
+    },
+    {
+      "rotulo": "02 · LIMITES",
+      "titulo": "Os controles de dados ainda não cobrem tudo que o agente faz",
+      "texto": "Pela própria documentação do Google, a varredura de perda de dados não alcança saídas, memória e conectores de terceiros durante o beta. Dados regulados, como os da LGPD, pedem avaliação antes de qualquer uso."
+    },
+    {
+      "rotulo": "03 · NÚMEROS",
+      "titulo": "Ganhos de precisão e custo vêm de testes do fornecedor",
+      "texto": "Os percentuais sobre o Knowledge Catalog são benchmarks internos do Google. Só um piloto com dados da própria empresa mostra se se repetem."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem já usa Workspace, vale pedir ao representante da conta a data para o domínio da empresa, o preço depois do beta e a confirmação, por escrito, de que o Brasil está incluído, e só então testar com um grupo pequeno e sem dados sensíveis."
+  ],
+  "fontes": [
+    {
+      "titulo": "Scaling the Gemini agent for every business",
+      "origem": "Google Cloud · blog · 9 dez 2026",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+    },
+    {
+      "titulo": "About the beta: Personal and coworker agent features of Gemini in Workspace",
+      "origem": "Google Workspace · central de ajuda do administrador",
+      "url": "https://knowledge.workspace.google.com/admin/ai-and-agents/agent-management/about-custom-agents"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem anunciou",
+      "valor": "Google Cloud"
+    },
+    {
+      "rotulo": "Status",
+      "valor": "liberação global em fases desde 9 dez 2026; minis em prévia; recursos no Workspace em beta, sem SLA"
+    },
+    {
+      "rotulo": "Preço",
+      "valor": "não informado na página; Team Standard com 30 dias grátis para até 5 licenças"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "9 dez 2026"
+    }
+  ],
+  "datas": [
+    {
+      "quando": "Cerca de 19 dez 2026",
+      "evento": "Prazo dado pelo Google para os minis pessoais e de equipe chegarem a todos (\"próximos 10 dias\" a partir de 9 de dezembro)"
+    },
+    {
+      "quando": "31 jan 2027",
+      "evento": "Fim do período de limites de uso maiores durante o beta no Workspace"
+    },
+    {
+      "quando": "Início de 2027",
+      "evento": "Ampliação dos controles de residência de dados e conformidade para setores regulados"
+    }
+  ]
+}
