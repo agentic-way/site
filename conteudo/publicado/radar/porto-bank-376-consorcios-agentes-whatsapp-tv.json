@@ -1,0 +1,71 @@
+{
+  "id": "porto-bank-376-consorcios-agentes-whatsapp-tv",
+  "publicado_em": "2026-12-15T07:15:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Porto Bank diz que agentes de IA fecharam 376 contratos de consórcio no WhatsApp sem intervenção humana, segundo o IT Forum",
+  "linha": "Cinco inserções em TV geraram mais de 200 mil contatos em um trimestre. O CTO diz que a equipe humana atenderia cerca de 3 mil.",
+  "linhaFina": "Em entrevista publicada em 11 de dezembro, o CTO Wanderley Baccala Junior descreve a operação, a plataforma Asimov e o que continua nas mãos de pessoas.",
+  "fontePrimaria": "Porto Bank (CTO Wanderley Baccala Junior), via IT Forum",
+  "leitura": 4,
+  "resumo": [
+    "Segundo o CTO do Porto Bank, cinco inserções em TV aberta geraram mais de 200 mil contatos em um trimestre, com pico de 67 mil interessados em um programa.",
+    "Dessas conversas no WhatsApp, 376 contratos de consórcio foram fechados sem nenhuma intervenção humana.",
+    "Ele diz que as equipes humanas dariam conta de cerca de 3 mil interessados; com agentes, a operação respondeu a cerca de 14 mil contatos em média."
+  ],
+  "corpo": [
+    "O Porto Bank, braço financeiro do grupo Porto, usou agentes de IA no WhatsApp para atender quem chegava por QR code exibido na TV. Os agentes tiram dúvidas sobre o consórcio, consultam os sistemas do banco, apresentam condições e fazem simulações até a formalização. Os números foram contados por Wanderley Baccala Junior, CTO do banco, em entrevista ao IT Forum publicada em 11 de dezembro.",
+    "Segundo ele, 376 contratos foram fechados sem intervenção humana. Parte das oportunidades segue para equipes humanas, e a conversão total, somando as duas vias, é maior, sem que o número tenha sido divulgado. O aumento do alcance elevou o abandono das jornadas; o banco criou um agente supervisor que identifica onde o cliente parou e retoma a conversa.",
+    "A operação roda no Asimov, plataforma de orquestração desenvolvida pelo banco sobre tecnologias de mercado, como a Databricks. Entre 55% e 60% dos agentes são criados diretamente pelas áreas de negócio. Os agentes consultam os sistemas por APIs e respondem com base em conteúdos internos selecionados. Na cobrança, os agentes analisam e recomendam, e a decisão fica com os funcionários.",
+    "Baccala diz ainda que o banco tem retorno de cerca de 20 vezes para cada real gasto com dados, IA e comunicação, somando consórcio, consignado e refinanciamento de veículos. O executivo não detalhou a metodologia do cálculo."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · PICO",
+      "titulo": "O agente resolve o gargalo de volume, não necessariamente de conversão",
+      "texto": "A comparação de 3 mil contra 14 mil contatos atendidos mostra capacidade. Quantos desses contatos viraram contrato, fora os 376 sem humano, não foi divulgado."
+    },
+    {
+      "rotulo": "02 · ABANDONO",
+      "titulo": "Mais alcance trouxe mais abandono",
+      "texto": "O banco precisou de um segundo agente para retomar conversas. Quem planeja campanha de alto volume deve prever a retomada, não só o primeiro atendimento."
+    },
+    {
+      "rotulo": "03 · LIMITE",
+      "titulo": "Autonomia onde há regra clara, decisão humana onde há risco",
+      "texto": "Venda de consórcio é fechada pelo agente; na cobrança, a decisão continua com pessoas. A divisão é uma escolha de processo."
+    }
+  ],
+  "oQueFazer": [
+    "Antes de replicar o modelo, defina por processo o que o agente pode fechar sozinho e o que volta para uma pessoa, e meça a conversão total, não só a dos atendimentos sem humano."
+  ],
+  "fontes": [
+    {
+      "titulo": "“Uma equipe de tecnologia desconectada do negócio não gera todo o seu potencial”, diz Wanderley Baccala, do Porto Bank",
+      "origem": "IT Forum · entrevista · 11 dez 2026",
+      "url": "https://itforum.com.br/noticias/wanderley-baccala-do-porto-bank/"
+    },
+    {
+      "titulo": "Porto Bank fecha 376 contratos de consórcio em um trimestre com agentes de IA no WhatsApp",
+      "origem": "Mundo das Fintechs · 13 dez 2026",
+      "url": "https://mundodasfintechs.com/porto-bank-agentes-ia-whatsapp-376-contratos-consorcio-wanderley-baccala.html"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem afirma",
+      "valor": "Wanderley Baccala Junior, CTO do Porto Bank"
+    },
+    {
+      "rotulo": "Período",
+      "valor": "um trimestre, com cinco inserções em TV aberta"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "11 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada por auditoria independente; retorno de 20 vezes sem metodologia"
+    }
+  ]
+}

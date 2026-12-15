@@ -1,0 +1,66 @@
+{
+  "id": "tipalti-uso-regular-agentes-financas-43-queda-9-pontos",
+  "publicado_em": "2026-12-15T07:15:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Tipalti: uso regular de agentes de IA em finanças cai de 52% para 43%, e 54% exigem aprovação humana de cada ação",
+  "linha": "Pesquisa da fornecedora com 500 profissionais de finanças em EUA, Canadá e Reino Unido: só 49% dizem medir o retorno da IA com facilidade, contra 61% em 2025.",
+  "linhaFina": "A amostra não inclui o Brasil e a Tipalti vende plataforma de finanças com IA. O dado mostra onde equipes financeiras param de ampliar a autonomia do agente.",
+  "fontePrimaria": "Tipalti",
+  "leitura": 3,
+  "resumo": [
+    "43% dos entrevistados usam IA agêntica regularmente, queda de 9 pontos percentuais frente a 2025; 53% experimentam, alta de 10 pontos.",
+    "54% têm uma pessoa que aprova tudo o que a IA faz nas tarefas financeiras mais comuns, 21% usam autonomia condicional e 4% dão autonomia total.",
+    "49% dizem conseguir quantificar com facilidade o retorno da IA, contra 61% em 2025."
+  ],
+  "corpo": [
+    "A Tipalti, plataforma de finanças com IA, divulgou em 10 de dezembro o estudo “The State of AI in Finance: Control, Trust, and ROI in the Era of Agentic AI”, continuação do relatório de 2025. Ouviu 500 profissionais de finanças nos Estados Unidos, Canadá e Reino Unido.",
+    "Segundo o estudo, 74% usam IA regularmente no dia a dia. O uso regular cresceu em tarefas que a equipe consegue conferir: captura de dados de fatura (67%, mais 9 pontos), análise de gastos (66%, mais 11) e detecção de fraude (65%, mais 8). Com agentes ocorreu o inverso: uso regular de 43%, menos 9 pontos, e experimentação de 53%, mais 10.",
+    "Nas tarefas mais comuns, 54% têm uma pessoa que aprova tudo o que a IA faz e 4% dão autonomia total; 21% adotam autonomia condicional, em que a IA trabalha dentro de limites definidos por pessoas e sinaliza exceções. Metade espera adotar esse modelo em dois anos. Só 49% dizem quantificar com facilidade o retorno, e 49% estão extremamente preocupados com privacidade, segurança e conformidade. Nenhum respondente disse não ver valor."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · VERIFICAÇÃO",
+      "titulo": "A IA avança onde o resultado é conferível",
+      "texto": "Captura de fatura e detecção de fraude crescem; agentes autônomos recuam. O padrão sugere começar por tarefas cujo resultado alguém consegue revisar."
+    },
+    {
+      "rotulo": "02 · LIMITE",
+      "titulo": "Autonomia condicional é o próximo passo declarado",
+      "texto": "Limites de valor e sinalização de exceções aparecem como destino de metade dos entrevistados. Para o financeiro de uma empresa média, o desenho de limites vem antes da ferramenta."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A fornecedora vende o que a pesquisa recomenda",
+      "texto": "A Tipalti defende “autonomia condicional” e a pesquisa é dela. A amostra é de países de língua inglesa, não do Brasil."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem avalia agentes em contas a pagar ou conciliação, defina de antemão o valor abaixo do qual o agente age sozinho, o que ele sinaliza e quem revisa, e registre o retorno com a mesma métrica antes e depois."
+  ],
+  "fontes": [
+    {
+      "titulo": "Tipalti Research: Finance Teams Struggle to Quantify AI ROI as Agent Adoption Slows",
+      "origem": "Tipalti · comunicado via FF News · 10 dez 2026",
+      "url": "https://ffnews.com/news/finance-teams-report-two-declines-regular-ai-agent-use-and-the-ability-to-measur-0f3f8aae"
+    },
+    {
+      "titulo": "Uso de agentes de IA no financeiro cai de 52% para 43%, mostra a Tipalti",
+      "origem": "O Agente Financeiro · 12 dez 2026",
+      "url": "https://www.oagentefinanceiro.com.br/12-12-uso-de-agentes-de-ia-no-financeiro-cai-de-52-para-43-mostra-a-tipalti/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Tipalti"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "500 profissionais de finanças nos EUA, Canadá e Reino Unido"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "10 dez 2026"
+    }
+  ]
+}

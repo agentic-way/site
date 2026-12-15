@@ -1,0 +1,61 @@
+{
+  "id": "algar-interagente-hub-agentes-b2b-starya",
+  "publicado_em": "2026-12-15T07:15:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Algar lança o Interagente, hub de agentes de IA para vendas, atendimento e cobrança de empresas",
+  "linha": "Plataforma feita com a StaryaAI é modular, integra CRM e ERP e cobra em reais. O comunicado não traz número de resultado.",
+  "linhaFina": "A Algar anunciou em 14 de dezembro o Interagente, voltado a médias e grandes empresas. A empresa diz que dá para começar com um único agente.",
+  "fontePrimaria": "Algar / StaryaAI, via TI Inside",
+  "leitura": 3,
+  "resumo": [
+    "A Algar lançou o Interagente, um hub de agentes de IA para o mercado corporativo (B2B), desenvolvido pelo Brain, centro de inovação da Algar, com a StaryaAI.",
+    "Os agentes são modulares: pré-vendas, vendas, atendimento, cobrança e suporte técnico, adotados conforme a necessidade.",
+    "Segundo a StaryaAI, a solução se integra a CRMs e ERPs, pode rodar na nuvem do cliente, em ambiente híbrido ou on-premise, e tem custos estruturados em reais."
+  ],
+  "corpo": [
+    "A Algar anunciou em 14 de dezembro o Interagente, plataforma que reúne agentes de IA para a jornada de relacionamento de médias e grandes empresas com seus clientes, da prospecção ao suporte técnico. O objetivo declarado é reduzir retrabalho e o custo unitário de atendimento e permitir crescer a operação sem aumento proporcional das equipes.",
+    "O produto foi desenvolvido pelo Brain, centro de inovação fundado pela Algar, em parceria com a StaryaAI, startup de IA investida pela Algar no modelo de venture builder. Funciona de forma modular: a empresa pode começar com um agente (pré-vendas, vendas, atendimento, cobrança ou suporte técnico) e ampliar depois. Foi construído sobre a plataforma NebulaOS e, segundo o comunicado, tem arquitetura agnóstica, com opção de operar na nuvem do cliente, em ambiente híbrido ou on-premise.",
+    "Fábio Tiepolo, CEO da StaryaAI, afirmou que a solução se integra a sistemas como CRMs e ERPs, combina governança de dados e conformidade com a LGPD e tem custos em reais, sem exposição ao câmbio. Ivan Mendes, presidente do Brain, disse que a StaryaAI soma mais de 2 milhões de interações em seus modelos. O comunicado não traz preço, prazo de implantação nem resultado de cliente."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · OFERTA",
+      "titulo": "Operadora de telecom entra no mercado de agentes para empresas",
+      "texto": "A Algar passa a vender a tecnologia que já usa internamente. Para quem compra, a pergunta é o que está incluído: integração, acompanhamento e suporte."
+    },
+    {
+      "rotulo": "02 · CUSTO",
+      "titulo": "Preço em reais reduz uma incerteza, não todas",
+      "texto": "A promessa de custos estruturados em reais afasta o câmbio, mas o comunicado não informa o modelo de cobrança (por agente, por resolução ou por volume)."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Número e promessa são do fornecedor",
+      "texto": "Redução de custo e de retrabalho são objetivos declarados no lançamento, sem medição divulgada. Vale pedir caso de cliente antes de comparar."
+    }
+  ],
+  "oQueFazer": [
+    "Se o atendimento ou a cobrança estão entre os processos candidatos a agente, peça à Algar e a outros fornecedores o mesmo conjunto: sistemas já integrados, forma de cobrança, onde ficam os dados e quem responde pelo agente em produção."
+  ],
+  "fontes": [
+    {
+      "titulo": "Algar lança hub de IA para automatizar e escalar operações B2B",
+      "origem": "TI Inside · 14 dez 2026",
+      "url": "https://tiinside.com.br/14/12/2026/algar-lanca-hub-de-ia-para-automatizar-e-escalar-operacoes-b2b/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem afirma",
+      "valor": "Algar, Brain e StaryaAI (comunicado)"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "14 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada por cliente; sem resultado divulgado"
+    }
+  ]
+}
