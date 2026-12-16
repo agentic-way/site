@@ -1,0 +1,103 @@
+{
+  "id": "checklist-inventario-de-agentes",
+  "publicado_em": "2026-12-16T08:00:00-03:00",
+  "atualizado_em": "2026-12-16T08:00:00-03:00",
+  "versao": "1.0",
+  "assunto": "RISCO E LGPD",
+  "formato": "CHECKLIST",
+  "titulo": "Sete itens para montar a lista dos agentes de IA que já operam na sua empresa",
+  "linhaFina": "Uma pesquisa brasileira, o Banco Central e as autoridades de proteção de dados apontam a mesma falta: quem usa agentes nem sempre sabe quantos são, quem responde por eles e o que cada um acessa. Esta lista serve para montar esse registro.",
+  "resumo": "Como levantar e manter o inventário de agentes: contagem, responsável, finalidade e modelo, acessos, ferramentas particulares, custo e revisão quando algo muda.",
+  "leitura": 6,
+  "paraQuem": "Diretor de TI, de operações ou de riscos, e quem responde pelo orçamento de tecnologia. Não é preciso saber configurar agentes; é preciso conseguir perguntar às áreas o que elas usam e cobrar a resposta por escrito.",
+  "comoUsar": "Monte uma planilha com uma linha por agente e uma coluna por item. Peça a cada área (vendas, marketing, atendimento, RH, finanças) que preencha a sua, e confira com a TI e com o financeiro. Repita a rodada a cada trimestre e sempre que um agente novo for ligado. Se o agente toca dados pessoais de clientes ou de funcionários, leve a lista ao jurídico e ao encarregado de dados (DPO): o guia diz o que registrar, não o que a lei exige no seu caso.",
+  "abertura": "Em dezembro de 2026, a consultoria Bridge & Co. divulgou uma pesquisa com 48 lideranças de tecnologia e negócios: 67% disseram ter ao menos um agente de IA em produção, e um em cada cinco não sabe quantos agentes operam na empresa. A amostra é pequena e não probabilística, e a Bridge & Co. vende serviços de IA; o número serve de indício, não de retrato do país. O Banco Central chama a falta de catálogo de risco de \"shadow IA\": uso de IA fora dos fluxos formais de aprovação, riscos, segurança e auditoria. E a resolução sobre IA agêntica da Global Privacy Assembly, de novembro, não vinculante, recomenda manter inventário atualizado dos agentes aprovados. A pergunta que sobra é simples: a sua empresa consegue listar os agentes dela?",
+  "itens": [
+    {
+      "curta": "Contagem",
+      "pergunta": "Quantos agentes de IA operam hoje na empresa, contando os que foram criados pelas áreas e não passaram pela TI?",
+      "porque": "O CEO da Bridge & Co. liga a falta de visibilidade à criação de agentes em áreas como marketing, vendas e RH, fora do fluxo tradicional de desenvolvimento. Agentes que usam só os arquivos de uma área podem ficar sem acompanhamento, e sem contagem não há como medir o retorno do conjunto.",
+      "boa": "Um número fechado, com data, que a TI e as áreas confirmam, e uma regra de que agente novo só entra em operação depois de entrar na lista.",
+      "ruim": "Cada área dá um número, ninguém soma, ou a resposta é \"deve ter uns poucos\".",
+      "anote": "Número total, data da contagem, quem somou, quais áreas responderam e quais não."
+    },
+    {
+      "curta": "Responsável",
+      "pergunta": "Para cada agente, qual pessoa responde por ele, pelo que ele faz e pelo que ele errar?",
+      "porque": "Definir responsáveis é, segundo a Bridge & Co., parte de qualquer estrutura de governança de agentes. O Banco Central diz que a falta de inventário dificulta identificar quem responde por cada solução. Sem nome, o erro do agente não tem a quem ser cobrado.",
+      "boa": "Um nome de pessoa por agente, com substituto, que sabe que responde por ele.",
+      "ruim": "O responsável é \"a área\", \"o fornecedor\" ou quem criou o agente e já mudou de função.",
+      "anote": "Nome do responsável, substituto, área, data em que o responsável foi informado."
+    },
+    {
+      "curta": "Finalidade e modelo",
+      "pergunta": "Para que serve cada agente e qual modelo e qual fornecedor estão por trás dele?",
+      "porque": "O Banco Central lista finalidades, provedores e impactos potenciais entre o que o inventário permite identificar. A resolução da Global Privacy Assembly, em seu texto, pede registrar propósitos, modelos, ferramentas e fontes de dados dos sistemas aprovados. Sem isso, a empresa não consegue dizer a um cliente, a um auditor ou ao jurídico o que o agente faz.",
+      "boa": "Uma frase de finalidade por agente, o nome do modelo e do fornecedor, e o contrato em que isso consta.",
+      "ruim": "A finalidade é \"ajudar a equipe\", ou ninguém sabe qual modelo o agente usa por baixo.",
+      "anote": "Finalidade em uma frase, modelo, fornecedor, contrato ou plano em que está."
+    },
+    {
+      "curta": "Acessos",
+      "pergunta": "A que e-mails, sistemas, pastas e bases cada agente está conectado, e com que permissão?",
+      "porque": "A resolução da Global Privacy Assembly cita o risco de colaboradores conectarem agentes a e-mails, CRMs ou pastas corporativas sem aprovação, o que pode expor dados em volume sem que ninguém precise subir um arquivo. O inventário recomendado inclui conexões, fontes de dados e permissões.",
+      "boa": "Uma lista por agente com cada sistema, o que ele pode ler e o que pode alterar, e a data da última conferência.",
+      "ruim": "Só quem criou o agente sabe a que ele está ligado, ou a conexão usa o login pessoal de um funcionário.",
+      "anote": "Sistemas e pastas conectados, leitura ou escrita, tipo de credencial, data da conferência."
+    },
+    {
+      "curta": "Ferramentas particulares",
+      "pergunta": "A empresa sabe quais ferramentas de IA as pessoas usam por conta própria no trabalho, e há regra para isso?",
+      "porque": "Na pesquisa da Bridge & Co., 73% dos entrevistados disseram usar alguma ferramenta particular de IA, e 86% entre os executivos de nível C. O que a empresa oferece costuma cobrir o uso de conversa, e quem quer mais acaba usando outra coisa. É o \"shadow IA\" de que fala o Banco Central.",
+      "boa": "Uma regra escrita do que pode e do que não pode ser conectado a dados da empresa, um caminho curto para pedir aprovação e uma pergunta sobre o assunto na rodada de levantamento.",
+      "ruim": "Não há regra, ou a regra proíbe tudo e ninguém conta o que usa.",
+      "anote": "Ferramentas citadas, quem as usa, que dados da empresa tocam, decisão: aprovar, substituir ou bloquear."
+    },
+    {
+      "curta": "Custo",
+      "pergunta": "Quem é o dono do orçamento de cada agente e onde aparece o consumo dele?",
+      "porque": "A Bridge & Co. diz que, com agentes espalhados pelas áreas, o consumo de tokens (a unidade em que o modelo cobra) e os custos ficam fragmentados, e que alguém precisa responder pelo orçamento. Sem custo por agente, não dá para comparar com o que ele entrega.",
+      "boa": "Um centro de custo por agente, com valor mensal visível ao responsável e ao financeiro.",
+      "ruim": "O gasto está diluído em cartões de área, em planos de fornecedor ou em uma fatura única sem divisão.",
+      "anote": "Centro de custo, valor do último mês, quem aprova aumento."
+    },
+    {
+      "curta": "Mudança",
+      "pergunta": "Quando um agente muda de modelo, ganha uma conexão nova ou muda de dono, quem atualiza a lista, e como a empresa descobre um agente que não está nela?",
+      "porque": "A resolução da Global Privacy Assembly prevê identificar implantações não autorizadas ou materialmente alteradas e atualizar os registros após mudanças relevantes. Lista que não é atualizada vira retrato de um dia.",
+      "boa": "Uma data de revisão por agente, um responsável por manter a lista e um jeito de achar agentes novos, como a revisão de contas e conexões feita pela TI.",
+      "ruim": "A lista foi feita uma vez, para uma reunião, e ninguém sabe quem a abriu por último.",
+      "anote": "Data da última revisão, responsável pela lista, como agentes novos são descobertos."
+    }
+  ],
+  "fechamento": "Se a contagem do item 1 ou o responsável do item 2 ficarem em branco para algum agente, esse é o ponto de partida: resolva antes de ligar mais agentes. Para os que tocam dados de clientes ou de funcionários, leve a lista ao jurídico e ao DPO. A lista também é a base do guia de acesso e freio do agente: sem saber quais agentes existem, não há como aplicar aquele checklist a todos.",
+  "historico": [
+    {
+      "data": "dez/2026",
+      "versao": "1.0",
+      "texto": "Publicação. Parte das notas do Radar sobre a pesquisa da Bridge & Co. (líderes que não sabem quantos agentes operam), sobre o levantamento do Banco Central (inventário de modelos) e sobre a resolução da Global Privacy Assembly."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Um em cada cinco líderes não sabe quantos agentes de IA operam na própria empresa",
+      "origem": "Inforchannel · pesquisa da Bridge & Co. · 8 dez 2026",
+      "url": "https://inforchannel.com.br/2026/12/08/pesquisa-indica-que-um-em-cada-cinco-lideres-nao-sabe-quantos-agentes-de-ia-operam-na-propria-empresa/"
+    },
+    {
+      "titulo": "Inteligência Artificial no Sistema Financeiro Nacional: da adoção acelerada à governança responsável",
+      "origem": "Banco Central do Brasil · BC Blog · 8 dez 2026",
+      "url": "https://www.bcb.gov.br/noticiablogbc/54/noticia"
+    },
+    {
+      "titulo": "Resolution on Privacy-protective Agentic AI",
+      "origem": "Global Privacy Assembly · resolução · nov 2026",
+      "url": "https://globalprivacyassembly.com/wp-content/uploads/2026/11/Resolution-on-Privacy-protective-Agentic-AI.pdf"
+    },
+    {
+      "titulo": "GPA aprova resolução sobre agentes de IA, que deve direcionar regulação sobre o tema",
+      "origem": "Cescon Barrieu · 23 nov 2026",
+      "url": "https://cesconbarrieu.com.br/gpa-aprova-resolucao-sobre-agentes-de-ia-que-deve-direcionar-regulacao-sobre-o-tema/"
+    }
+  ]
+}
