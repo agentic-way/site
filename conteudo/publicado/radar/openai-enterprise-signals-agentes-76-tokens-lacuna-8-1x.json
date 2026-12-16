@@ -1,0 +1,55 @@
+{
+  "id": "openai-enterprise-signals-agentes-76-tokens-lacuna-8-1x",
+  "publicado_em": "2026-12-16T07:15:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "OpenAI diz que produtos de agentes já respondem por 76% dos tokens de saída de clientes corporativos, e que a distância para as empresas mais avançadas subiu para 8,1 vezes",
+  "linha": "No relatório Enterprise Signals, a OpenAI afirma que 76% dos tokens de saída vêm de produtos agênticos, contra 38% em maio. Mais de 30% dos usuários com permissão para conectar um plugin não o conectaram.",
+  "linhaFina": "Os dados são de clientes do ChatGPT Enterprise, medidos pela própria OpenAI. A empresa vende o produto que mede, e a amostra tem mais empresas norte-americanas entre as de ponta.",
+  "fontePrimaria": "OpenAI",
+  "leitura": 3,
+  "resumo": [
+    "Segundo a OpenAI, produtos agênticos (Codex, ChatGPT Work e Dots) responderam por 76% dos tokens de saída de clientes corporativos em novembro, contra 38% em maio.",
+    "As empresas no top 10% de uso geraram 8,1 vezes mais tokens de saída por usuário ativo que as empresas típicas, contra 4,9 vezes em maio.",
+    "Em cada categoria de plugin analisada (mensagens, e-mail e agenda, conhecimento), mais de 30% dos usuários semanais tinham permissão para conectar e não conectaram, tanto nas empresas de ponta quanto nas típicas."
+  ],
+  "corpo": [
+    "A OpenAI publicou em 15 de dezembro a edição do Enterprise Signals, relatório com dados agregados e anonimizados de clientes do ChatGPT Enterprise. A empresa ordena os clientes por tokens de saída gerados por usuário ativo: os 10% do topo são chamados de empresas de ponta, e os 10% do meio (entre os percentis 45 e 55), de empresas típicas.",
+    "A distância entre os dois grupos, medida pela divisão do uso médio, passou de 4,9 vezes em maio para 8,1 vezes em novembro. A própria OpenAI ressalva que token mede a profundidade do uso, não o valor de negócio nem o custo: um modelo mais capaz pode gastar mais tokens e exigir menos tentativas.",
+    "Produtos agênticos, incluindo Codex, ChatGPT Work e Dots, passaram de 38% dos tokens de saída em maio para 76% em novembro, e geraram mais de 50% desses tokens em todos os setores. A diferença entre ocupações (43 pontos percentuais) é o dobro da diferença entre setores (21 pontos).",
+    "Entre as empresas de ponta, o uso regular de ferramentas de navegador ou computador é 7 vezes mais comum que nas típicas, o de plugins 4 vezes, o de skills 3 vezes e o de tarefas agendadas 2 vezes. Nenhuma das quatro capacidades é usada regularmente pela maioria dos usuários nem nas empresas de ponta. Nas empresas de ponta, cerca de 80% dos usuários semanais têm permissão para conectar um plugin em cada categoria, contra 59% a 65% nas típicas.",
+    "O relatório indica que empresas da América do Norte estão sobre-representadas entre as de ponta e as da Europa, Oriente Médio e África, sub-representadas. Não traz recorte para o Brasil."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CONEXÃO",
+      "titulo": "Agente sem acesso aos sistemas da empresa rende pouco",
+      "texto": "O dado de plugins sugere que parte do atraso não está no modelo, mas em permissões e conexões que a TI ainda não liberou ou que o usuário não fez."
+    },
+    {
+      "rotulo": "02 · MEDIDA",
+      "titulo": "Token não é resultado",
+      "texto": "Quem usa mais tokens não necessariamente entrega mais. Antes de copiar o parâmetro, vale definir que resultado de processo o agente deve melhorar."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A OpenAI mede o uso do próprio produto",
+      "texto": "O relatório convida clientes a comparar-se com as empresas de ponta, o que favorece quem vende a ferramenta. Os números são da empresa e sem auditoria independente."
+    }
+  ],
+  "oQueFazer": [
+    "Quem já usa agentes de um fornecedor pode verificar duas coisas simples: quantos usuários têm permissão para conectar as ferramentas de trabalho e quantos de fato conectaram."
+  ],
+  "fontes": [
+    {
+      "titulo": "Enterprise Signals",
+      "origem": "OpenAI · relatório · 15 dez 2026",
+      "url": "https://openai.com/signals/enterprise-data/"
+    }
+  ],
+  "ficha": [
+    {"rotulo": "Quem mediu", "valor": "OpenAI, com dados de clientes do ChatGPT Enterprise"},
+    {"rotulo": "Referência", "valor": "Empresas ordenadas por tokens de saída por usuário ativo; ponta = 10% do topo, típicas = percentis 45 a 55"},
+    {"rotulo": "Período", "valor": "Setembro de 2025 a novembro de 2026"},
+    {"rotulo": "Divulgação", "valor": "15 dez 2026"}
+  ]
+}

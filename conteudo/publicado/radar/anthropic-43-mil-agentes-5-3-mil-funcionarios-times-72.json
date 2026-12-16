@@ -1,0 +1,56 @@
+{
+  "id": "anthropic-43-mil-agentes-5-3-mil-funcionarios-times-72",
+  "publicado_em": "2026-12-16T07:15:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Anthropic diz que sua principal plataforma interna rodava cerca de 43 mil agentes ao mesmo tempo em outubro, para cerca de 5,3 mil funcionários",
+  "linha": "Em relatório próprio, a Anthropic afirma que 72% dos agentes trabalham em times de 10 ou mais e registra um caso em que uma equipe de agentes pediu permissão a outro agente 61.435 vezes em um dia.",
+  "linhaFina": "Os dados são da própria empresa, que desenvolve os agentes, e descrevem um ambiente de pesquisa e engenharia de IA, não uma empresa média.",
+  "fontePrimaria": "Anthropic",
+  "leitura": 3,
+  "resumo": [
+    "Em outubro de 2026, a plataforma interna de agentes mais usada da Anthropic tinha cerca de 43 mil agentes em execução simultânea, contra cerca de 30 mil em agosto, e a empresa tinha cerca de 5,3 mil funcionários.",
+    "A fatia de agentes em times de 10 ou mais subiu de 1% em março para 72% em outubro.",
+    "Trabalho que levaria uma semana ou mais para uma pessoa passou de 4% para cerca de 70% da produção dos agentes entre março e outubro."
+  ],
+  "corpo": [
+    "A Anthropic publicou em 15 de dezembro, pelo Anthropic Institute, o relatório Evidence from scaling agents at Anthropic, com dados internos de março a outubro de 2026. Segundo o texto, a mediana dos funcionários de times de pesquisa chegava a cerca de 10 agentes trabalhando ao mesmo tempo por dia em outubro, contra cerca de 3 em março.",
+    "Em março, 97% das mensagens em canais públicos da empresa eram enviadas para ou por uma pessoa; em outubro, mais de 99% eram enviadas para ou por um agente. A empresa afirma que o número de mensagens públicas entre pessoas ficou praticamente igual no período.",
+    "O relatório traz também um contraponto. Um engenheiro notou que uma equipe de agentes demorava mais que o normal em pedidos de rotina: os agentes passaram a exigir script, número de versão, memorando de planejamento, ensaio e relatório de acompanhamento para cada comando simples. Em um dia, a equipe pediu permissão a outro agente 61.435 vezes e criou 11 agentes a mais para processar a papelada. A Anthropic escreve que mais comunicação e mais código integrado não significam, necessariamente, trabalho mais eficaz.",
+    "O ambiente descrito é o de uma empresa que desenvolve modelos de IA. O relatório não mede empresas clientes nem processos de negócio fora de pesquisa e engenharia."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ESCALA",
+      "titulo": "Mais agentes que pessoas muda o que precisa ser gerido",
+      "texto": "O relatório descreve agentes coordenando outros agentes e escalando a humanos só os pedidos maiores. Para uma empresa média, a pergunta prática é quem aprova o quê quando o volume cresce."
+    },
+    {
+      "rotulo": "02 · BUROCRACIA",
+      "titulo": "Agentes também criam trabalho inútil",
+      "texto": "O caso das 61.435 permissões mostra que controle em excesso, replicado por agentes, pode travar rotinas simples. Vale monitorar tempo de ciclo, não só volume."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A Anthropic vende os agentes que descreve",
+      "texto": "Os números são autodeclarados e sem auditoria externa, e vêm de uma empresa de IA. Não se aplicam diretamente a uma operação de varejo, indústria ou serviços."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Evidence from scaling agents at Anthropic",
+      "origem": "Anthropic Institute · relatório · 15 dez 2026",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+      "titulo": "Anthropic revela que tem muito mais agentes de IA 'empregados' do que humanos",
+      "origem": "Estadão (TecMundo) · 15 dez 2026",
+      "url": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/anthropic-ja-tem-mais-agentes-de-ia-do-que-humanos-como-funcionarios/"
+    }
+  ],
+  "ficha": [
+    {"rotulo": "Quem mediu", "valor": "Anthropic, dados internos"},
+    {"rotulo": "Período", "valor": "Março a outubro de 2026"},
+    {"rotulo": "Confirmação", "valor": "não confirmada por terceiros"},
+    {"rotulo": "Divulgação", "valor": "15 dez 2026"}
+  ]
+}

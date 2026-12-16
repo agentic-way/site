@@ -1,0 +1,50 @@
+{
+  "id": "nuvemshop-50-milhoes-vendas-agentes-ia-96-3-chatgpt",
+  "publicado_em": "2026-12-16T07:15:00-03:00",
+  "tema": "MERCADO",
+  "titulo": "Nuvemshop diz que vendas iniciadas por agentes de IA somaram R$ 50 milhões em 2026, 96,3% delas pelo ChatGPT, segundo o InfoMoney",
+  "linha": "A plataforma de e-commerce afirma que pedidos originados por assistentes de IA cresceram 8,1 vezes no primeiro semestre e que mais de 7 mil lojas registraram conversões por esse canal.",
+  "linhaFina": "Os números são da Nuvemshop, divulgados ao InfoMoney. Não encontramos comunicado público da empresa com a metodologia.",
+  "fontePrimaria": "Nuvemshop, via InfoMoney",
+  "leitura": 2,
+  "resumo": [
+    "A Nuvemshop afirma que as vendas iniciadas por agentes de IA somaram R$ 50 milhões em 2026.",
+    "Pedidos originados por assistentes de IA cresceram 8,1 vezes no primeiro semestre ante o mesmo período de 2025, e o tráfego vindo de IA generativa avançou 17 vezes.",
+    "Mais de 7 mil lojas registraram conversões pelo canal, e o ChatGPT, com a ferramenta dots, respondeu por 96,3% das vendas recomendadas por IA."
+  ],
+  "corpo": [
+    "A Nuvemshop, plataforma de comércio eletrônico que diz atender mais de 180 mil marcas na América Latina, divulgou dados de vendas iniciadas por assistentes de IA, publicados pelo InfoMoney em 15 de dezembro. O InfoMoney não informa a metodologia, o que inclui como a plataforma atribui a venda ao assistente.",
+    "Para conectar os catálogos das lojas aos assistentes, a empresa adotou o Universal Commerce Protocol (UCP), padrão aberto para comércio agêntico, que permite ao agente consultar especificações de produto, estoque e opções de entrega sem que cada marca crie uma integração própria.",
+    "Segundo a empresa, o pagamento, a emissão fiscal e os dados do cliente permanecem nos canais da própria marca. A diretora de Product Marketing, Laíza Buchala, diz que a infraestrutura deve permitir que as marcas sejam encontradas pelos assistentes sem perder o controle de aspectos como Pix, parcelamento e relacionamento com o cliente.",
+    "A concentração é alta: 96,3% das vendas recomendadas por IA vieram de uma única ferramenta. A Nuvemshop projeta que recomendações feitas por IA possam responder por cerca de 20% das visitas às lojas virtuais nos próximos anos; é projeção da empresa."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CANAL",
+      "titulo": "Catálogo legível por agente vira requisito de venda",
+      "texto": "Para quem vende online, estoque, prazo e especificação estruturados passam a determinar se o produto aparece quando o consumidor pede a um assistente."
+    },
+    {
+      "rotulo": "02 · DEPENDÊNCIA",
+      "titulo": "Um assistente concentra quase todo o canal",
+      "texto": "Com 96,3% em uma ferramenta, mudar a regra dela muda o canal inteiro. O dado é da plataforma e sem checagem independente."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "O dado serve ao argumento de venda da plataforma",
+      "texto": "A matéria traz o valor de R$ 50 milhões e o crescimento de 8,1 vezes, mas não informa o total de vendas da plataforma nem a base de comparação, o que impede medir o peso do canal."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Muse e Dots: Agentes de IA já movimentaram R$ 50 milhões em vendas na Nuvemshop",
+      "origem": "InfoMoney · 15 dez 2026",
+      "url": "https://www.infomoney.com.br/business/muse-e-dots-agentes-de-ia-ja-movimentaram-r-50-milhoes-em-vendas-na-nuvemshop/"
+    }
+  ],
+  "ficha": [
+    {"rotulo": "Quem mediu", "valor": "Nuvemshop, dados da própria plataforma"},
+    {"rotulo": "Metodologia", "valor": "não informada na matéria"},
+    {"rotulo": "Divulgação", "valor": "15 dez 2026"}
+  ]
+}
