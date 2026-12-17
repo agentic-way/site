@@ -1,0 +1,63 @@
+{
+  "id": "bbts-vic-agente-whatsapp-30-mil-acordos-divida",
+  "publicado_em": "2026-12-17T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "BBTS diz que a VIC, agente de IA no WhatsApp, fechou mais de 30 mil acordos de dívida do Banco do Brasil, segundo o Baguete",
+  "linha": "Segundo a BBTS, o agente soma quase R$ 200 milhões negociados desde junho de 2026, e metade das negociações vira acordo sem intervenção humana. Os números são da própria empresa.",
+  "linhaFina": "A subsidiária do Banco do Brasil criou o agente com a AWS. O Baguete reproduz os números e as declarações do presidente da BBTS, Paulo André Rocha Alves.",
+  "fontePrimaria": "BBTS, via Baguete",
+  "leitura": 3,
+  "resumo": [
+    "A BB Tecnologia e Serviços (BBTS), subsidiária do Banco do Brasil, desenvolveu com a AWS a VIC, agente de IA generativa integrado ao WhatsApp que negocia dívidas de clientes do banco.",
+    "Em produção desde junho de 2026, a VIC acumulou mais de 30 mil acordos, quase R$ 200 milhões negociados e taxa de conversão superior a 11%.",
+    "Na comparação com os canais digitais anteriores, que contavam com 180 atendentes, a empresa afirma que as conversões subiram 306% e que 50% das interações viraram acordo sem nenhuma intervenção humana."
+  ],
+  "corpo": [
+    "O Baguete publicou em 15 de dezembro de 2026 que a BBTS, que opera serviços de TI para o Banco do Brasil, criou com a Amazon Web Services uma plataforma de IA generativa para negociar dívidas. Chamada VIC, ela conversa com o cliente pelo WhatsApp, consulta sistemas internos, apresenta propostas, conduz a negociação e emite o boleto. A arquitetura descrita inclui agentes conversacionais, memória contextual, integrações transacionais e mecanismos de autenticação e controle.",
+    "O piloto foi desenvolvido em um mês e operou por 15 dias, com 280 acordos e R$ 1,6 milhão em dívidas negociadas. Com a nova versão em produção, em junho de 2026, a empresa informa mais de 30 mil acordos, quase R$ 200 milhões negociados, conversão superior a 11% e recorde diário de R$ 2,9 milhões negociados.",
+    "A comparação feita pela BBTS é com os canais digitais anteriores, operados com 180 atendentes: aumento de 306% nas conversões, e 50% das interações viraram acordo sem intervenção humana. O número médio de parcelas dos acordos caiu de 33,17 para 14,22. O presidente da BBTS diz que a empresa tem agora o dobro da capacidade de vazão para renegociação e mais de três vezes a conversão anterior.",
+    "Os números vêm da BBTS, relatados pelo Baguete. A reportagem não traz medição independente nem informa a inadimplência posterior dos acordos fechados."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · PROCESSO",
+      "titulo": "Cobrança é um processo com regra clara e resultado fácil de medir",
+      "texto": "Desconto, parcelamento e boleto seguem regras definidas, e o acordo fechado é um evento contável. É o tipo de processo em que o resultado de um agente pode ser conferido."
+    },
+    {
+      "rotulo": "02 · MEDIDA",
+      "titulo": "Acordo fechado ainda não é dívida recebida",
+      "texto": "A fonte informa conversão e valor negociado. O que importa para o caixa é quanto desse valor foi pago, e isso não aparece na reportagem. Vale pedir esse dado a quem apresentar números parecidos."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem mediu é quem opera e quem vende",
+      "texto": "A BBTS desenvolveu o agente e a AWS participou do projeto. Os números podem estar corretos e ainda assim não ter sido confirmados por terceiros."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Banco do Brasil renegocia dívidas com IA generativa",
+      "origem": "Baguete · reportagem · 15 dez 2026",
+      "url": "https://www.baguete.com.br/noticias/banco-do-brasil-renegocia-dividas-com-ia-generativa"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "BBTS (números da própria empresa)"
+    },
+    {
+      "rotulo": "Período",
+      "valor": "produção desde junho de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "15 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada pelo cliente"
+    }
+  ]
+}

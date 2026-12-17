@@ -1,0 +1,62 @@
+{
+  "id": "cigam-mcp-erp-muse-meta-consulta-whatsapp",
+  "publicado_em": "2026-12-17T07:10:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "CIGAM liga o ERP ao Muse, agente de IA da Meta, e a outras IAs por MCP, sem atualizar o sistema do cliente",
+  "linha": "A fornecedora de ERP diz que gestores poderão perguntar a agentes de IA sobre vendas, estoque e títulos a receber, respeitando as permissões de cada usuário.",
+  "linhaFina": "O MCP CIGAM funciona por uma camada SaaS e também está no Catálogo de MCPs Senior. Segundo o comunicado, serve a Claude, ChatGPT, Gemini e Copilot.",
+  "fontePrimaria": "CIGAM",
+  "leitura": 3,
+  "resumo": [
+    "A CIGAM anunciou em 14 de dezembro de 2026 a integração do ERP CIGAM com o Muse, agente de IA da Meta, por meio do MCP CIGAM.",
+    "O usuário pergunta em linguagem natural, por exemplo quanto a empresa vendeu no dia, qual a posição do estoque ou quais títulos estão a receber. O agente consulta os dados conforme as permissões de acesso de cada usuário.",
+    "Segundo a CIGAM, a conexão funciona por uma camada SaaS e dispensa atualizar o ERP instalado no cliente."
+  ],
+  "corpo": [
+    "O MCP (Model Context Protocol) é um padrão aberto que define como assistentes de IA se conectam a sistemas e ferramentas. No comunicado, a CIGAM, fornecedora de ERP de Novo Hamburgo, diz que o MCP CIGAM conecta o ERP a assistentes compatíveis com o protocolo e que a integração com o Muse também permite consultas por WhatsApp, onde o Muse estiver disponível.",
+    "A integração está disponível de duas formas: ativada nativamente no ERP CIGAM, ou pelo Catálogo de MCPs Senior, que reúne as integrações MCP oficiais do ecossistema Senior. A empresa afirma que as duas oferecem o mesmo nível de governança, segurança e suporte.",
+    "O comunicado diz ainda que o MCP CIGAM conecta o ERP a Claude, ChatGPT, Gemini e Copilot, e que o acesso é padronizado, controlado e auditável. Cada empresa pode criar ferramentas próprias conforme seus processos e usar extensões criadas pela CIGAM, atualizadas online.",
+    "O comunicado não informa preço, prazo de disponibilidade para todos os clientes, nem quais ações de escrita no ERP (além de consulta) estão liberadas."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ACESSO",
+      "titulo": "A permissão do usuário no ERP passa a valer também para a IA",
+      "texto": "Segundo a CIGAM, a consulta respeita o perfil de cada usuário. Antes de ativar, vale conferir se os perfis atuais do ERP estão corretos, porque a IA facilita o acesso ao que o perfil já permite."
+    },
+    {
+      "rotulo": "02 · PERGUNTAR",
+      "titulo": "O que muda é a forma de consultar, não o processo",
+      "texto": "Os exemplos citados são consultas de vendas, estoque e títulos a receber. Não há, no comunicado, agente executando lançamentos ou aprovações."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Descrição de fornecedor, sem teste independente",
+      "texto": "As afirmações sobre segurança, auditoria e ausência de atualização são da CIGAM. Peça uma demonstração com a base e os perfis da sua empresa."
+    }
+  ],
+  "oQueFazer": [
+    "Quem usa o CIGAM pode perguntar ao fornecedor como o log de cada consulta feita pela IA é registrado e se é possível limitar quais ferramentas (tools) cada perfil de usuário enxerga."
+  ],
+  "fontes": [
+    {
+      "titulo": "CIGAM integra ERP ao Muse, nova IA da Meta, para responder a perguntas sobre o negócio",
+      "origem": "CIGAM · comunicado, publicado no Portal ERP · 14 dez 2026",
+      "url": "https://portalerp.com/br/institucional/cigam-software/cigam-integra-erp-ao-muse-nova-ia-da-meta-para-responder-a-perguntas-sobre-o-negocio"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Fornecedor",
+      "valor": "CIGAM Software de gestão"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "14 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "descrição do próprio fornecedor, sem teste independente"
+    }
+  ]
+}
