@@ -1,0 +1,56 @@
+{
+  "id": "bradesco-bridge-mil-casos-ia-95-credito-juridico",
+  "publicado_em": "2026-12-18T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Bradesco diz que passou de mil casos de uso de IA na plataforma Bridge e que mais de 100 já estão na operação, segundo o TI Inside",
+  "linha": "O banco afirma que o número de iniciativas se multiplicou por cinco em pouco mais de um ano, com redução de 95% na leitura manual de cerca de 9 mil solicitações jurídicas por mês. Os números são do banco.",
+  "linhaFina": "Segundo o TI Inside e o IT Forum, a Bridge é a plataforma própria de IA do Bradesco, aberta a colaboradores sem conhecimento de programação. Não há relatório auditado nem confirmação independente.",
+  "fontePrimaria": "Bradesco, via TI Inside",
+  "leitura": 3,
+  "resumo": [
+    "O Bradesco diz ter ultrapassado mil casos de uso de IA por meio da Bridge, sua plataforma proprietária, em outubro de 2026.",
+    "Aproximadamente 200 projetos estão em fase avançada de desenvolvimento e mais de 100 já fazem parte do dia a dia da operação.",
+    "No jurídico, a IA reduziu em 95% a necessidade de leitura manual de cerca de 9 mil solicitações por mês; na Ouvidoria, os custos operacionais caíram 30%.",
+    "Os números foram atribuídos ao banco e divulgados pela imprensa de tecnologia; não houve verificação independente."
+  ],
+  "corpo": [
+    "O TI Inside publicou em 16 de dezembro que o Bradesco ultrapassou a marca de mil casos de uso de IA por meio da Bridge, sua plataforma própria, em outubro de 2026. Desses projetos, aproximadamente 200 estão em fase avançada de desenvolvimento e mais de 100 já fazem parte do dia a dia da operação, em áreas como atendimento, tecnologia, crédito e jurídico. O IT Forum, no mesmo dia, diz que o número de iniciativas se multiplicou por cinco em pouco mais de um ano.",
+    "Segundo a reportagem, a Bridge centraliza a infraestrutura de IA do banco e permite que diferentes áreas criem aplicações a partir de uma mesma base, com acesso seguro aos modelos de mercado e aos sistemas do banco, sem exigir conhecimento de programação. Em 2026, a infraestrutura processou 1,5 trilhão de tokens, volume que o texto descreve como quase cem vezes superior ao do primeiro ano de operação.",
+    "Os resultados por área, atribuídos ao banco: na análise de crédito, redução de 95% no tempo para desenvolver modelos de risco, com geração de valor estimada em R$ 250 milhões por ano; no jurídico, redução de 95% na leitura manual de cerca de 9 mil solicitações por mês; na Ouvidoria, queda de 30% nos custos operacionais. Na ponta do cliente, o Pix Inteligente no WhatsApp conclui a transferência em cerca de dez segundos, contra oito etapas e mais de um minuto no aplicativo, segundo Rafael Cavalcanti, diretor de Inteligência de Dados e CRM do Bradesco.",
+    "O banco diz que a expansão tem governança com avaliações de segurança, ética e privacidade da ideia à produção, e que prepara agentes sintéticos para testar outros agentes, uma base de conhecimento em grafos (em primeiro piloto) e um marketplace de agentes. A prioridade para 2027 é ampliar os aplicativos de IA e automatizar jornadas completas."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · PLATAFORMA",
+      "titulo": "O ganho citado vem de uma base comum, não de projetos isolados",
+      "texto": "O banco atribui a escala a uma plataforma única, com acesso padronizado a modelos e sistemas. Para uma empresa média, a pergunta equivalente é se cada novo agente reaproveita conexões e controles ou começa do zero."
+    },
+    {
+      "rotulo": "02 · MEDIDA",
+      "titulo": "Percentuais de redução dependem do que foi tomado como base",
+      "texto": "A nota não informa o tempo de partida, o método de medição nem se o valor de R$ 250 milhões foi auditado. Vale pedir esses critérios antes de usar os números como referência."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem divulga é quem opera",
+      "texto": "Todos os números vêm do Bradesco, repassados pela imprensa. Servem como indício de direção, não como comparação com a realidade de uma empresa de outro porte."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Plataforma proprietária do Bradesco multiplicou por cinco o número de iniciativas e gerou R$ 250 milhões anuais",
+      "origem": "TI Inside · 16 dez 2026",
+      "url": "https://tiinside.com.br/16/12/2026/plataforma-proprietaria-do-bradesco-multiplicou-por-cinco-o-numero-de-iniciativas-e-gerou-r-250-milhoes-anuais/"
+    },
+    {
+      "titulo": "Bradesco ultrapassa 1 mil casos de uso de inteligência artificial na plataforma Bridge",
+      "origem": "IT Forum · 16 dez 2026",
+      "url": "https://itforum.com.br/noticias/bradesco-ultrapassa-mil-casos-ia-lataforma-bridge/"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem afirma", "valor": "Bradesco, segundo o TI Inside e o IT Forum" },
+    { "rotulo": "Divulgação", "valor": "16 dez 2026" },
+    { "rotulo": "Confirmação", "valor": "não confirmada por fonte independente" }
+  ]
+}
