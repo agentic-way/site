@@ -1,0 +1,66 @@
+{
+  "id": "pipefy-36-lideres-agentes-autonomos-449",
+  "publicado_em": "2026-12-19T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Pesquisa da Pipefy: só 36% dos 449 líderes brasileiros ouvidos usam agentes autônomos; os demais ficam no modo copiloto",
+  "linha": "Entre os que deixam a IA agir sem aprovação humana, 61% relatam economia de mais de 10 horas semanais. Quem vende a plataforma é quem mediu.",
+  "linhaFina": "O estudo \"IA e os limites da autonomia\" foi feito pela Pipefy com Opinion Box e Oracle, entre setembro e outubro de 2026.",
+  "fontePrimaria": "Pipefy / Opinion Box / Oracle, via Motriz Brasil",
+  "leitura": 3,
+  "resumo": [
+    "36% dos 449 líderes ouvidos já usam agentes autônomos, que executam etapas e decidem sem aprovação humana; os outros 64% mantêm a IA como copiloto.",
+    "Entre os que usam agentes autônomos, 61% relatam economia superior a 10 horas semanais para as equipes, contra 39% no modelo copiloto.",
+    "Os freios citados são a maturidade técnica (30%), como dados desorganizados e sistemas não integrados, e a governança e responsabilidade (22%)."
+  ],
+  "corpo": [
+    "A Pipefy, plataforma de IA e agentes, divulgou o estudo \"IA e os limites da autonomia\", feito em parceria com o Opinion Box e a Oracle. Foram ouvidos 449 líderes de todas as regiões do país entre setembro e outubro de 2026, em áreas como seguros, serviços financeiros, recursos humanos, finanças, compras, comercial e atendimento ao cliente. Segundo a pesquisa, a IA já faz parte da rotina de 7 em cada 10 lideranças.",
+    "Dos líderes ouvidos, 36% avançaram para agentes autônomos, definidos como capazes de executar etapas e tomar decisões nos processos sem aprovação humana. Os outros 64% mantêm a IA no modo copiloto, em tarefas de apoio como escrever textos, pesquisar informações ou resumir documentos.",
+    "Entre os que usam agentes autônomos, 61% relatam economia superior a 10 horas semanais para as equipes, ante 39% no modelo copiloto. Os principais freios para ampliar a autonomia são a maturidade técnica (30%) e a governança e responsabilidade (22%), esta por incerteza sobre auditoria, LGPD e quem responde em caso de erro.",
+    "Para 57% dos gestores, a principal condição para autorizar uma IA a agir sozinha é a existência de controles rigorosos, como limites predefinidos, registros auditáveis e capacidade de reconhecer dúvidas e levar o caso para análise humana. Renato Hartz, gerente-geral das Unidades de Negócios da Pipefy, recomenda escolher um processo crítico, como concessão de crédito, gestão de sinistros, compras ou onboarding, e trabalhá-lo de ponta a ponta."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · PRIMEIRO PASSO",
+      "titulo": "O freio mais citado é dado e integração, não o modelo",
+      "texto": "Para 30% dos ouvidos, o que segura a autonomia é a maturidade técnica. Antes de pedir mais autonomia ao agente, vale conferir se o processo tem dados organizados e sistemas conectados."
+    },
+    {
+      "rotulo": "02 · CONDIÇÃO",
+      "titulo": "Controle vem antes da autorização",
+      "texto": "57% dos gestores condicionam a autonomia a limites, registro auditável e escalonamento para humano. É o mesmo desenho que outros estudos recentes apontam como ausente."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem mede vende a solução",
+      "texto": "A Pipefy vende plataforma de agentes. As horas economizadas são relato dos líderes, não medição da empresa, e a nota não encontrou o relatório completo para conferir o questionário."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem avalia dar autonomia a um agente, o ponto de partida dos próprios dados é um processo só, com regras claras, pontos de decisão mapeados e a definição de onde o humano intervém."
+  ],
+  "fontes": [
+    {
+      "titulo": "36% dos líderes ouvidos já usam agentes autônomos de IA, aponta pesquisa da Pipefy",
+      "origem": "Motriz Brasil · 16 dez 2026",
+      "url": "https://motrizbrasil.com.br/36-dos-lideres-ouvidos-ja-usam-agentes-autonomos-de-ia-aponta-pesquisa-da-pipefy/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Pipefy, com Opinion Box e Oracle"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "449 líderes de todas as regiões do Brasil"
+    },
+    {
+      "rotulo": "Campo",
+      "valor": "setembro e outubro de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "matéria de 16 dez 2026"
+    }
+  ]
+}
