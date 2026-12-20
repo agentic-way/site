@@ -1,0 +1,88 @@
+{
+  "id": "camara-urgencia-pl-2338-parecer-operadores-ia-multa-2-grupo-global",
+  "publicado_em": "2026-12-20T07:30:00-03:00",
+  "tema": "REGULAÇÃO",
+  "titulo": "Câmara aprova urgência do marco legal da IA; parecer prevê multa de até 2% do faturamento global do grupo e vigência em até 12 meses",
+  "linha": "O PL 2.338/2023 pode ir direto ao plenário. O parecer do relator protocolado em 16 de dezembro mantém a revisão humana e a explicação para sistemas de alto risco, que incluem seleção de candidatos.",
+  "linhaFina": "A urgência foi aprovada em 16 de dezembro. O texto ainda pode mudar no plenário e, se mudar, volta ao Senado.",
+  "fontePrimaria": "Câmara dos Deputados",
+  "leitura": 4,
+  "resumo": [
+    "A Câmara aprovou em 16 de dezembro o regime de urgência do PL 2.338/2023, o marco legal da inteligência artificial, o que permite votá-lo direto no plenário, sem esperar a comissão especial.",
+    "O relator, deputado Aguinaldo Ribeiro (PP-PB), protocolou no mesmo dia o parecer de plenário com um substitutivo ao texto aprovado pelo Senado em 2024.",
+    "No parecer, a multa por infração chega a 2% do faturamento bruto do grupo econômico global, e o conjunto da lei entra em vigor 12 meses após a publicação, com alguns dispositivos antes."
+  ],
+  "corpo": [
+    "A Câmara dos Deputados aprovou em 16 de dezembro de 2026 o regime de urgência para o PL 2.338/2023, de autoria do Senado, que regulamenta o desenvolvimento e o uso da inteligência artificial no Brasil. A pauta do plenário daquele dia, publicada pela Câmara, inclui o projeto entre os que tiveram urgência aprovada. O Poder360 registra 298 votos a favor; a contagem dos votos contrários varia entre os veículos consultados. Com a urgência, o texto pode ser votado no plenário sem que a comissão especial conclua a análise. Se os deputados alterarem o texto do Senado, o projeto volta àquela Casa.",
+    "O parecer do relator, apresentado em plenário às 19h12 do mesmo dia, traz um substitutivo. Entre os direitos da pessoa afetada por sistema de alto risco, o artigo 9º lista a explicação sobre a decisão, a recomendação ou a previsão, o direito de contestar e pedir revisão, a revisão humana, levando-se em conta o contexto de uso, e a informação sobre o uso de IA na prestação de serviços ou no fornecimento de produtos. O artigo 6º classifica como de alto risco, entre outros usos, o recrutamento, a triagem e a avaliação de candidatos, as decisões sobre promoções e a avaliação de desempenho de empregados, quando o sistema for determinante para a decisão.",
+    "O artigo 61 prevê advertência e multa simples de até 2% do faturamento bruto do grupo econômico global no último exercício. O UOL aponta que isso amplia o alcance do texto do Senado, que considerava o faturamento no Brasil e fixava limite de R$ 50 milhões por infração.",
+    "Quanto à vigência, o parecer propõe etapas: entram em vigor na publicação os capítulos de disposições preliminares, fomento e disposições finais, os usos vedados (art. 5º), a transparência das bases de dados no capítulo de direitos autorais e as seções do capítulo de governança, exceto a de sanções. As demais obrigações de direitos autorais valem após 6 meses, e todos os outros dispositivos após 12 meses.",
+    "O parecer também troca a expressão \"agentes de IA\" por \"operadores de IA\". Segundo o relator, no uso corrente \"agentes\" passou a designar sistemas autônomos capazes de perceber o ambiente, raciocinar sobre possíveis ações e executar decisões, o que não era o sentido do texto do Senado, que usava o termo para desenvolvedores, distribuidores e aplicadores."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · PRAZO",
+      "titulo": "A urgência acelera a votação, mas não define a lei",
+      "texto": "O texto ainda pode mudar no plenário e voltar ao Senado. Com vigência de 12 meses para a maior parte das obrigações, o tempo útil para se organizar existe, mas começa só depois de uma sanção que ainda não ocorreu."
+    },
+    {
+      "rotulo": "02 · RH",
+      "titulo": "Agente que tria candidatos ou avalia desempenho cai no alto risco",
+      "texto": "Se o texto do parecer for mantido, a empresa que usa IA como fator determinante em recrutamento, promoção ou avaliação de empregados precisará garantir explicação e revisão humana da decisão. Vale mapear onde isso já acontece."
+    },
+    {
+      "rotulo": "03 · LEITURA",
+      "titulo": "Este é o parecer do relator, não texto aprovado",
+      "texto": "A nota descreve o substitutivo protocolado em 16 de dezembro. Nenhum dos dispositivos citados foi votado, e a redação pode mudar até a aprovação final."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem usa IA em seleção de pessoal, avaliação de desempenho ou decisões que afetam clientes, o primeiro passo é levantar quais fluxos têm decisão automatizada e se hoje existe alguém capaz de explicar e rever cada uma."
+  ],
+  "fontes": [
+    {
+      "titulo": "Parecer de Plenário pela Comissão Especial ao PL 2.338/2023 (PRLP 2)",
+      "origem": "Câmara dos Deputados · parecer · 16 dez 2026",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504&filename=Tramitacao-430-PL-2338-2023"
+    },
+    {
+      "titulo": "Plenário aprova urgência para cinco projetos de lei; acompanhe",
+      "origem": "Agência Câmara · 16 dez 2026",
+      "url": "https://www.camara.leg.br/noticias/1330391-plenario-aprova-urgencia-para-cinco-projetos-de-lei-acompanhe"
+    },
+    {
+      "titulo": "Leia a íntegra do PL que regulamenta a IA",
+      "origem": "Poder360 · 16 dez 2026",
+      "url": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-pl-que-regulamenta-a-ia/"
+    },
+    {
+      "titulo": "Regulamentação da IA: veja o que pode mudar para trabalhadores e usuários",
+      "origem": "UOL · 17 dez 2026",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/regulamentacao-da-ia-veja-o-que-pode-mudar-para-trabalhadores-e-usuarios.htm"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem decidiu",
+      "valor": "Plenário da Câmara dos Deputados"
+    },
+    {
+      "rotulo": "Relator",
+      "valor": "Aguinaldo Ribeiro (PP-PB)"
+    },
+    {
+      "rotulo": "Situação",
+      "valor": "urgência aprovada; parecer protocolado; sem votação do mérito"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "16 dez 2026"
+    }
+  ],
+  "datas": [
+    {
+      "quando": "12 meses após a publicação",
+      "evento": "vigência da maior parte das obrigações, segundo o parecer"
+    }
+  ]
+}
