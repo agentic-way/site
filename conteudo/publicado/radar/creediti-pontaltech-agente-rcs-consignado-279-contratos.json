@@ -1,0 +1,62 @@
+{
+  "id": "creediti-pontaltech-agente-rcs-consignado-279-contratos",
+  "publicado_em": "2026-12-21T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Creediti e Pontaltech: agente de IA no RCS digitou 279 contratos de consignado, com 3,2% de transbordo, segundo o Portal ERP",
+  "linha": "Correspondente bancário relata mais de 4,5 mil conversas, 81 créditos pagos e resposta média de 13 segundos; a reportagem não atribui os números a uma pessoa.",
+  "linhaFina": "O agente, construído pela Creediti e integrado às consultas nos bancos parceiros, roda no canal RCS da Pontaltech, com remetente verificado.",
+  "fontePrimaria": "Creediti / Pontaltech, via Portal ERP",
+  "leitura": 3,
+  "resumo": [
+    "A Creediti, correspondente bancário de crédito consignado, levou a contratação a um agente de IA no RCS, canal da Pontaltech.",
+    "Segundo o Portal ERP, foram mais de 4,5 mil conversas, 279 contratos digitados e 81 créditos pagos, com transbordo para humanos em 3,2% dos casos.",
+    "A reportagem não cita fonte original nem atribui os números a um porta-voz."
+  ],
+  "corpo": [
+    "O Portal ERP publicou em 18 de dezembro o caso da Creediti, correspondente bancário especializado em crédito consignado, que passou a conduzir a contratação por um agente de IA no RCS. O canal é fornecido pela Pontaltech, empresa de comunicação omnichannel, e foi contratado pela revenda ClikSofthouse, que já atendia a Creediti com CRM e tecnologia de atendimento.",
+    "O piloto começou em junho e durou 12 semanas; a escala veio no fim de agosto e teve 6 semanas. Segundo a reportagem, foram mais de 4,5 mil conversas abertas por clientes (mais de 4,3 mil nas seis semanas em escala), 279 contratos digitados e 81 créditos pagos. A taxa de entrega foi de 98,5%, a de leitura de 83%, e 80% dos clientes concluíram a identificação. O tempo médio de resposta da IA foi de 13 segundos, 36% das conversas começaram fora do horário comercial e 3,2% foram passadas a atendentes humanos.",
+    "Luiz Correia, head comercial da Pontaltech, disse que a Creediti construiu o agente integrado às consultas nos bancos parceiros. Jonathan Henrique Rocha, sócio diretor da Creediti, atribuiu a escolha do RCS à credibilidade do remetente verificado. A empresa pretende incluir voz no RCS."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · FUNIL",
+      "titulo": "O resultado final é 81 créditos pagos em mais de 4,5 mil conversas",
+      "texto": "O número que importa ao caixa é o de créditos pagos, não o de conversas. A reportagem não informa o custo do projeto nem a comparação com o atendimento anterior."
+    },
+    {
+      "rotulo": "02 · CANAL",
+      "titulo": "O remetente verificado faz parte do resultado",
+      "texto": "A Creediti justifica o RCS pela credibilidade da marca no canal. Em operação financeira, isso pesa tanto quanto o agente."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Os números não têm dono",
+      "texto": "O texto não diz quem mediu. Trate-os como relato do projeto, não como medição independente."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Creediti leva contratação de consignado a agente de IA no RCS para reduzir desistências",
+      "origem": "Portal ERP · 18 dez 2026",
+      "url": "https://portalerp.com/br/noticia/creediti-leva-contratacao-de-consignado-a-agente-de-ia-no-rcs-para-reduzir-desistencias"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Piloto",
+      "valor": "12 semanas, a partir de junho de 2026"
+    },
+    {
+      "rotulo": "Escala",
+      "valor": "6 semanas, a partir do fim de agosto"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "18 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada pelo cliente"
+    }
+  ]
+}
