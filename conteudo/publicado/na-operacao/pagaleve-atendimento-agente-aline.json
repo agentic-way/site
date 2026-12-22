@@ -1,0 +1,64 @@
+{
+ "id": "pagaleve-atendimento-agente-aline",
+ "publicado_em": "2026-12-21T08:15:00-03:00",
+ "setor": "FINANÇAS",
+ "processo": "ATENDIMENTO",
+ "status": "em-operacao",
+ "empresa": "Pagaleve",
+ "titulo": "Pagaleve diz que a Aline, agente de IA feita internamente, resolve mais de 80% dos chamados de primeiro nível",
+ "linhaFina": "Os números são da própria fintech; as fontes não dizem como \"resolvido\" foi definido, em que período a taxa foi medida, nem qual era a taxa antes da Aline.",
+ "resumo": "A fintech de Pix parcelado construiu por conta própria a Aline, agente que responde ao cliente consultando os bancos de dados da empresa. A Pagaleve diz que ela resolve mais de 80% do primeiro nível de suporte.",
+ "leitura": 5,
+ "abertura": "A Pagaleve é uma fintech brasileira de parcelamento via Pix. Em 23 de novembro de 2026, divulgou os índices consolidados de desempenho da Aline, agente virtual que atua no primeiro nível do suporte e começou a ser testada em junho de 2025.",
+ "problema": "O primeiro nível de suporte concentra perguntas repetidas sobre situação de pedido, pagamento e comprovantes. A matéria descreve o objetivo como automatizar as perguntas frequentes para que a equipe de atendimento se concentre nos casos complexos. Ela não traz o volume de chamados nem a taxa de resolução antes da Aline.",
+ "solucao": "A Aline foi desenvolvida internamente, sem solução pronta de mercado nem integração feita por agência. Usa modelos de linguagem acessados por API, entende a pergunta em linguagem natural, consulta em tempo real os bancos de dados da Pagaleve, responde conforme a situação de cada cliente e emite comprovantes de transação. As políticas definidas pelo time de atendimento determinam o que ela resolve sozinha e quando o caso vai para uma pessoa.",
+ "resultado": "A Pagaleve diz que a Aline resolve mais de 80% dos chamados de primeiro nível e que a satisfação dos clientes está acima de 80%. A matéria compara com a faixa de 20% a 70% que atribui aos sistemas tradicionais de autoatendimento do setor, uma referência externa e não uma medição anterior da própria empresa.",
+ "humano": "Casos complexos, que pedem mais conhecimento, e os que saem do escopo das políticas do time de atendimento seguem com atendentes. A fonte não informa quantas pessoas trabalham no suporte nem se o quadro mudou.",
+ "citacao": {
+  "texto": "Queremos que a nossa IA seja referência de mercado em resolução rápida.",
+  "quem": "Alexandre Alvares, CMO da Pagaleve e responsável pelo time de atendimento, em matéria da Let's Money"
+ },
+ "numeros": [
+  {"valor": "80%+", "legenda": "dos chamados de primeiro nível resolvidos pela Aline, segundo a Pagaleve", "quemMediu": "Pagaleve, divulgação de 23/nov/2026; sem auditoria independente e sem definição de resolvido"},
+  {"valor": "80%+", "legenda": "de satisfação dos clientes atendidos pela agente", "quemMediu": "Pagaleve, divulgação de 23/nov/2026; a fonte não descreve a pesquisa"}
+ ],
+ "fluxo": [
+  {"tipo": "ENTRADA", "nome": "Pergunta do cliente", "faz": "O cliente escreve ao suporte de primeiro nível em linguagem natural."},
+  {"tipo": "AGENTE", "nome": "Aline", "faz": "Interpreta a pergunta com modelos de linguagem acessados por API e decide a resposta dentro das políticas definidas pelo time de atendimento."},
+  {"tipo": "SISTEMA", "nome": "Bancos de dados da Pagaleve", "faz": "A agente consulta os dados da fintech em tempo real para responder conforme a situação do cliente."},
+  {"tipo": "SAÍDA", "nome": "Resposta ou comprovante", "faz": "A Aline responde e, quando cabe, emite o comprovante de transação."},
+  {"tipo": "EXCEÇÃO", "nome": "Atendente", "faz": "Casos complexos ou fora do escopo definido pelas políticas vão para uma pessoa."}
+ ],
+ "indicadores": [],
+ "naoConta": [
+  {"valor": "Definição", "texto": "as fontes não explicam o que conta como resolvido, nem se há recontato ou desistência na conta."},
+  {"valor": "Base de comparação", "texto": "a Pagaleve não divulgou a taxa de resolução, o volume de chamados nem o tempo de resposta antes da Aline; a comparação é com uma faixa do setor."},
+  {"valor": "Custo e período", "texto": "a empresa não divulgou o custo de construir e manter a agente nem o período em que os 80% foram medidos."}
+ ],
+ "licoes": [
+  {"titulo": "Construir exige guardar a base", "texto": "Quem faz o agente por conta própria tem os dados do canal antigo. Registrar a taxa de resolução e o volume antes de ligar a agente é o que permite, depois, dizer o que mudou."},
+  {"titulo": "As políticas de atendimento definem o agente", "texto": "Na Pagaleve, o time de atendimento decide o que a Aline resolve e quando passa a pessoa. Em empresas médias, vale dar essa decisão a quem conhece o atendimento."},
+  {"titulo": "Peça a definição antes do percentual", "texto": "\"Mais de 80%\" só serve de meta se vier com a definição de resolvido, o período e a forma de contar quem desistiu."}
+ ],
+ "ficha": [
+  {"rotulo": "Empresa", "valor": "Pagaleve"},
+  {"rotulo": "Setor", "valor": "Finanças (fintech de parcelamento via Pix)"},
+  {"rotulo": "Processo", "valor": "Atendimento ao cliente, primeiro nível de suporte"},
+  {"rotulo": "Sistema", "valor": "Modelos de linguagem via API conectados aos bancos de dados da Pagaleve"},
+  {"rotulo": "Quem fez", "valor": "Pagaleve, desenvolvimento interno"},
+  {"rotulo": "Status", "valor": "Em operação; testes iniciais em junho de 2025"},
+  {"rotulo": "Divulgação", "valor": "Resultados divulgados pela empresa em 23/nov/2026"}
+ ],
+ "comoApuramos": "Lemos a matéria da Let's Money de 24 de novembro de 2026 e conferimos em pesquisa que o Portal ClienteSA, no mesmo período, relata os mesmos números atribuídos à Pagaleve. Todos os números e falas deste caso estão na matéria da Let's Money. Não houve visita nem entrevista: o caso foi montado apenas com fontes públicas.",
+ "transparencia": "A fonte é a divulgação da própria Pagaleve, reproduzida por veículos de imprensa. A agente foi feita pela empresa, sem fornecedor envolvido. Não há medição de terceiros nem auditoria.",
+ "fontes": [
+  {"titulo": "Pagaleve resolve mais de 80% dos chamados de 1º nível com IA", "origem": "Let's Money, 24/nov/2026", "url": "https://www.letsmoney.com.br/fintech/pagaleve-ia-aline-atendimento-80/"},
+  {"titulo": "Pagaleve alcança alto índice de resolução com IA própria", "origem": "Portal ClienteSA, nov/2026", "url": "https://portal.clientesa.com.br/pagaleve-alcanca-alto-indice-de-resolucao-com-ia-propria/"}
+ ],
+ "imagem": {
+  "arquivo": "img/na-operacao/pagaleve-atendimento-agente-aline-ia.png",
+  "alt": "Mesa de madeira com um celular virado para baixo, um caderno com caneta e uma xícara; ao fundo, fora de foco, pessoas trabalhando em baias de um escritório de atendimento.",
+  "modelo": "gemini-3.1-flash-image",
+  "prompt": "A quiet customer support office of a payments fintech, a smartphone lying face down on a desk next to a notebook and a coffee cup in the foreground, a few people working softly in the blurred background. Computer monitors turned away or out of focus with no readable content. No text, no lettering, no logos, no signage, no readable screens, no identifiable faces. Style: realistic editorial photo, shallow depth of field, calm, not staged, not stock-photo, muted navy and warm paper tones"
+ }
+}
