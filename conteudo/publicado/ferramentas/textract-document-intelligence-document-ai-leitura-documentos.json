@@ -1,0 +1,196 @@
+{
+  "id": "textract-document-intelligence-document-ai-leitura-documentos",
+  "publicado_em": "2026-12-22T08:00:00-03:00",
+  "consultadoEm": "dez/2026",
+  "tipo": "COMPARATIVO",
+  "categoria": "LEITURA DE DOCUMENTOS",
+  "titulo": "Textract, Document Intelligence ou Document AI: o que cada leitor de documentos documenta para entrar no fluxo",
+  "linhaFina": "Notas fiscais, contratos e formulários chegam a agentes por serviços de leitura de documentos das três grandes nuvens. Lemos documentação, preços e política de dados de cada um, critério por critério.",
+  "linha": "Só o Azure documenta um conector sem código (Power Automate e Logic Apps); a Amazon e o Google não listam região em São Paulo para este serviço.",
+  "leitura": 7,
+  "abertura": "Antes de um agente conferir uma nota fiscal, lançar um boleto ou abrir um contrato, alguém precisa transformar o PDF em dado. Esse trabalho cabe a serviços de leitura de documentos, e três deles aparecem em quase toda conversa de integração: Amazon Textract, Azure Document Intelligence e Google Document AI. A demonstração mostra campos extraídos de uma fatura. A decisão de uma empresa média está em outras respostas: com que usuário e permissão o serviço entra, o que fica registrado de cada leitura, se há conector pronto para o sistema que já existe, quem revisa o que o serviço não leu bem, para onde vão os documentos e quanto custa por página.",
+  "metodo": "Lemos, em dezembro de 2026, de cada fornecedor, a página de preços e a documentação de segurança, de registro de uso, de regiões e de acesso: na Amazon, as perguntas frequentes do Textract, a página de CloudTrail, a de IAM, a de regiões e a referência de revisão humana; na Microsoft, a página de dados e privacidade do Document Intelligence, a de autenticação e a de registro diagnóstico dos serviços de IA, a página do conector do Power Automate e a visão geral; no Google, as páginas de preços, de registros de auditoria, de segurança, de regiões e de revisão humana do Document AI. Escolhemos estes três porque têm preço público por página, documentação aberta em inglês e são os que fornecedores de ERP e integradores citam para ler documentos. Ficaram de fora serviços de empresas brasileiras de leitura de notas e boletos e ferramentas de código aberto, por falta de documentação comparável nos mesmos seis critérios. A página de preços do Azure carregou com os valores em branco, e isso está dito na célula de custo. Esta leitura não substitui consulta ao fornecedor sobre região e contrato. Nenhuma ferramenta foi instalada ou usada.",
+  "ferramentas": [
+    {
+      "nome": "Amazon Textract",
+      "fornecedor": "Amazon Web Services",
+      "tipo": "Serviço de leitura de documentos por API (nuvem do fornecedor)",
+      "preco": "Por página, em dólar, região Oeste dos EUA (Oregon): US$ 0,0015 para leitura de texto, US$ 0,01 para despesas, US$ 0,015 para tabelas e para perguntas, US$ 0,05 para formulários. Preço cai acima de 1 milhão de páginas. Nenhum preço para São Paulo na página",
+      "resumo": "API com IAM e CloudTrail; sem região em São Paulo; revisão humana fechada a novos clientes",
+      "texto": "O Textract é chamado por API, com permissões do IAM e credenciais temporárias, e não aceita política baseada no recurso. A CloudTrail registra cada chamada com quem fez, quando e de onde, mas não guarda o conteúdo do documento nem as respostas. As perguntas frequentes dizem que a empresa pode recusar o uso dos seus documentos para melhorar o serviço, por uma política de IA da AWS Organizations; sem essa recusa, parte do conteúdo pode ser armazenada em outra região. A região de São Paulo não consta na lista de endereços do serviço. A revisão humana, feita pelo Amazon Augmented AI, entrou em modo de manutenção em julho de 2026 e não aceita novos clientes, segundo a própria referência da API. Não encontramos conector sem código mantido pelo fornecedor."
+    },
+    {
+      "nome": "Azure Document Intelligence",
+      "fornecedor": "Microsoft",
+      "tipo": "Serviço de leitura de documentos por API, com conector de Power Automate e Logic Apps (nuvem do fornecedor)",
+      "preco": "Cobrança por página analisada, sem mensalidade, em dólar, com faixas de compromisso mensal para volume. Os valores aparecem em branco na página lida; não foi possível citar preço",
+      "resumo": "Conector oficial para Power Automate; dados guardados 24 horas na região; sem revisão humana documentada",
+      "texto": "O Document Intelligence aceita chave de API e login do Microsoft Entra ID, com identidade gerenciada e papéis de acesso; a Microsoft recomenda desligar a chave quando a empresa usa o Entra. O conector para Power Automate, Logic Apps e Copilot Studio, publicado pela Microsoft, entra com chave, identidade gerenciada ou login do Entra e analisa documentos com modelos prontos de fatura, recibo e identidade ou modelos próprios. A página de privacidade diz que o documento e o resultado ficam guardados por 24 horas na mesma região do recurso e que não são usados para outro fim; a empresa pode apagá-los antes por uma chamada de API. Não encontramos fluxo de revisão humana na documentação lida, nem confirmação oficial de que o serviço roda na região Brazil South."
+    },
+    {
+      "nome": "Google Document AI",
+      "fornecedor": "Google Cloud",
+      "tipo": "Serviço de leitura de documentos por API (nuvem do fornecedor)",
+      "preco": "Por página, em dólar: US$ 1,50 por 1.000 páginas na leitura de texto, US$ 10 por 1.000 no Layout Parser, US$ 30 por 1.000 no leitor de formulários e no extrator personalizado, cerca de US$ 0,01 por página nos leitores de fatura e despesa. Descontos por volume e por plano de compromisso",
+      "resumo": "Preço por página público; o Google diz não treinar com os documentos; sem região em São Paulo",
+      "texto": "O Document AI tem registros de auditoria do Google Cloud que cobrem a criação de processadores e as chamadas de leitura, mas a página não diz se o registro de acesso a dados vem ligado por padrão nem por quanto tempo é guardado. A página de segurança afirma que o Google nunca usa dados de clientes para treinar seus modelos, que pedidos síncronos são processados em memória e que lotes são apagados em até um dia, e aceita chave de criptografia do cliente e VPC Service Controls. As regiões listadas são as multirregiões dos EUA e da Europa e algumas regiões isoladas na Ásia, Austrália, Europa e Canadá; São Paulo não aparece. A revisão humana está marcada como descontinuada desde janeiro de 2024. Não encontramos conector sem código mantido pelo fornecedor."
+    }
+  ],
+  "criterios": [
+    {
+      "criterio": "Autenticação",
+      "pergunta": "Usa o usuário e a permissão do sistema da empresa (SSO, perfis)?",
+      "celulas": [
+        {
+          "marca": "documentado",
+          "nota": "Permissões do IAM, perfis e credenciais temporárias por federação; não aceita política baseada no recurso",
+          "fonte": 4
+        },
+        {
+          "marca": "documentado",
+          "nota": "Login Entra ID com papéis de acesso e identidade gerenciada; chave de API pode ser desligada (doc geral de serviços de IA)",
+          "fonte": 9
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Página de segurança cita regras de negação do IAM e VPC Service Controls; lista de papéis e SSO não foi lida",
+          "fonte": 15
+        }
+      ]
+    },
+    {
+      "criterio": "Log por ação",
+      "pergunta": "Registra o que o agente consultou e o que fez, e por quanto tempo?",
+      "celulas": [
+        {
+          "marca": "ressalva",
+          "nota": "CloudTrail registra chamada, autor e hora, sem o conteúdo; histórico padrão só mostra eventos recentes",
+          "fonte": 3
+        },
+        {
+          "marca": "documentado",
+          "nota": "Registro de auditoria e de requisições para Log Analytics ou Storage, com retenção definida pela empresa (doc geral de serviços de IA)",
+          "fonte": 10
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Auditoria cobre ProcessDocument; página não diz se vem ligada, nem a retenção, nem se o conteúdo é gravado",
+          "fonte": 14
+        }
+      ]
+    },
+    {
+      "criterio": "Conector",
+      "pergunta": "Liga ao ERP, CRM ou WhatsApp sem código, com conector mantido pelo fornecedor?",
+      "celulas": [
+        {
+          "marca": "nao-documentado",
+          "nota": "Procuramos nas perguntas frequentes e na documentação de IAM e CloudTrail; só há API e SDKs",
+          "fonte": null
+        },
+        {
+          "marca": "documentado",
+          "nota": "Conector da Microsoft para Power Automate, Logic Apps e Copilot Studio, com modelos de fatura, recibo e identidade",
+          "fonte": 11
+        },
+        {
+          "marca": "nao-documentado",
+          "nota": "Procuramos nas páginas de preços, segurança e auditoria; não vimos conector sem código do fornecedor",
+          "fonte": null
+        }
+      ]
+    },
+    {
+      "criterio": "Humano no fluxo",
+      "pergunta": "Escala exceção para uma pessoa, com motivo, antes de agir?",
+      "celulas": [
+        {
+          "marca": "ressalva",
+          "nota": "Revisão humana via A2I existe na API, mas está em manutenção desde jul/2026 e fechada a novos clientes",
+          "fonte": 5
+        },
+        {
+          "marca": "nao-documentado",
+          "nota": "Procuramos na visão geral e na página de dados; não achamos fluxo de revisão humana oficial",
+          "fonte": null
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Revisão humana (HITL) listada como descontinuada desde 16/jan/2024; sem substituto descrito na página",
+          "fonte": 16
+        }
+      ]
+    },
+    {
+      "criterio": "Dados",
+      "pergunta": "Onde ficam, o que vai para o modelo, se é usado para treino, há DPA ou cláusula LGPD?",
+      "celulas": [
+        {
+          "marca": "ressalva",
+          "nota": "Pode usar entradas para melhorar o serviço, salvo recusa por política da Organizations; sem região em São Paulo",
+          "fonte": 2
+        },
+        {
+          "marca": "ressalva",
+          "nota": "Processa na região do recurso e apaga em 24 h; Brazil South não confirmado em página oficial",
+          "fonte": 8
+        },
+        {
+          "marca": "documentado",
+          "nota": "Diz nunca treinar com dados de clientes; chave do cliente e residência; sem São Paulo entre as regiões",
+          "fonte": 15
+        }
+      ]
+    },
+    {
+      "criterio": "Custo por tarefa",
+      "pergunta": "Preço público e previsível com o volume?",
+      "celulas": [
+        {
+          "marca": "documentado",
+          "nota": "Tabela por página em dólar, com faixas por volume; valores da região Oregon, São Paulo não listado",
+          "fonte": 1
+        },
+        {
+          "marca": "nao-documentado",
+          "nota": "Página oficial de preços carregou com valores em branco; só vimos a estrutura por página e os planos de compromisso",
+          "fonte": null
+        },
+        {
+          "marca": "documentado",
+          "nota": "Tabela por página em dólar, com planos de compromisso de 1 e 3 anos e sem cobrança de pedido com erro",
+          "fonte": 13
+        }
+      ]
+    }
+  ],
+  "conclusao1": "Para quem já vive no Microsoft 365 e quer ligar a leitura de documentos a um fluxo sem programar, o Azure é o único dos três com conector oficial documentado, e a retenção de 24 horas está escrita. Quem decide por ele precisa pedir à Microsoft a confirmação de região e o preço atual, porque a página de preços lida não trouxe os valores.",
+  "conclusao2": "Para quem tem time de tecnologia e vai chamar por API, a Amazon e o Google publicam preço por página e política de dados, e o Google afirma não treinar com os documentos; na Amazon é preciso aplicar a recusa por política para evitar o uso para melhoria. Nos dois, a ausência de São Paulo na lista de regiões deve ir para a conversa com o jurídico antes de enviar notas e contratos. A revisão humana nativa está em manutenção na Amazon e descontinuada no Google, então o ponto de aprovação por uma pessoa tende a ficar por conta do fluxo que a empresa montar.",
+  "ficha": [
+    { "rotulo": "Ferramentas", "valor": "Amazon Textract, Azure Document Intelligence, Google Document AI" },
+    { "rotulo": "Categoria", "valor": "Leitura de documentos" },
+    { "rotulo": "Documentação consultada", "valor": "Preços, segurança, registros, regiões, conector e revisão humana de cada fornecedor" },
+    { "rotulo": "Fontes", "valor": "17 páginas oficiais, lidas em dezembro de 2026" },
+    { "rotulo": "Método", "valor": "Leitura de documentação oficial; nenhuma ferramenta foi instalada ou usada" },
+    { "rotulo": "Limite", "valor": "Preço do Azure não lido; região e contrato devem ser confirmados com cada fornecedor" }
+  ],
+  "fontes": [
+    { "titulo": "Amazon Textract Pricing", "origem": "Amazon Web Services", "url": "https://aws.amazon.com/textract/pricing/" },
+    { "titulo": "Amazon Textract FAQs", "origem": "Amazon Web Services", "url": "https://aws.amazon.com/textract/faqs/" },
+    { "titulo": "Logging Amazon Textract API calls with AWS CloudTrail", "origem": "Amazon Web Services", "url": "https://docs.aws.amazon.com/textract/latest/dg/logging-using-cloudtrail.html" },
+    { "titulo": "How Amazon Textract works with IAM", "origem": "Amazon Web Services", "url": "https://docs.aws.amazon.com/textract/latest/dg/security_iam_service-with-iam.html" },
+    { "titulo": "HumanLoopConfig (Textract API Reference)", "origem": "Amazon Web Services", "url": "https://docs.aws.amazon.com/textract/latest/APIReference/API_HumanLoopConfig.html" },
+    { "titulo": "Amazon Textract endpoints and quotas", "origem": "Amazon Web Services", "url": "https://docs.aws.amazon.com/general/latest/gr/textract.html" },
+    { "titulo": "Azure AI Document Intelligence pricing", "origem": "Microsoft", "url": "https://azure.microsoft.com/en-us/pricing/details/ai-document-intelligence/" },
+    { "titulo": "Data, privacy, and security for Document Intelligence", "origem": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/legal/cognitive-services/document-intelligence/data-privacy-security" },
+    { "titulo": "Authentication in Foundry Tools", "origem": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/azure/ai-services/authentication" },
+    { "titulo": "Enable diagnostic logging for Foundry Tools", "origem": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/azure/ai-services/diagnostic-logging" },
+    { "titulo": "Azure AI Document Intelligence connector", "origem": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/connectors/formrecognizer/" },
+    { "titulo": "What is Azure Document Intelligence", "origem": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview" },
+    { "titulo": "Document AI pricing", "origem": "Google Cloud", "url": "https://cloud.google.com/document-ai/pricing" },
+    { "titulo": "Document AI audit logging", "origem": "Google Cloud", "url": "https://docs.cloud.google.com/document-ai/docs/audit-logging" },
+    { "titulo": "Document AI security", "origem": "Google Cloud", "url": "https://docs.cloud.google.com/document-ai/docs/security" },
+    { "titulo": "Human in the Loop (Document AI)", "origem": "Google Cloud", "url": "https://docs.cloud.google.com/document-ai/docs/hitl" },
+    { "titulo": "Document AI regional and multi-regional support", "origem": "Google Cloud", "url": "https://docs.cloud.google.com/document-ai/docs/regions" }
+  ]
+}
