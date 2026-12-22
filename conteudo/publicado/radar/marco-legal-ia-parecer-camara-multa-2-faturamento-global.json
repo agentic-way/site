@@ -1,0 +1,77 @@
+{
+  "id": "marco-legal-ia-parecer-camara-multa-2-faturamento-global",
+  "publicado_em": "2026-12-22T07:15:00-03:00",
+  "tema": "REGULAÇÃO",
+  "titulo": "Parecer do Marco Legal da IA na Câmara prevê multa de até 2% do faturamento global e revisão humana de decisões automatizadas",
+  "linha": "O deputado Aguinaldo Ribeiro apresentou em 16 de dezembro o parecer ao PL 2.338/2023. O Plenário aprovou a urgência, mas o mérito não foi votado.",
+  "linhaFina": "O texto cria o Conselho Brasileiro para Inteligência Artificial, renomeia a ANPD e permite que quem sofre uma decisão automatizada peça explicação e revisão humana. Se a Câmara alterar o texto do Senado, o projeto volta ao Senado.",
+  "fontePrimaria": "Câmara dos Deputados (PL 2.338/2023), via Congresso em Foco",
+  "leitura": 3,
+  "resumo": [
+    "O deputado Aguinaldo Ribeiro (PP-PB) apresentou em 16 de dezembro de 2026 o parecer ao PL 2.338/2023, o Marco Legal da IA.",
+    "Segundo o Congresso em Foco, a multa tem teto de 2% do faturamento bruto global do grupo econômico.",
+    "Quem for afetado por decisão automatizada poderá pedir explicação gratuita, contestar o resultado e solicitar revisão humana.",
+    "O Plenário aprovou a urgência, segundo a mesma fonte; não há votação do mérito registrada."
+  ],
+  "corpo": [
+    "O parecer foi apresentado no Plenário da Câmara em 16 de dezembro de 2026, conforme o registro do portal da Câmara, que lista dois pareceres preliminares de Plenário do deputado Aguinaldo Ribeiro nessa data. Segundo o Congresso em Foco, que publicou a íntegra, o Plenário aprovou o requerimento de urgência e o projeto pode ser votado sem passar pelas comissões. O mérito, porém, não foi votado.",
+    "Sobre sanções, o Congresso em Foco informa que a base de cálculo da multa é o faturamento bruto global do grupo econômico, com teto de 2%. Sem faturamento do infrator, as multas variam de R$ 10 a R$ 1 mil por pessoa afetada. O uso de sistemas expressamente proibidos gera multa obrigatória e, para pessoas jurídicas, suspensão parcial ou total das atividades.",
+    "A governança fica com o Conselho Brasileiro para Inteligência Artificial (CBIA), que formula e supervisiona a política nacional de IA. Ele reúne o titular da Casa Civil, outros sete ministérios e a ANPD, que exerce a secretaria-executiva. A ANPD passaria a se chamar Agência Nacional de Proteção de Dados e de Direitos Digitais. Os reguladores setoriais definem obrigações, fazem auditorias e aplicam sanções.",
+    "Para empresas que usam IA, o texto prevê que sistemas de alto risco, como os usados em contratação, promoção ou avaliação de funcionários, façam avaliação de impacto algorítmico antes do lançamento. O enquadramento depende dos reguladores. Pessoas afetadas por decisão automatizada podem pedir explicações gratuitas, contestar resultados e solicitar revisão humana, e quem interage com IA por linguagem natural deve ser informado disso. O iMasters registra que, como o parecer altera o texto aprovado no Senado, o projeto precisa voltar ao Senado antes de virar lei."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · REVISÃO HUMANA",
+      "titulo": "Agente que decide sobre pessoas precisa de caminho para revisão",
+      "texto": "Se o texto for mantido, processos em que um agente aprova, nega ou classifica clientes e funcionários terão de registrar a decisão e permitir contestação e revisão por uma pessoa."
+    },
+    {
+      "rotulo": "02 · ENQUADRAMENTO",
+      "titulo": "O que é alto risco ainda será definido por regulador",
+      "texto": "O Congresso em Foco aponta que o enquadramento depende dos reguladores setoriais. Até lá, a empresa não sabe em qual categoria seus agentes cairão."
+    },
+    {
+      "rotulo": "03 · PRAZO",
+      "titulo": "Texto ainda pode mudar",
+      "texto": "Sem votação do mérito e com volta prevista ao Senado, o parecer indica a direção, mas não é regra em vigor. O texto consultado não informa prazo de vigência."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem já usa agentes em decisões sobre pessoas, o passo útil agora é listar quais decisões são automatizadas, quem pode revisá-las e onde o registro fica guardado. Isso vale independentemente do texto final."
+  ],
+  "fontes": [
+    {
+      "titulo": "Aguinaldo Ribeiro apresenta parecer ao Marco Legal da IA; veja íntegra",
+      "origem": "Congresso em Foco · 16 dez 2026",
+      "url": "https://www.congressoemfoco.com.br/noticia/132550/aguinaldo-ribeiro-apresenta-parecer-ao-marco-legal-da-ia-veja-integra"
+    },
+    {
+      "titulo": "PL 2338/2023: pareceres, substitutivos e votos",
+      "origem": "Câmara dos Deputados · portal",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_pareceres_substitutivos_votos?idProposicao=2487262"
+    },
+    {
+      "titulo": "PL de IA: relator tira poder da ANPD e cria CBIA",
+      "origem": "iMasters · 20 dez 2026",
+      "url": "https://imasters.com.br/tecnologia/novo-parecer-do-marco-legal-da-ia-tira-poder-da-anpd-e-cria-conselho"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Projeto",
+      "valor": "PL 2.338/2023"
+    },
+    {
+      "rotulo": "Relator",
+      "valor": "Aguinaldo Ribeiro (PP-PB)"
+    },
+    {
+      "rotulo": "Apresentação do parecer",
+      "valor": "16 dez 2026"
+    },
+    {
+      "rotulo": "Situação",
+      "valor": "urgência aprovada; mérito não votado"
+    }
+  ]
+}

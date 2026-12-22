@@ -1,0 +1,72 @@
+{
+  "id": "vivo-hub-agentes-google-gemini-enterprise-pmes-r90",
+  "publicado_em": "2026-12-22T07:15:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Vivo lança Hub de Agentes com Google para PMEs: cinco agentes sem custo extra para quem contratar o Gemini Enterprise Business, a partir de R$ 90 por licença",
+  "linha": "Redes sociais, copywriting, propostas comerciais, assistente executivo e fluxo de caixa. O acesso exige a licença do Gemini, vendida pela Vivo.",
+  "linhaFina": "A oferta foi anunciada em 18 de dezembro, segundo o Telesíntese e o TI Inside. Os cinco agentes não têm custo adicional por tempo indeterminado; a licença do Gemini Enterprise Business parte de R$ 90 mensais.",
+  "fontePrimaria": "Vivo, via Telesíntese e TI Inside",
+  "leitura": 3,
+  "resumo": [
+    "A Vivo lançou o Hub de Agentes, desenvolvido com o Google para pequenas e médias empresas, dentro da oferta Gemini Enterprise Business.",
+    "São cinco agentes iniciais: Redes Sociais, Copywriting, Propostas Comerciais, Assistente Executivo e Fluxo de Caixa.",
+    "Os agentes são gratuitos por tempo indeterminado para quem contrata o Gemini Enterprise Business, a partir de R$ 90 mensais por licença.",
+    "Nenhum dos textos lidos indica integração com ERP, CRM ou outro sistema da empresa."
+  ],
+  "corpo": [
+    "A Vivo anunciou em 18 de dezembro de 2026 o Hub de Agentes, plataforma desenvolvida em cooperação com o Google e integrada à oferta Gemini Enterprise Business, segundo o Telesíntese e o TI Inside. A IPNET, integradora de tecnologia adquirida pela Vivo em 2024, ajudou a construir os primeiros agentes.",
+    "Os cinco agentes iniciais são: Redes Sociais (criação de conteúdo e planejamento de publicações), Copywriting (anúncios e mensagens comerciais), Propostas Comerciais (apoio a orçamentos), Assistente Executivo (agendas e tarefas) e Fluxo de Caixa (planejamento financeiro e identificação de riscos). A Vivo diz que a expansão pode alcançar vendas, marketing, produtividade, recursos humanos e operações.",
+    "Os agentes não têm custo adicional por tempo indeterminado, mas o acesso exige o Gemini Enterprise Business, a partir de R$ 90 mensais por licença. Como o preço é por licença, o custo total cresce com o número de usuários. A contratação é feita pelo e-commerce da Vivo, pelo App Vivo ou com a equipe comercial.",
+    "A Vivo cita uma pesquisa do Vivo ID com cerca de 1.000 micro e pequenas empresas, feita de maio a novembro de 2026: 24% usam IA diariamente e de forma integrada às atividades, e 53% estão experimentando ou usam ocasionalmente. Marcelo Tanner, diretor de Pequenas e Médias Empresas da Vivo, diz que a intenção é mostrar que a IA pode ser uma aliada na rotina da empresa. Os textos lidos reproduzem o anúncio e não trazem avaliação independente do desempenho dos agentes."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ESCOPO",
+      "titulo": "São assistentes de tarefa, não agentes ligados ao sistema da empresa",
+      "texto": "As funções descritas são de conteúdo, propostas, agenda e apoio financeiro. As fontes não mencionam conexão com ERP, CRM ou contabilidade, o que limita o que o agente executa."
+    },
+    {
+      "rotulo": "02 · CUSTO",
+      "titulo": "O preço real é a licença vezes o número de usuários",
+      "texto": "Os agentes não têm custo extra, mas o R$ 90 mensais se repete por pessoa que usar. Vale conferir as condições de permanência antes de contratar."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A pesquisa de adoção é da própria Vivo",
+      "texto": "O Vivo ID mede micro e pequenas empresas e é divulgado junto do produto. O dado contextualiza o lançamento, mas vem de quem vende a oferta."
+    }
+  ],
+  "oQueFazer": [
+    "Quem avalia a oferta deve pedir à Vivo as condições de contrato por licença e testar se os agentes atendem a uma tarefa concreta da equipe, como a montagem de propostas, antes de ampliar o número de licenças."
+  ],
+  "fontes": [
+    {
+      "titulo": "Vivo lança hub de agentes de IA para pequenas e médias empresas",
+      "origem": "Telesíntese · 18 dez 2026",
+      "url": "https://telesintese.com.br/vivo-lanca-hub-de-agentes-de-ia-para-pequenas-e-medias-empresas/"
+    },
+    {
+      "titulo": "Vivo amplia o uso de IA entre as PMEs com o Gemini for business",
+      "origem": "TI Inside · 18 dez 2026",
+      "url": "https://tiinside.com.br/18/12/2026/vivo-amplia-o-uso-de-ia-entre-as-pmes-com-o-gemini-for-business/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem afirma",
+      "valor": "Vivo, via Telesíntese e TI Inside"
+    },
+    {
+      "rotulo": "Pesquisa Vivo ID",
+      "valor": "cerca de 1.000 micro e pequenas empresas, maio a novembro de 2026"
+    },
+    {
+      "rotulo": "Preço",
+      "valor": "a partir de R$ 90 mensais por licença do Gemini Enterprise Business"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "18 dez 2026"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "illumio-brasil-48-confortaveis-risco-57-auditam-agentes",
+  "publicado_em": "2026-12-22T07:15:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Illumio: 48% dos líderes brasileiros de TI e segurança estão muito à vontade com o risco da IA, e 57% dizem auditar cada ação de agente",
+  "linha": "Recorte Brasil de estudo da Illumio com 100 entrevistados no país, entre 1.100 no total. Só 54% dos brasileiros priorizam limitar o acesso da IA, contra 69% no global.",
+  "linhaFina": "A Illumio vende segurança de rede. O recorte brasileiro tem amostra de 100 pessoas e o período de coleta não está informado na página.",
+  "fontePrimaria": "Illumio",
+  "leitura": 2,
+  "resumo": [
+    "48% dos líderes brasileiros dizem estar muito à vontade com o nível de risco que sua organização aceita, contra 37% no global.",
+    "57% no Brasil dizem conseguir ver e auditar cada ação de um agente de IA, contra 49% no global.",
+    "54% no Brasil dizem que limitar o que a IA pode acessar importa mais do que tentar prever cada ameaça, contra 69% no global."
+  ],
+  "corpo": [
+    "A Illumio publicou a edição Brasil do relatório \"Licensed to Act\", sobre risco cibernético e autonomia da IA. A empresa fala em estudo global com 1.100 líderes de TI e segurança, dos quais 100 no Brasil. A página não informa o período de coleta nem identifica instituto externo de pesquisa.",
+    "No recorte brasileiro, 48% dizem estar muito à vontade com o nível de risco que a organização aceita (37% no global), e 57% afirmam conseguir ver e auditar cada ação de um agente de IA (49% no global). A Illumio resume que os líderes brasileiros dão menos peso a limitar o que a IA pode acessar: 54% concordam que limitar o acesso importa mais do que prever cada ameaça, contra 69% no global.",
+    "Com 100 respostas no Brasil, as diferenças em relação ao global são indicativas, não uma medida da população de empresas. A Illumio vende produtos de segmentação e contenção de acesso, o que dá interesse comercial à conclusão de que o acesso deve ser limitado."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CONFIANÇA",
+      "titulo": "Conforto com o risco é declaração, não controle",
+      "texto": "Os dados medem percepção dos entrevistados. Sem inventário de agentes e de permissões, o conforto declarado não indica que o risco esteja sob controle."
+    },
+    {
+      "rotulo": "02 · AUDITORIA",
+      "titulo": "Auditar cada ação exige log por ação",
+      "texto": "O 57% é o que os líderes dizem conseguir; vale verificar, em cada ferramenta de agente em uso, se existe log por ação que a TI consiga consultar."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem publica vende contenção de acesso",
+      "texto": "A Illumio tem interesse na conclusão. O número pode estar correto e ainda assim servir à tese de quem o divulgou."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Licensed to Act: Risco Cibernético de IA 2026, Edição Brasil",
+      "origem": "Illumio · relatório · dez 2026",
+      "url": "https://www.illumio.com/resource-center/ai-autonomy-report-brazil"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Illumio"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "1.100 líderes de TI e segurança no total; 100 no Brasil"
+    },
+    {
+      "rotulo": "Campo",
+      "valor": "não informado na página"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "19 dez 2026"
+    }
+  ]
+}
