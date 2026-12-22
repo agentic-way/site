@@ -1,0 +1,88 @@
+{
+  "id": "camara-marco-legal-ia-substitutivo-votacao-21-dez",
+  "publicado_em": "2026-12-19T07:10:00-03:00",
+  "tema": "REGULAÇÃO",
+  "titulo": "Câmara aprovou urgência do marco legal da IA e deve votar o texto na segunda-feira (21); substitutivo tira o teto das multas",
+  "linha": "O substitutivo do relator Aguinaldo Ribeiro põe o aviso de que a pessoa fala com IA como regra para qualquer uso e calcula a multa sobre o faturamento global do grupo, sem o teto de R$ 50 milhões do texto do Senado.",
+  "linhaFina": "A votação do PL 2338/2023 foi adiada de quinta (17) para segunda (21). Se a Câmara alterar o texto do Senado, ele volta ao Senado antes da sanção.",
+  "fontePrimaria": "Câmara dos Deputados (Agência Câmara)",
+  "leitura": 4,
+  "resumo": [
+    "A Câmara aprovou em 16 de dezembro o regime de urgência do PL 2338/2023, por 298 votos a 154, com duas abstenções, segundo o Poder360.",
+    "A Agência Câmara informa que a votação do mérito, prevista para quinta (17), deve ficar para segunda-feira (21).",
+    "Segundo o escritório Machado Meyer, o substitutivo do relator Aguinaldo Ribeiro (PP-PB) exige aviso sobre a interação com IA em qualquer uso, eleva de 12 para 16 as hipóteses de alto risco e fixa a multa em até 2% do faturamento bruto global do grupo econômico, sem o teto de R$ 50 milhões do Senado."
+  ],
+  "corpo": [
+    "O projeto de lei que regulamenta a inteligência artificial no Brasil foi aprovado pelo Senado em dezembro de 2024 e está na Câmara desde 2025. Em 16 de dezembro, o plenário aprovou o requerimento de urgência: foram 298 votos favoráveis, 154 contrários e duas abstenções, segundo o Poder360. Com a urgência, o texto deixa de passar pelas comissões e vai direto ao plenário.",
+    "A Agência Câmara informou em 17 de dezembro que a votação do marco legal deve ficar para segunda-feira (21), conforme o presidente da Mesa do Congresso, senador Davi Alcolumbre. O texto estava na pauta de quinta, mas a sessão do Congresso se prolongou, e deputados criticaram votar o tema com o plenário esvaziado por causa das diplomações nos estados.",
+    "O substitutivo do relator foi apresentado em 16 de dezembro. Segundo a análise do Machado Meyer, que o descreve artigo por artigo, ele institui a Lei Geral de Inteligência Artificial. Em qualquer uso, desenvolvedores e aplicadores devem garantir os direitos das pessoas impactadas e avisar sobre a interação com IA (art. 11). Nos sistemas de alto risco, as hipóteses sobem de 12 para 16, o aplicador deve informar previamente a pessoa impactada e executar o plano de monitoramento, e os sistemas exigem supervisão humana ou, se for impossível ou desproporcional, medidas alternativas eficazes.",
+    "Na governança, o Conselho Brasileiro para Inteligência Artificial (CBIA), presidido pela Casa Civil, poderá alterar a lista de alto risco, e a ANPD seria secretaria-executiva do conselho. A multa por infração passa a ser de até 2% do faturamento bruto global do grupo econômico. O Senado previa o mesmo percentual, com teto de R$ 50 milhões por infração e base no faturamento no Brasil.",
+    "O Poder360 registra que o setor de IA resiste ao texto por temer custo maior e menos investimento. O g1 lembra que, na versão do Senado, o prazo geral de vigência é de 730 dias após a publicação, com as proibições de risco excessivo valendo em 180 dias; a Machado Meyer aponta que o substitutivo reduz o prazo geral, sem dizer em quanto no trecho consultado."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · AVISO",
+      "titulo": "Agente que atende cliente terá de se identificar como IA",
+      "texto": "O art. 11 do substitutivo vale para qualquer uso, não só para alto risco. Quem opera agentes de atendimento, cobrança ou vendas por WhatsApp precisa checar se o aviso já existe e como é dado."
+    },
+    {
+      "rotulo": "02 · REVISÃO",
+      "titulo": "Decisão em alto risco pede supervisão humana e direito de contestar",
+      "texto": "Para os usos listados como alto risco, o texto prevê explicação, contestação e revisão humana. Agentes que aprovam, negam ou classificam pessoas (crédito, RH) entram na zona de atenção."
+    },
+    {
+      "rotulo": "03 · INCERTEZA",
+      "titulo": "Nada está fechado antes de sanção",
+      "texto": "O texto foi apresentado depois da urgência e pode mudar na votação. Se a Câmara alterar o projeto, ele volta ao Senado. Decidir investimento em conformidade agora é decidir sobre um texto em movimento."
+    }
+  ],
+  "oQueFazer": [
+    "Sem esperar a votação, vale levantar quais agentes da empresa falam com cliente ou candidato, se avisam que são IA e quais decisões eles tomam sozinhos. O levantamento serve para qualquer versão final do texto."
+  ],
+  "fontes": [
+    {
+      "titulo": "Câmara pode votar na segunda-feira projeto que regulamenta a inteligência artificial",
+      "origem": "Agência Câmara · 17 dez 2026",
+      "url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+    },
+    {
+      "titulo": "Câmara aprova regime de urgência para marco legal da IA",
+      "origem": "Poder360 · 16 dez 2026",
+      "url": "https://www.poder360.com.br/poder-congresso/camara-aprova-regime-de-urgencia-para-marco-legal-da-ia/"
+    },
+    {
+      "titulo": "Câmara aprova urgência para o PL de IA e relator propõe Lei Geral",
+      "origem": "Machado Meyer · análise do substitutivo",
+      "url": "https://www.machadomeyer.com.br/inteligencia-juridica/direito-digital-e-protecao-de-dados/camara-aprova-urgencia-para-o-pl-de-ia-e-relator-propoe-lei-geral"
+    },
+    {
+      "titulo": "Pessoa ou robô? Marco da IA prevê aviso obrigatório ao usuário",
+      "origem": "g1 · 16 dez 2026",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/16/marco-regulatorio-inteligencia-artificial.ghtml"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Projeto",
+      "valor": "PL 2338/2023, relator Aguinaldo Ribeiro (PP-PB)"
+    },
+    {
+      "rotulo": "Urgência",
+      "valor": "aprovada em 16 dez 2026, 298 a 154"
+    },
+    {
+      "rotulo": "Votação do mérito",
+      "valor": "prevista para 21 dez 2026"
+    },
+    {
+      "rotulo": "Detalhes do substitutivo",
+      "valor": "análise do Machado Meyer; o texto integral não foi lido para esta nota"
+    }
+  ],
+  "datas": [
+    {
+      "quando": "21 dez 2026",
+      "evento": "Votação prevista do marco legal da IA no plenário da Câmara"
+    }
+  ]
+}
