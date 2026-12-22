@@ -1,0 +1,59 @@
+{
+  "id": "serasa-experian-agente-cobranca-pmes-serasa-recupera",
+  "publicado_em": "2026-12-20T07:30:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Serasa Experian lança agente de IA que recomenda a PMEs entre cobrança amigável e negativação",
+  "linha": "O agente fica dentro do Serasa Recupera e usa o Score do devedor e os dados da dívida. Quem decide negativar continua sendo o empreendedor.",
+  "linhaFina": "A Serasa Experian diz que a plataforma ajudou PMEs a recuperar mais de R$ 30 milhões até novembro; não informa quanto disso veio da recomendação do agente.",
+  "fontePrimaria": "Serasa Experian, via ABES",
+  "leitura": 3,
+  "resumo": [
+    "A Serasa Experian lançou seu primeiro agente de IA para recomendação de estratégias de cobrança a PMEs, integrado ao Serasa Recupera.",
+    "O agente analisa o Score do devedor e os dados da dívida e indica cobrança amigável (e-mail e SMS, sem impacto no Score) ou negativação (com impacto no Score).",
+    "A empresa diz que o Serasa Recupera ajudou PMEs a reaver mais de R$ 30 milhões até novembro e que observa recuperação de 30% a 40% em operações de cobrança."
+  ],
+  "corpo": [
+    "A Serasa Experian anunciou em 17 de dezembro o que chama de seu primeiro agente de inteligência artificial para recomendar estratégias de cobrança a pequenas e médias empresas, segundo o comunicado reproduzido pela ABES. Ele está integrado ao Serasa Recupera, solução digital de cobrança da companhia, e analisa o Score do devedor e os dados da dívida para indicar, caso a caso, qual abordagem adotar.",
+    "São duas estratégias. Na cobrança amigável, o devedor recebe e-mails e SMS em nome da Serasa Experian, sem impacto no Score. Na negativação, o empreendedor pode optar por incluir a dívida na base da empresa, seguindo os critérios aplicáveis, o que afeta o Score do devedor. O comunicado descreve o resultado como recomendação: a escolha é do empreendedor.",
+    "O comunicado informa que o Serasa Recupera contribuiu para a recuperação de mais de R$ 30 milhões em dívidas até novembro, com ticket médio de R$ 931 em dívidas de pessoas físicas, e que a empresa observa índices de recuperação entre 30% e 40% em operações de cobrança. Não separa o resultado obtido com a recomendação do agente, lançada agora.",
+    "Pelo Serasa Recupera, a PME também pode disponibilizar as pendências de clientes para negociação no Feirão Limpa Nome, com pagamento por boleto ou Pix."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · DECISÃO",
+      "titulo": "A recomendação vem de quem também detém a base de negativação",
+      "texto": "A Serasa Experian orienta sobre negativar e é a empresa que registra a negativação. Isso não invalida a recomendação, mas é um interesse que o gestor deve ter em mente."
+    },
+    {
+      "rotulo": "02 · REGISTRO",
+      "titulo": "Convém guardar por que cada dívida foi para negativação",
+      "texto": "Negativar afeta o Score de uma pessoa ou empresa. Quem usa a recomendação deve registrar o critério e quem aprovou, caso o devedor conteste."
+    },
+    {
+      "rotulo": "03 · MEDIDA",
+      "titulo": "Os R$ 30 milhões são da plataforma, não do agente",
+      "texto": "O número vale para o Serasa Recupera como um todo. Para saber se a recomendação melhora a recuperação, a PME precisa comparar com a própria carteira."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Serasa Experian lança agente de IA que recomenda estratégia de cobrança para PMEs",
+      "origem": "ABES · comunicado · 17 dez 2026",
+      "url": "https://abes.org.br/serasa-experian-lanca-agente-de-ia-que-recomenda-estrategia-de-cobranca-para-pmes/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Serasa Experian (dados próprios do Serasa Recupera)"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "17 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada pelo cliente"
+    }
+  ]
+}

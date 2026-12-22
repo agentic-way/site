@@ -1,0 +1,63 @@
+{
+  "id": "vivo-hub-de-agentes-pmes-gemini-enterprise-r-90",
+  "publicado_em": "2026-12-20T07:30:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Vivo lança Hub de Agentes para PMEs, com cinco agentes incluídos no Gemini Enterprise Business a partir de R$ 90 por licença ao mês",
+  "linha": "Os agentes cobrem redes sociais, anúncios, propostas, tarefas e fluxo de caixa. Pesquisa da própria Vivo diz que 24% das micro e pequenas empresas usam IA todo dia.",
+  "linhaFina": "O pacote foi desenvolvido com o Google e não tem cobrança adicional para quem assina o Gemini Enterprise Business pela operadora, segundo o Teletime.",
+  "fontePrimaria": "Vivo, via Teletime",
+  "leitura": 3,
+  "resumo": [
+    "A Vivo anunciou em 18 de dezembro o Hub de Agentes, plataforma de agentes de IA para pequenas e médias empresas feita em colaboração com o Google.",
+    "Faz parte da oferta do Gemini Enterprise Business, que a operadora vende a partir de R$ 90 mensais por licença; os cinco agentes iniciais não têm custo adicional e valem por tempo indeterminado para os assinantes.",
+    "Pesquisa do Vivo ID com cerca de mil micro e pequenas empresas aponta que 24% usam IA diariamente e de forma integrada, e 53% experimentam ou usam de forma ocasional."
+  ],
+  "corpo": [
+    "A Vivo anunciou na sexta-feira, 18 de dezembro, uma plataforma de agentes de IA voltada a pequenas e médias empresas, batizada de Hub de Agentes. Segundo o Teletime, ela foi desenvolvida em colaboração com o Google e integra a oferta do Gemini Enterprise Business, comercializada pela operadora a partir de R$ 90 mensais por licença.",
+    "O Hub estreia com cinco agentes: produção de conteúdo para redes sociais, criação de anúncios, elaboração de propostas comerciais, organização de tarefas e gestão do fluxo de caixa. Eles estão disponíveis sem custo adicional e por tempo indeterminado aos assinantes do serviço. A Vivo prevê ampliar o portfólio para vendas, recursos humanos e operações.",
+    "O anúncio veio com uma pesquisa do Vivo ID, plataforma de estudos de mercado da operadora, feita com cerca de mil micro e pequenas empresas entre maio e novembro de 2026. Apenas 24% usam IA diariamente e de forma integrada às atividades, e outros 53% estão experimentando as ferramentas ou fazem uso ocasional. A fonte não detalha o método de seleção das empresas.",
+    "A matéria não informa se os agentes se conectam a ERP, banco ou sistema de cobrança da empresa, nem que permissões ou registros de ação existem. Também não indica mínimo de licenças ou prazo de contrato."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CUSTO",
+      "titulo": "O preço de entrada é por licença, não por agente",
+      "texto": "Para a empresa pequena, o cálculo é comparar R$ 90 por usuário ao mês com as assinaturas separadas que já paga, conferindo condições contratuais no fechamento."
+    },
+    {
+      "rotulo": "02 · INTEGRAÇÃO",
+      "titulo": "Os agentes anunciados trabalham sobre conteúdo e planilhas",
+      "texto": "Redes sociais, anúncios e propostas são tarefas de texto. O agente de fluxo de caixa é o único que toca em dado financeiro, e a fonte não diz de onde ele lê esses dados."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A pesquisa é da operadora que vende o produto",
+      "texto": "Os 24% e 53% vêm do Vivo ID e sustentam a tese do lançamento. Sem amostra e método publicados, servem de indício, não de retrato do mercado."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Vivo lança plataforma de agentes de IA para pequenas e médias empresas",
+      "origem": "Teletime · 18 dez 2026",
+      "url": "https://teletime.com.br/18/12/2026/vivo-agentes-ia/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Vivo ID, plataforma de estudos de mercado da Vivo"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "cerca de mil micro e pequenas empresas"
+    },
+    {
+      "rotulo": "Campo",
+      "valor": "maio a novembro de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "18 dez 2026"
+    }
+  ]
+}
