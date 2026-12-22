@@ -1,0 +1,58 @@
+{
+  "id": "tecnospeed-iara-30-chamados-3-custo-innovation-hub",
+  "publicado_em": "2026-12-21T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "TecnoSpeed diz que a IAra resolve cerca de 30% dos chamados iniciais de suporte, a cerca de 3% do custo de um atendimento humano",
+  "linha": "Segundo o Innovation Hub Show, o agente resolveu 1.153 atendimentos em julho e poupou cerca de 960 horas; os números são da empresa.",
+  "linhaFina": "A satisfação com o suporte humano ficou entre 89% e 94% e, segundo a reportagem, não melhorou de forma mensurável por causa do agente.",
+  "fontePrimaria": "TecnoSpeed, via Innovation Hub Show",
+  "leitura": 3,
+  "resumo": [
+    "A IAra, agente de IA da TecnoSpeed, resolve sozinha cerca de 30% dos chamados iniciais de suporte técnico, segundo a empresa.",
+    "Cada atendimento resolvido pelo agente custa cerca de 3% de um atendimento humano, incluindo os custos de operação da ferramenta, também segundo a empresa.",
+    "A reportagem não verificou os números de forma independente."
+  ],
+  "corpo": [
+    "O Innovation Hub Show publicou em 18 de dezembro o caso da IAra, agente de IA que a TecnoSpeed usa desde dezembro de 2025 no suporte técnico a cerca de 2 mil software houses, com oito produtos cobertos. A ferramenta usa IA generativa para interpretar a pergunta, consultar bases de conhecimento e achar a solução, e registra o raciocínio de cada resposta para auditoria. Pode fazer até três perguntas de esclarecimento antes de responder ou passar o caso a um consultor, que recebe o contexto já levantado.",
+    "Segundo a TecnoSpeed, a taxa de resolução se estabilizou perto de 30% depois de uma implantação gradual e chega a 60% em algumas áreas. A reportagem registra 1.153 resoluções completas em julho, cerca de 960 horas de trabalho humano poupadas e volume mensal de 1.300 a 1.800 chamados nas áreas atendidas. A empresa afirma que isso equivale ao trabalho de 9 a 12 consultores de primeira linha e que a equipe humana audita de 8% a 10% das interações.",
+    "A satisfação com o suporte humano ficou entre 89% e 94%, e a reportagem diz que não melhorou de forma mensurável por causa da IAra. O CEO Jonathan Santos disse que as empresas costumam não ter retorno com IA porque começam pela tecnologia, e não pelo problema. O projeto recebeu o Prêmio Inova Maringá, em outubro."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ESCOPO",
+      "titulo": "Os 30% valem para o primeiro contato",
+      "texto": "O agente resolve chamados iniciais; o restante segue com consultores. O ganho está na primeira linha, não na troca da equipe."
+    },
+    {
+      "rotulo": "02 · CONTROLE",
+      "titulo": "Auditoria de 8% a 10% das interações e registro do raciocínio",
+      "texto": "É o desenho que permite conferir o que o agente respondeu. Para outras empresas, a pergunta é quem audita e com que frequência."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Custo, horas e taxa de resolução são da empresa",
+      "texto": "A reportagem não verificou os números e não traz medição externa. A satisfação, que não mudou, é o dado menos favorável e o mais útil para comparar."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Agente de IA resolve 30% do suporte técnico da TecnoSpeed e vence prêmio em Maringá",
+      "origem": "Innovation Hub Show · 18 dez 2026",
+      "url": "https://innovationhubshow.com.br/suporte-tecnico-agente-de-ia-tecnospeed/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Em operação desde",
+      "valor": "dezembro de 2025"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "18 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada pelo cliente"
+    }
+  ]
+}

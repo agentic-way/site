@@ -1,0 +1,65 @@
+{
+  "id": "vivo-hub-agentes-pmes-gemini-enterprise-r90",
+  "publicado_em": "2026-12-21T07:10:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Vivo lança Hub de Agentes de IA para PMEs, dentro do Gemini Enterprise, a partir de R$ 90 por licença ao mês",
+  "linha": "O pacote, feito com o Google, traz cinco agentes iniciais sem custo extra para assinantes: redes sociais, anúncios, propostas comerciais, tarefas e fluxo de caixa.",
+  "linhaFina": "A Vivo também divulgou pesquisa própria: de cerca de mil micro e pequenas empresas, 24% usam IA todos os dias de forma integrada às atividades.",
+  "fontePrimaria": "Vivo, via Teletime",
+  "leitura": 3,
+  "resumo": [
+    "A Vivo anunciou em 18 de dezembro o Hub de Agentes de IA, voltado a pequenas e médias empresas e desenvolvido com o Google.",
+    "O Hub integra a oferta Gemini Enterprise Business, vendida pela Vivo a partir de R$ 90 por licença ao mês, e os cinco agentes iniciais não têm custo adicional, segundo o Teletime.",
+    "Pesquisa da própria Vivo indica que 24% das micro e pequenas empresas ouvidas usam IA diariamente e de forma integrada."
+  ],
+  "corpo": [
+    "Segundo o Teletime, a Vivo apresentou em 18 de dezembro o Hub de Agentes de IA, para pequenas e médias empresas. O pacote faz parte do Gemini Enterprise Business, que a operadora vende a partir de R$ 90 por licença ao mês. Os cinco agentes iniciais cobrem criação de conteúdo para redes sociais, criação de anúncios, elaboração de propostas comerciais, organização de tarefas e gestão do fluxo de caixa, sem custo adicional e por tempo indeterminado para os assinantes.",
+    "A operadora diz que o catálogo deve crescer para vendas, recursos humanos e operações, sem informar prazo. Em junho de 2026, a Vivo passou a oferecer o portfólio completo do Gemini Enterprise a clientes empresariais. Marcelo Tanner, diretor de pequenas e médias empresas da Vivo, afirmou que a IA pode ajudar o empreendedor a simplificar tarefas e aumentar a produtividade.",
+    "O anúncio veio acompanhado de dado do Vivo ID, plataforma de estudos de mercado da própria operadora: em cerca de mil micro e pequenas empresas ouvidas entre maio e novembro de 2026, 24% usam IA todos os dias e de forma integrada às atividades, e 53% experimentam ou usam de forma ocasional. A reportagem não traz casos de empresas que tenham medido ganho com os agentes."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · PREÇO",
+      "titulo": "O custo de entrada é por licença, não por projeto",
+      "texto": "Para uma empresa pequena, a conta passa a ser número de usuários vezes R$ 90 ao mês. O preço de lista não diz quanto custa integrar os agentes aos sistemas que a empresa já usa."
+    },
+    {
+      "rotulo": "02 · ESCOPO",
+      "titulo": "Os cinco agentes iniciais trabalham com conteúdo, propostas e caixa",
+      "texto": "A fonte não informa se há conexão com ERP, CRM ou banco. Vale perguntar isso antes de contar com o Hub em processo da operação."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem divulga a pesquisa vende o produto",
+      "texto": "O dado de 24% é da Vivo, que vende o pacote. A amostra e o período foram informados, mas o questionário não foi consultado."
+    }
+  ],
+  "oQueFazer": [
+    "Antes de contratar, peça à Vivo a lista de integrações disponíveis, onde ficam os dados e o que muda se o plano for cancelado."
+  ],
+  "fontes": [
+    {
+      "titulo": "Vivo lança plataforma de agentes de IA para pequenas e médias empresas",
+      "origem": "Teletime · 18 dez 2026",
+      "url": "https://teletime.com.br/18/12/2026/vivo-agentes-ia/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Vivo ID, plataforma de estudos da própria Vivo"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "cerca de mil micro e pequenas empresas"
+    },
+    {
+      "rotulo": "Campo",
+      "valor": "maio a novembro de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "18 dez 2026"
+    }
+  ]
+}
