@@ -1,0 +1,78 @@
+{
+  "id": "marco-legal-ia-votacao-adiada-fevereiro-2027",
+  "publicado_em": "2026-12-24T07:09:00-03:00",
+  "tema": "REGULAÇÃO",
+  "titulo": "Câmara adia para fevereiro de 2027 a votação do Marco Legal da IA",
+  "linha": "Depois de pedidos de partidos e de setores econômicos, o presidente da Câmara, Hugo Motta, anunciou em 21 de dezembro que o PL 2.338/2023 só será votado em fevereiro.",
+  "linhaFina": "A votação do mérito estava prevista para 18 de dezembro e depois para 21 de dezembro. O acordo entre as lideranças prevê que o texto chegue aos deputados uma semana antes da votação.",
+  "fontePrimaria": "Agência Brasil / Agência Câmara",
+  "leitura": 3,
+  "resumo": [
+    "A Câmara adiou para fevereiro de 2027 a votação do PL 2.338/2023, que cria a Lei Geral de Inteligência Artificial, segundo a Agência Brasil.",
+    "O presidente da Câmara, Hugo Motta (Republicanos-PB), disse que o adiamento atende a apelos de líderes partidários e de setores econômicos organizados.",
+    "Em 22 de dezembro, Motta confirmou a data, segundo o Congresso em Foco; a expectativa é votar na primeira semana de fevereiro."
+  ],
+  "corpo": [
+    "Segundo a Agência Brasil, a votação do PL 2.338/2023 estava prevista para sexta-feira, 18 de dezembro, mas a sessão foi cancelada porque os parlamentares participavam de diplomação em seus estados, e o tema foi remarcado para segunda-feira, 21. Nesse dia, após reunião do colégio de líderes com representantes de setores econômicos, Hugo Motta anunciou: \"pactuamos que a votação fica para fevereiro de 2027\".",
+    "A Rádio Câmara registra que o adiamento veio após pedidos de deputados de vários partidos e ameaça de obstrução da oposição. Deputados do PL e do Novo argumentaram que o texto, de quase 50 páginas, foi apresentado pelo relator, Aguinaldo Ribeiro (PP-PB), na véspera do recesso, sem tempo de análise. A deputada Laura Carneiro (PSD-RJ) disse que o documento deve chegar aos parlamentares uma semana antes, em janeiro, para que o relator busque consensos a partir das emendas.",
+    "Houve reações divergentes. O deputado Pedro Uczai (PT-SC) disse que a bancada do PT estava pronta para votar e espera que o adiamento não leve a mudanças no texto por pressão das big techs. O líder do governo, Paulo Pimenta (PT-RS), defendeu a urgência da votação.",
+    "Segundo a Rádio Câmara, o projeto classifica as ferramentas de IA por nível de risco, sujeita os sistemas de alto risco a exigências e mecanismos de controle e prevê multas de até R$ 50 milhões por infração. O parecer apresentado em 16 de dezembro, tratado em nota anterior do Radar, também prevê revisão humana de decisões automatizadas."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · PRAZO",
+      "titulo": "Não há regra nova antes de fevereiro",
+      "texto": "Nenhuma obrigação do projeto vale hoje. Quem usa agentes para decidir sobre clientes, crédito ou pessoas ganha tempo, mas o texto ainda pode mudar até a votação."
+    },
+    {
+      "rotulo": "02 · TEXTO",
+      "titulo": "O conteúdo final segue em disputa",
+      "texto": "O adiamento foi pedido justamente para negociar emendas. Cláusulas sobre decisão automatizada e revisão humana podem ser alteradas até a votação."
+    },
+    {
+      "rotulo": "03 · LEITURA",
+      "titulo": "Motivos e interesses divergem",
+      "texto": "A oposição e setores produtivos falam em falta de tempo de análise; parlamentares do PT e do Psol falam em pressão de big techs. As fontes não permitem decidir qual leitura pesa mais."
+    }
+  ],
+  "oQueFazer": [
+    "O que o parecer já indica serve de roteiro prático sem esperar a lei: listar quais decisões os agentes tomam sobre pessoas e se cada uma tem registro e revisão humana possível."
+  ],
+  "fontes": [
+    {
+      "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
+      "origem": "Agência Brasil · 21 dez 2026",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro"
+    },
+    {
+      "titulo": "Câmara adia para fevereiro votação de projeto que cria marco legal da Inteligência Artificial",
+      "origem": "Rádio Câmara · 21 dez 2026",
+      "url": "https://www.camara.leg.br/radio/radioagencia/1331995-camara-adia-para-fevereiro-votacao-de-projeto-que-cria-marco-legal-da-inteligencia-artificial"
+    },
+    {
+      "titulo": "Hugo Motta confirma votação do marco da IA em fevereiro de 2027",
+      "origem": "Congresso em Foco · 22 dez 2026",
+      "url": "https://www.congressoemfoco.com.br/noticia/132746/hugo-motta-confirma-votacao-do-marco-da-ia-em-fevereiro-de-2027"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Projeto",
+      "valor": "PL 2.338/2023, Lei Geral de Inteligência Artificial"
+    },
+    {
+      "rotulo": "Relator",
+      "valor": "Aguinaldo Ribeiro (PP-PB)"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "21 dez 2026"
+    }
+  ],
+  "datas": [
+    {
+      "quando": "Primeira semana de fevereiro de 2027",
+      "evento": "Votação prevista no Plenário da Câmara"
+    }
+  ]
+}

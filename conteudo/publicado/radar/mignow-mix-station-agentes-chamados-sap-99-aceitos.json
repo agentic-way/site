@@ -1,0 +1,66 @@
+{
+  "id": "mignow-mix-station-agentes-chamados-sap-99-aceitos",
+  "publicado_em": "2026-12-24T07:09:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Mignow diz que agentes resolvem chamados de SAP em cerca de 15 minutos e que 99% das soluções foram aceitas em um cliente",
+  "linha": "Segundo o CEO da consultoria, a plataforma Mix Station teve cerca de 99% de aceitação em 634 chamados de um único cliente; quatro empresas usam e cinco testam.",
+  "linhaFina": "Os números são da própria Mignow, apresentados em entrevista ao IT Forum. A estimativa de custo evitado parte de premissas da empresa, não de economia comprovada em contrato.",
+  "fontePrimaria": "Mignow, via IT Forum",
+  "leitura": 3,
+  "resumo": [
+    "A Mignow, consultoria de migração e modernização de SAP, lançou a plataforma Mix Station para diagnosticar falhas, propor correções e executar atividades de suporte.",
+    "Segundo o CEO, Paulo Secco, o tempo médio de resolução é de cerca de 15 minutos, e cerca de 99% das soluções foram aceitas numa amostra de 634 chamados de um único cliente.",
+    "Quatro empresas usam a plataforma e cinco estão em piloto."
+  ],
+  "corpo": [
+    "Em entrevista ao IT Forum, publicada em 23 de dezembro de 2026, Paulo Secco, CEO da Mignow, descreveu a Mix Station como uma plataforma de IA agêntica para sustentação de ambientes SAP. O atendimento tem oito etapas, incluindo triagem, análise, proposição de soluções e validação, e cobre desde dúvidas operacionais até incidentes críticos que envolvem vários programas e alterações de código.",
+    "A plataforma funciona em dois modos. No supervisionado, um especialista avalia a solução do agente antes de autorizar a aplicação. No autônomo, os agentes executam o processo sem aprovação humana a cada etapa. A escolha depende da política de governança e segurança do cliente; segundo a reportagem, um cliente optou por manter a validação humana.",
+    "Os números de desempenho são da empresa: tempo médio de cerca de 15 minutos, em alguns casos três minutos, e cerca de 99% das soluções aceitas em amostra de 634 chamados de um único cliente. Os demais precisaram de nova análise. Os clientes citados são a ArcelorMittal e a subsidiária Industeel, na Bélgica; a empresa busca autorização para divulgar outros nomes.",
+    "A Mignow simula que atender esses 634 chamados pelo método tradicional custaria cerca de R$ 2,28 milhões, assumindo 24 horas por chamado e R$ 150 por hora de consultoria. A reportagem ressalta que são estimativas com premissas próprias. A cobrança será por volume de chamados, sem tabela pública."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CONTRATO",
+      "titulo": "Sustentação por chamado muda a conta da consultoria",
+      "texto": "O modelo tradicional cobra por hora de consultor. Se a cobrança passar a ser por chamado resolvido, quem contrata precisa comparar preço por chamado com o histórico de horas."
+    },
+    {
+      "rotulo": "02 · MEDIDA",
+      "titulo": "Aceitação não é o mesmo que acerto",
+      "texto": "Os 99% medem soluções aceitas num único cliente. O dado não diz quantas voltaram a gerar chamado depois, nem como a amostra foi escolhida."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Número do fornecedor, sem confirmação do cliente",
+      "texto": "Os resultados vêm do CEO da Mignow. A reportagem não traz fala de cliente confirmando os índices."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem mantém SAP com consultoria externa, vale pedir a qualquer fornecedor de agentes a definição de 'solução aceita', o modo de aprovação por tipo de chamado e o registro do que o agente alterou no sistema."
+  ],
+  "fontes": [
+    {
+      "titulo": "Mignow usa agentes de IA para resolver chamados SAP em 15 minutos",
+      "origem": "IT Forum · 23 dez 2026",
+      "url": "https://itforum.com.br/noticias/mignow-agentes-resolver-chamados-sap/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Mignow (dados da própria empresa)"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "634 chamados de um único cliente"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "23 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada pelo cliente"
+    }
+  ]
+}
