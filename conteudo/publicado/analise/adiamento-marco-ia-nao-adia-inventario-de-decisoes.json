@@ -1,0 +1,77 @@
+{
+  "id": "adiamento-marco-ia-nao-adia-inventario-de-decisoes",
+  "publicado_em": "2026-12-25T07:00:00-03:00",
+  "tema": "REGULAÇÃO",
+  "titulo": "O adiamento do marco da IA não adia a tarefa: saber quais decisões do agente afetam pessoas",
+  "linhaFina": "A Câmara empurrou a votação do PL 2.338 para fevereiro. O parecer, ainda sujeito a mudança, prevê explicação, contestação e revisão humana quando a IA é determinante em decisões de alto risco, com multa de até 2% do faturamento global do grupo.",
+  "frase": "Revisão humana por lei só é cumprida por quem sabe, antes, quais decisões o agente toma e sobre quem.",
+  "leitura": 5,
+  "tese": [
+    "O adiamento da votação para fevereiro muda o calendário, não o desenho: o direito de pedir revisão humana de decisões de alto risco está no texto do relator e não foi, até aqui, o alvo do pedido de adiamento.",
+    "Ninguém consegue oferecer revisão humana de uma decisão que não sabe que o agente tomou. O primeiro passo é um inventário das decisões do agente que afetam pessoas, e ele não depende da redação final da lei.",
+    "A empresa média deve fazer esse inventário agora, e desenhar a revisão para que a pessoa decida de fato, não apenas assine."
+  ],
+  "p1": "Em 16 de dezembro, a Câmara aprovou por 298 votos a 154 o regime de urgência do PL 2.338/2023, o marco legal da inteligência artificial, e o relator Aguinaldo Ribeiro (PP-PB) apresentou o substitutivo. Em 21 de dezembro, a votação do mérito foi adiada para fevereiro, por acordo entre os partidos, depois de pedidos de deputados de vários partidos e de ameaça de obstrução da oposição. A Radioagência da Câmara registra que o texto, de quase 50 páginas, foi apresentado na véspera do recesso. Como foi alterado, o texto ainda deve voltar ao Senado.",
+  "p2": "A reação natural de quem toca uma empresa média é esperar: sem texto final, não há o que cumprir. Entendo o argumento, e ele vale para quase tudo no projeto. Não vale para uma parte específica, e é nela que me concentro: o direito de uma pessoa afetada por uma decisão de IA de alto risco pedir explicação, contestar o resultado e solicitar revisão humana.",
+  "h1": "O que está no texto hoje, e o que pode mudar",
+  "p3": "Segundo a análise do escritório Machado Meyer, o substitutivo soma, nos casos de alto risco, os direitos à explicação, à contestação e à revisão humana aos direitos gerais de informação e de não discriminação, e exige supervisão humana nesses sistemas ou, quando for impossível ou desproporcional, medidas alternativas eficazes. As hipóteses de alto risco passam de 12 para 16. A multa pode chegar a 2% do faturamento bruto global do grupo econômico por infração; o teto de R$ 50 milhões do texto do Senado foi retirado. As obrigações de alto risco e as sanções entram em vigor 12 meses depois da publicação.",
+  "p4": "A Exame descreve o alcance prático: a revisão vale quando a IA é determinante para a decisão, como na eliminação de candidato em processo seletivo, em decisões sobre promoção e no bloqueio de conta ou no não pagamento a motorista e entregador. A empresa deve avisar que usa IA e explicar os critérios em linguagem simples. Há uma distinção que as notas rápidas da semana não deixam clara: nas leituras que fiz, o direito não vale para toda decisão automatizada, e sim para as de alto risco. Mudanças na votação podem mexer em hipóteses, prazos e multa. Pelo que a Radioagência da Câmara relata, o adiamento foi pedido por falta de tempo para analisar o texto, não por uma objeção específica à revisão humana.",
+  "destaque": "Não se revisa uma decisão que a empresa não sabe que o agente tomou.",
+  "h2": "O problema é anterior à lei: ninguém lista as decisões",
+  "p5": "Uma empresa média que usa um agente para triar currículos, priorizar chamados, liberar ou segurar pagamentos ou bloquear acessos raramente tem uma lista dessas decisões. O agente chegou dentro de uma ferramenta, de um módulo ou de um pacote, como argumentei em análises anteriores, e as decisões que ele toma ficaram sem dono. Para oferecer revisão humana, é preciso saber três coisas: que decisão foi tomada, sobre quem e com base em quê.",
+  "p6": "Esse inventário é barato, cabe numa planilha e serve em qualquer cenário. Se o marco mudar, a empresa terá a lista para reclassificar. Se não passar, terá algo que a reclamação de um cliente ou a auditoria de um parceiro vai pedir de qualquer modo. Esperar o texto final para começar é gastar em fevereiro o tempo que sobrava em dezembro, com prazo de 12 meses depois da publicação.",
+  "h3": "A revisão só conta se a pessoa decidir de verdade",
+  "p7": "Num texto anterior, a AgenticWay argumentou que a aprovação humana só é controle quando o aprovador forma a própria opinião antes de ver a do agente. A lei muda o motivo para se importar: se a revisão humana vira direito, a empresa terá de mostrar que ela existiu. A Illumio, em relatório sobre o Brasil, diz que 57% dos líderes de TI e segurança ouvidos afirmam conseguir ver e auditar cada ação de um agente, mas é uma resposta autodeclarada. Uma revisão que a empresa não consiga documentar, com quem revisou, o que viu e se mudou o resultado, vale pouco diante de um pedido de contestação.",
+  "contra": "Esta tese depende de um texto que pode mudar muito. O substitutivo foi apresentado na véspera do recesso, foi criticado por entidades empresariais por falta de prazo, e ainda pode voltar ao Senado ou ser alterado em fevereiro; a hipótese de a revisão humana ser restringida, ou o alto risco redefinido, não é remota. Se isso acontecer, o inventário terá custado tempo por uma obrigação que não existe. Há também o argumento do custo: para a empresa média, que talvez nem tenha agente em decisão de alto risco, parar para listar decisões pode ser trabalho sem retorno, e quem defende esperar tem razão se o agente dela só gera rascunhos e resumos. Por fim, as fontes jurídicas aqui são escritórios e veículos que leem o texto a partir de interesses próprios, e não li o substitutivo na íntegra, apenas análises dele; um advogado da empresa deve conferir as hipóteses de alto risco no texto antes de qualquer decisão.",
+  "fechamento": "Eu faria o inventário em janeiro, com um responsável por área: para cada agente em produção, quais decisões ele toma ou determina sobre pessoas (candidatos, empregados, clientes, entregadores, fornecedores), com que dados, e quem poderia revisar. Depois, para as decisões em que a pessoa afetada sofre consequência concreta, eu definiria o fluxo de contestação e guardaria o registro de quem revisou. Em fevereiro, com o texto na mão, a empresa só precisaria conferir a lista contra o que foi aprovado.",
+  "pontos": [
+    {
+      "rotulo": "01 · INVENTÁRIO",
+      "titulo": "Liste as decisões, não os agentes",
+      "texto": "Para cada agente, anote quais decisões ele toma ou determina sobre pessoas, com que dados e em que sistema. A lista por decisão serve a qualquer redação da lei."
+    },
+    {
+      "rotulo": "02 · CONTESTAÇÃO",
+      "titulo": "Defina para onde vai quem discorda",
+      "texto": "Escolha um canal e um responsável para o pedido de explicação ou revisão. Sem isso, o pedido chega ao atendimento e se perde."
+    },
+    {
+      "rotulo": "03 · REGISTRO",
+      "titulo": "Guarde quem revisou e o que mudou",
+      "texto": "Uma revisão humana que não deixa registro de quem viu o quê e se alterou o resultado não se distingue, para quem pergunta, de uma que não aconteceu."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Câmara adia para fevereiro votação de projeto que cria marco legal da Inteligência Artificial",
+      "origem": "Radioagência Câmara · 21 dez 2026",
+      "url": "https://www.camara.leg.br/radio/radioagencia/1331995-camara-adia-para-fevereiro-votacao-de-projeto-que-cria-marco-legal-da-inteligencia-artificial"
+    },
+    {
+      "titulo": "Marco da IA: entenda o projeto que a Câmara pode votar nesta segunda-feira",
+      "origem": "Exame · 21 dez 2026",
+      "url": "https://exame.com/brasil/marco-ia-camara-votacao-regras/"
+    },
+    {
+      "titulo": "Câmara aprova urgência para o PL de IA e relator propõe lei geral",
+      "origem": "Machado Meyer · análise do substitutivo · dez 2026",
+      "url": "https://www.machadomeyer.com.br/inteligencia-juridica/direito-digital-e-protecao-de-dados/camara-aprova-urgencia-para-o-pl-de-ia-e-relator-propoe-lei-geral"
+    },
+    {
+      "titulo": "Câmara aprova regime de urgência para marco legal da IA",
+      "origem": "Poder360 · 16 dez 2026",
+      "url": "https://www.poder360.com.br/poder-congresso/camara-aprova-regime-de-urgencia-para-marco-legal-da-ia/"
+    },
+    {
+      "titulo": "Relatório Illumio sobre autonomia de IA no Brasil",
+      "origem": "Illumio · relatório · dez 2026",
+      "url": "https://www.illumio.com/resource-center/ai-autonomy-report-brazil"
+    }
+  ],
+  "baseadoEm": [
+    "marco-legal-ia-parecer-camara-multa-2-faturamento-global",
+    "camara-urgencia-pl-2338-parecer-operadores-ia-multa-2-grupo-global",
+    "camara-marco-legal-ia-substitutivo-votacao-21-dez",
+    "illumio-brasil-48-confortaveis-risco-57-auditam-agentes"
+  ]
+}
