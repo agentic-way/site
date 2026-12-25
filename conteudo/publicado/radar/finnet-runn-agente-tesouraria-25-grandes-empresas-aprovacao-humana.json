@@ -1,0 +1,55 @@
+{
+  "id": "finnet-runn-agente-tesouraria-25-grandes-empresas-aprovacao-humana",
+  "publicado_em": "2026-12-24T07:09:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Finnet lança o runn, agente de tesouraria que prepara pagamentos e depende de aprovação humana para executá-los",
+  "linha": "Segundo a Exame, o agente já está em uso ou em implantação em mais de 25 grandes empresas; pagamentos acima de R$ 50 mil vão para um gestor definido pela empresa.",
+  "linhaFina": "O runn consulta dados de bancos e de ERPs, prepara lotes de pagamento e projeta o caixa dos próximos 30 dias. Nenhum cliente é nomeado.",
+  "fontePrimaria": "Finnet, via Exame",
+  "leitura": 3,
+  "resumo": [
+    "A Finnet lançou o runn, agente de IA para a rotina de tesouraria de grandes empresas, segundo a Exame.",
+    "Ele consolida dados de bancos e ERPs, identifica boletos a vencer, prepara lotes de pagamento e projeta o fluxo de caixa dos próximos 30 dias.",
+    "A execução dos pagamentos depende de aprovação; pagamentos acima de R$ 50 mil, por exemplo, vão a um gestor definido pela empresa."
+  ],
+  "corpo": [
+    "A Finnet, empresa brasileira de infraestrutura financeira que diz conectar mais de 120 instituições financeiras, apresentou o runn em reportagem da Exame de 20 de dezembro de 2026. O agente consulta dados bancários e de ERPs, identifica boletos que vencem no dia seguinte e prepara lotes de pagamento.",
+    "Também identifica pagamentos por Pix, aponta divergências entre extratos e registros internos, consulta condições de crédito e projeta o fluxo de caixa dos próximos 30 dias. A execução dos pagamentos depende de aprovação de profissionais autorizados. Segundo a Exame, pagamentos acima de R$ 50 mil, por exemplo, são encaminhados a um gestor definido pela empresa.",
+    "A Finnet afirma que o runn está em uso ou em implantação em mais de 25 grandes empresas, incluindo um dos maiores bancos do país, redes varejistas, farmacêuticas e indústrias de alimentos, sem nomeá-las. A reportagem não traz métricas de economia ou de precisão. Para 2027, a empresa prevê uma versão white label para bancos.",
+    "O CEO, Leo Monte, disse que o financeiro das grandes empresas ainda perde horas alternando entre internet banking, planilhas e ERP e que o runn assume esse trabalho repetitivo \"sem tirar o controle de quem decide\"."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · DESENHO",
+      "titulo": "Preparar e executar são etapas separadas",
+      "texto": "O agente monta o lote; a pessoa autoriza o pagamento. Esse corte, com alçada por valor, é um modelo concreto de controle para qualquer agente que mexa em dinheiro."
+    },
+    {
+      "rotulo": "02 · PORTE",
+      "titulo": "O produto mira grandes empresas",
+      "texto": "Os clientes descritos são grandes empresas. A reportagem não informa preço nem se há versão para empresas médias."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Sem cliente nomeado nem métrica",
+      "texto": "As informações vêm da Finnet e do seu CEO. Não há número de economia, de erro ou de tempo poupado para conferir."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Por trás de R$ 2,1 trilhões em transações, empresa lança IA para gerir o caixa de grandes negócios",
+      "origem": "Exame · 20 dez 2026",
+      "url": "https://exame.com/negocios/por-tras-de-r-21-trilhoes-em-transacoes-empresa-lanca-ia-para-gerir-o-caixa-de-grandes-negocios/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Divulgação",
+      "valor": "20 dez 2026"
+    },
+    {
+      "rotulo": "Clientes",
+      "valor": "mais de 25 grandes empresas, segundo a Finnet; nenhuma nomeada"
+    }
+  ]
+}
