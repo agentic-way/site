@@ -1,0 +1,59 @@
+{
+  "id": "finnet-runn-agente-tesouraria-25-empresas",
+  "publicado_em": "2026-12-25T07:20:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Finnet lança o agente runn para tesouraria, já em uso ou implantação em mais de 25 grandes empresas, segundo a Exame",
+  "linha": "O agente consolida saldos, prepara lotes de pagamento e aponta divergências de extrato; a execução do pagamento continua dependendo de aprovação de profissionais autorizados.",
+  "linhaFina": "A Finnet, que conecta mais de 120 instituições financeiras, diz que o runn opera sobre a plataforma Bank Manager e a ferramenta de cobrança Luna. Uma versão white label para bancos está prevista para 2027.",
+  "fontePrimaria": "Finnet, via Exame",
+  "leitura": 3,
+  "resumo": [
+    "A Finnet lançou o runn, agente de IA que consulta informações bancárias e dos ERPs para responder perguntas de tesouraria e preparar operações financeiras a partir de uma conversa.",
+    "Segundo a Exame, a ferramenta já está em uso ou em implantação em mais de 25 grandes empresas, entre elas um dos maiores bancos do país, redes varejistas, farmacêuticas e indústrias de alimentos.",
+    "O agente prepara o lote de pagamentos, mas a execução depende da aprovação dos profissionais autorizados."
+  ],
+  "corpo": [
+    "A Finnet, empresa brasileira de infraestrutura financeira fundada em 2003, lançou o runn, ferramenta de IA para a rotina financeira de grandes empresas. Em reportagem publicada em 20 de dezembro, a Exame informa que a tecnologia usa agentes que consultam informações bancárias e dos sistemas de gestão (ERPs). Se um gestor perguntar quais boletos vencem no dia seguinte, o sistema identifica as cobranças, reúne os títulos e prepara um lote de pagamentos.",
+    "Além disso, a ferramenta pode identificar pagamentos recebidos via Pix, apontar divergências entre extratos bancários e registros internos, consultar condições de crédito e projetar o fluxo de caixa dos próximos 30 dias. A execução dos pagamentos depende da aprovação dos profissionais autorizados.",
+    "Sobre controle, a Finnet diz que o sistema aprende as regras de cada empresa: se pagamentos acima de R$ 50 mil exigem a autorização de determinado gestor, a IA identifica essas operações e encaminha os pedidos de aprovação. Segundo a empresa, as operações ficam registradas para auditoria e cada profissional só acessa informações e executa tarefas dentro de suas permissões.",
+    "O runn está disponível para clientes do Bank Manager, principal plataforma de gestão financeira da Finnet, e também opera sobre o Luna, ferramenta de cobrança da empresa. A Finnet faturou R$ 100 milhões em 2025 e projeta crescimento de receita entre 15% e 20% em 2026. Para 2027, prevê ampliar as funcionalidades e oferecer a tecnologia em modelo white label para bancos."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ALÇADA",
+      "titulo": "A trava de aprovação está no desenho do produto",
+      "texto": "Preparar o lote e executar o pagamento são etapas separadas. Para uma empresa avaliando agentes no financeiro, a pergunta útil é quem aprova, em que valor e onde isso fica registrado."
+    },
+    {
+      "rotulo": "02 · ESCOPO",
+      "titulo": "Quem não é cliente da Finnet não tem acesso hoje",
+      "texto": "A fonte descreve o runn como disponível para clientes do Bank Manager e do Luna, e o público é de grandes empresas. Para empresa média, o valor imediato é de referência de desenho, não de contratação."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Os números de adoção vêm da própria empresa",
+      "texto": "A contagem de mais de 25 empresas vem da Finnet, via Exame, e mistura uso e implantação. A fonte não informa quantas já operam o agente em produção, nem resultado medido."
+    }
+  ],
+  "oQueFazer": [
+    "Quem usa a infraestrutura bancária da Finnet pode perguntar ao fornecedor como as alçadas são configuradas e como o registro de auditoria é exportado. Quem não usa pode aproveitar o desenho como critério de piloto: agente que consulta e prepara, pessoa que aprova."
+  ],
+  "fontes": [
+    {
+      "titulo": "Por trás de R$ 2,1 trilhões em transações, empresa lança IA para gerir o caixa de grandes negócios",
+      "origem": "Exame · reportagem · 20 dez 2026",
+      "url": "https://exame.com/negocios/por-tras-de-r-21-trilhoes-em-transacoes-empresa-lanca-ia-para-gerir-o-caixa-de-grandes-negocios/"
+    },
+    {
+      "titulo": "Finnet coloca agente runn em produção em mais de 25 grandes empresas brasileiras",
+      "origem": "Future in Use · 21 dez 2026",
+      "url": "https://futureinuse.ai/finnet-runn-agente-ia-tesouraria-caixa"
+    }
+  ],
+  "ficha": [
+    { "rotulo": "Quem afirma", "valor": "Finnet, em entrevista à Exame" },
+    { "rotulo": "Adoção", "valor": "mais de 25 grandes empresas, em uso ou em implantação" },
+    { "rotulo": "Divulgação", "valor": "20 dez 2026" },
+    { "rotulo": "Confirmação", "valor": "não confirmada pelo cliente" }
+  ]
+}
