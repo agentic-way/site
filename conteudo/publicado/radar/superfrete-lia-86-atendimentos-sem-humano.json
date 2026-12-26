@@ -1,0 +1,62 @@
+{
+  "id": "superfrete-lia-86-atendimentos-sem-humano",
+  "publicado_em": "2026-12-26T07:09:00-03:00",
+  "tema": "CASOS",
+  "titulo": "SuperFrete diz que o agente Lia resolve 86% das conversas sem transferir para humano, segundo a Revista Kdea 360",
+  "linha": "A plataforma de fretes afirma que o índice subiu de 56% no início, em agosto, para 86%, com 56,5 mil conversas no último mês. Os números são da empresa.",
+  "linhaFina": "O relato, publicado em 23 de dezembro, cita ainda 195 agentes ativos numa plataforma interna, 166 deles criados pelos próprios funcionários.",
+  "fontePrimaria": "SuperFrete, via Revista Kdea 360",
+  "leitura": 2,
+  "resumo": [
+    "A SuperFrete diz que a Lia, agente de atendimento em operação desde agosto de 2026, respondeu por 56,5 mil conversas no último mês, cerca de 1.900 por dia.",
+    "Segundo a empresa, 86% das conversas seguem sem transferência para atendente humano, contra 56% no início da operação, com tempo médio de resposta de 16 segundos.",
+    "A nota de satisfação nas conversas só com IA foi de 1,66 numa escala de 0 a 2, e o tempo de primeira resposta, antes de uma hora e meia a duas horas, ficou abaixo de 15 minutos."
+  ],
+  "corpo": [
+    "A SuperFrete, plataforma que conecta pequenos e médios vendedores online às transportadoras, divulgou os resultados da Lia, agente de IA de atendimento ao cliente. O texto foi publicado pela Revista Kdea 360 em 23 de dezembro de 2026, com contato de assessoria de imprensa ao final, o que indica material fornecido pela empresa.",
+    "De acordo com o relato, a Lia está em operação desde agosto de 2026. No último mês, respondeu por 56,5 mil conversas, média de cerca de 1.900 por dia. Hoje, 86% das conversas atendidas por ela não precisam de transferência para um humano; no início da operação, o índice era de 56%. O tempo médio de resposta é de 16 segundos, e a satisfação registrada nas interações conduzidas só pela IA foi de 1,66 numa escala de 0 a 2. A empresa diz ainda que o tempo médio de primeira resposta, que antes ficava entre uma hora e meia e duas horas, hoje é inferior a 15 minutos.",
+    "O texto não explica como a nota de satisfação é coletada nem qual parcela das conversas responde à pesquisa. Também não informa se a taxa de 86% conta as conversas encerradas pelo cliente sem solução. Na mesma publicação, a empresa diz que sua plataforma interna, o Xavier, chegou a 195 agentes ativos em seis meses, dos quais 166 foram criados por colaboradores."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · MEDIDA",
+      "titulo": "Taxa de resolução sem humano precisa de definição",
+      "texto": "Sem saber se a conversa abandonada conta como resolvida, 86% pode significar coisas diferentes. Ao comparar fornecedores, vale perguntar como cada um conta."
+    },
+    {
+      "rotulo": "02 · CURVA",
+      "titulo": "O índice subiu de 56% a 86% em quatro meses",
+      "texto": "O relato indica que o resultado inicial foi bem menor e melhorou com o uso, um dado útil para quem projeta o retorno de um agente de atendimento no primeiro mês."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Os números vêm da própria empresa",
+      "texto": "Não há medição independente nem relato de cliente. A nota registra a afirmação, não a confirma."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Agente de IA da SuperFrete resolve 86% dos atendimentos sem transferência para humanos com aumento de satisfação dos clientes",
+      "origem": "Revista Kdea 360 · 23 dez 2026",
+      "url": "https://revistakdea360.com.br/noticia/113259/agente-de-ia-da-superfrete-resolve-86-dos-atendimentos-sem-transferencia-para-humanos-com-aumento-de-satisfacao-dos-clientes"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "SuperFrete, em material divulgado à imprensa"
+    },
+    {
+      "rotulo": "Volume",
+      "valor": "56,5 mil conversas no último mês"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "23 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada pelo cliente"
+    }
+  ]
+}
