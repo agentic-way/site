@@ -1,0 +1,71 @@
+{
+  "id": "ory-81-adiaram-agentes-seguranca-47-permissao-humana",
+  "publicado_em": "2026-12-28T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Pesquisa da Ory: 81% de 101 líderes de segurança adiaram agentes de IA por segurança ou conformidade; 47% dão a agentes o mesmo acesso de pessoas",
+  "linha": "Levantamento da Ory com 101 líderes na América do Norte associa permissões amplas a lacunas de controle: 51% desses respondentes não têm ao menos um de cinco controles, contra 24% com permissões restritas.",
+  "linhaFina": "A Ory vende infraestrutura de identidade para agentes e diz que os dados mostram associação, não causa. A amostra é pequena e norte-americana.",
+  "fontePrimaria": "Ory",
+  "leitura": 3,
+  "resumo": [
+    "81% dos 101 respondentes adiaram ou seguraram ao menos um agente em 12 meses por segurança ou conformidade.",
+    "47% dizem que seus agentes têm o mesmo acesso, ou mais, que as pessoas que apoiam.",
+    "Entre esses 47%, 51% responderam não a ao menos um de cinco controles; entre quem restringe permissões, 24%."
+  ],
+  "corpo": [
+    "A Ory, empresa de identidade, divulgou em dezembro um relatório baseado em pesquisa com 101 CIOs, CTOs, CISOs e outros líderes de segurança na América do Norte. O objetivo foi medir a distância entre a autoridade dada a agentes de IA e a capacidade de governá-los.",
+    "Segundo a empresa, 81% dos respondentes adiaram ou seguraram pelo menos um agente fora de produção nos últimos 12 meses por preocupação com segurança ou conformidade, e 42% dizem que a adoção avança mais rápido que a estratégia de segurança. Outros 47% afirmam que seus agentes têm permissões iguais ou maiores que as das pessoas que apoiam.",
+    "A Ory avaliou cinco capacidades, a partir de orientações do NIST e do OWASP: identificar qual agente agiu, rastrear a autoridade usada, explicar por que a ação foi autorizada, reconstruir o que o agente fez e interromper ou revogar o acesso de imediato. Entre quem dá permissões iguais ou maiores, 51% responderam não a ao menos uma; entre quem usa permissões mais restritas, 24%. A própria Ory diz que se trata de associação, e que os dados não provam que a permissão ampla cause as lacunas.",
+    "Individualmente, as respostas parecem saudáveis: 94% dizem saber qual agente agiu. Explicar por que uma ação foi permitida e reconstruir o que aconteceu ficaram em 76% cada, segundo o Help Net Security, que também relata que, entre os que consideram seus agentes sob controle, 52% responderam não ou não sei a ao menos uma capacidade."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · PERMISSÃO",
+      "titulo": "Agente herda o acesso de quem o configurou",
+      "texto": "O relatório cita agente de conferência de fatura que também poderia alterar dados de pagamento do fornecedor. O desenho de permissão é decisão de processo, não só de TI."
+    },
+    {
+      "rotulo": "02 · FREIO",
+      "titulo": "Segurança é motivo frequente de adiamento",
+      "texto": "Para o decisor, o dado sugere que parte dos projetos para na revisão de risco, e que ter regras de acesso definidas antes encurta esse caminho."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem mediu vende o remédio",
+      "texto": "A Ory vende controle de identidade para agentes. A amostra é de 101 respondentes na América do Norte; o número não representa empresas brasileiras."
+    }
+  ],
+  "oQueFazer": [
+    "Antes de liberar um agente, vale registrar o que ele pode fazer no sistema, em que nome ele age e como o acesso é cortado. Se a resposta depende de pedir ao fornecedor, o controle ainda não existe."
+  ],
+  "fontes": [
+    {
+      "titulo": "81% of organizations delayed AI agent deployments over security or compliance concerns",
+      "origem": "Ory · blog · 16 dez 2026",
+      "url": "https://www.ory.com/blog/ory-research-ai-agents-delayed-over-security-compliance-concerns"
+    },
+    {
+      "titulo": "Companies give AI agents human-level access, often without a key security control",
+      "origem": "Help Net Security · 28 dez 2026",
+      "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "Ory"
+    },
+    {
+      "rotulo": "Amostra",
+      "valor": "101 líderes de segurança e tecnologia na América do Norte"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "16 dez 2026"
+    },
+    {
+      "rotulo": "Interesse da fonte",
+      "valor": "fornecedor de soluções de identidade para agentes"
+    }
+  ]
+}

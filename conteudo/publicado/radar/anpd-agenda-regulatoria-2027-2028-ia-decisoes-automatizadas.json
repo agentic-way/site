@@ -1,0 +1,71 @@
+{
+  "id": "anpd-agenda-regulatoria-2027-2028-ia-decisoes-automatizadas",
+  "publicado_em": "2026-12-28T07:10:00-03:00",
+  "tema": "REGULAÇÃO",
+  "titulo": "ANPD inclui uso de dados em IA generativa e revisão de decisões automatizadas na agenda regulatória de 2027-2028",
+  "linha": "A agência publicou em 22 de dezembro uma agenda com 21 ações. Duas tocam diretamente quem opera agentes de IA com dados pessoais: IA generativa e revisão de decisões automatizadas.",
+  "linhaFina": "A agenda define prioridades de elaboração e revisão de normas. Ela não cria obrigação nova por si só: cada tema ainda passa pelo processo regulatório.",
+  "fontePrimaria": "ANPD",
+  "leitura": 3,
+  "resumo": [
+    "A ANPD publicou em 22 de dezembro de 2026 a Agenda Regulatória do biênio 2027-2028, com 21 ações em dois eixos.",
+    "No eixo de privacidade, aparecem a regulamentação do uso de dados pessoais no treinamento, desenvolvimento e operação de sistemas de IA generativa e a revisão de decisões automatizadas.",
+    "A agência também publicou a Agenda de Avaliação de Resultado Regulatório para 2027-2030."
+  ],
+  "corpo": [
+    "A Agência Nacional de Proteção de Dados publicou na terça-feira, 22 de dezembro, a Agenda Regulatória para 2027-2028, com as prioridades para elaboração e revisão de normas e orientações. São 21 ações, divididas em dois eixos: direitos de crianças e adolescentes e ambiente digital seguro (11 ações) e privacidade e proteção de dados pessoais (dez ações).",
+    "O primeiro eixo trata sobretudo de obrigações de plataformas digitais, incluindo parâmetros para a interação de crianças e adolescentes com IA generativa, como chatbots e companheiros de IA. O segundo eixo é o que mais interessa a uma empresa que usa agentes: ele prevê a regulamentação do uso de dados pessoais no treinamento, desenvolvimento e operação de sistemas de IA generativa, com parâmetros para o legítimo interesse, salvaguardas para dados sensíveis e requisitos de transparência e governança.",
+    "O mesmo eixo inclui ações sobre a revisão de decisões automatizadas, os direitos dos titulares e diretrizes para Relatórios de Impacto à Proteção de Dados Pessoais (RIPD), além de dados biométricos em reconhecimento facial.",
+    "A agenda é de prioridades. O comunicado da ANPD não traz prazos de vigência de regras novas; segundo a agência, cada ação tem objetivos, desafios regulatórios e metas de execução no documento. As propostas de agenda passaram por tomada de subsídios entre 1º de setembro e 16 de outubro."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · DECISÃO AUTOMATIZADA",
+      "titulo": "Agente que decide sobre pessoa entra no radar do regulador",
+      "texto": "A revisão de decisões automatizadas está na agenda. Agentes que aprovam crédito, cobrança ou atendimento com dados de clientes são o tipo de uso que essa regra tende a alcançar, mas o texto da norma ainda não existe."
+    },
+    {
+      "rotulo": "02 · REGISTRO",
+      "titulo": "RIPD e log por ação ajudam em qualquer cenário",
+      "texto": "A agenda prevê diretrizes para o Relatório de Impacto. Documentar que dados cada agente acessa e por quê é trabalho que se aproveita seja qual for a redação final."
+    },
+    {
+      "rotulo": "03 · ALCANCE",
+      "titulo": "Agenda não é norma",
+      "texto": "Incluir um tema na agenda não significa regra aprovada. O que muda de fato depende das consultas e do texto que a ANPD publicar em cada ação."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem já opera agentes com dados pessoais, vale levantar quais decisões sobre clientes ou funcionários são tomadas sem revisão humana e acompanhar a página da Agenda Regulatória no site da ANPD, onde o andamento é atualizado."
+  ],
+  "fontes": [
+    {
+      "titulo": "IA e ambiente digital seguro estão entre as prioridades da Agenda Regulatória da ANPD para 2027-2028",
+      "origem": "ANPD · notícia · 22 dez 2026",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028"
+    },
+    {
+      "titulo": "Agenda Regulatória 2027-2028",
+      "origem": "Diário Oficial da União · 22 dez 2026",
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=196"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Órgão",
+      "valor": "ANPD"
+    },
+    {
+      "rotulo": "Ações previstas",
+      "valor": "21, em dois eixos"
+    },
+    {
+      "rotulo": "Tomada de subsídios",
+      "valor": "1º de setembro a 16 de outubro de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "22 dez 2026"
+    }
+  ]
+}
