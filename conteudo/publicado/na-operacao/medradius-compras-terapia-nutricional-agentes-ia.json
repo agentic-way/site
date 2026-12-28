@@ -1,0 +1,144 @@
+{
+  "id": "medradius-compras-terapia-nutricional-agentes-ia",
+  "publicado_em": "2026-12-28T08:30:00-03:00",
+  "setor": "SAÚDE",
+  "processo": "COMPRAS",
+  "status": "em-operacao",
+  "empresa": "MedRadius",
+  "titulo": "Fornecedor diz que dois agentes de IA geraram 7 das 9 solicitações de compra de Terapia Nutricional do hospital MedRadius em novembro",
+  "linhaFina": "Os números são da GTPLAN, de uma única categoria e de sete semanas; a fonte não traz custo do projeto, o prazo de implantação nem o que o time ainda confere antes de a compra sair.",
+  "resumo": "O hospital MedRadius, de Maceió, entregou o ressuprimento de itens de Terapia Nutricional a dois agentes de IA da GTPLAN, ligados ao ERP. Segundo o fornecedor, de 12/10 a 30/11 eles geraram solicitações com 120 itens, sem digitação.",
+  "leitura": 5,
+  "abertura": "A MedRadius é uma instituição de saúde de Maceió (AL) em diagnóstico por imagem, medicina nuclear e tratamento do câncer, com 56 leitos, 10 deles de UTI, segundo a GTPLAN. É cliente do fornecedor desde 2020 e usa o planejamento de reposição (SIO/MRP) e o módulo de contratos B2B da plataforma.",
+  "problema": "O ressuprimento era manual: o time de Suprimentos analisava item a item, montava os pacotes de compra e digitava cada ordem. Só em Terapia Nutricional, segundo a GTPLAN, foram 41 solicitações manuais e 184 itens entre fevereiro e outubro de 2026, com até 23 itens por pedido e de 4 a 6 horas por semana de rotina. Era uma tarefa repetitiva em que, nas palavras do texto, ninguém podia errar.",
+  "solucao": "O planejamento (SIO/MRP) calcula o que precisa ser comprado e sugere a reposição. Dois agentes entram em seguida, duas vezes por semana: o Roberto, agente de reposição, analisa a necessidade de cada item e revisa a sugestão; o Roger, agente de empacotamento, agrupa os itens e gera a solicitação já vinculada ao contrato do fornecedor. A solicitação segue para o ERP Smart (Oracle) e vira ordem de compra sem digitação. Os preços acordados no módulo de contratos é que permitem a compra sair sozinha. Se um item foge da regra combinada, o agente bloqueia a compra e devolve a decisão ao time.",
+  "resultado": "Segundo a GTPLAN, com dados da plataforma em 07/dez/2026, os agentes geraram solicitações com 120 itens entre 12/10 e 30/11. Em novembro, 7 das 9 solicitações de Terapia Nutricional saíram dos agentes, e 15 das 16 execuções (93,8%) foram concluídas sem bloqueio. A execução bloqueada foi a de 26/11, com 3 itens. O hospital estima devolver de 3 a 4 horas por semana ao time; o texto afirma que é estimativa, não medição.",
+  "humano": "O time de Suprimentos passou, segundo o gerente citado, a supervisionar e decidir em vez de operar: trata as exceções que o agente bloqueia e fica com negociação e gestão de fornecedores. A MedRadius estuda estender o modelo a outros contratos B2B e usar os agentes no envio de um grupo de produtos para cotação spot.",
+  "citacao": {
+    "texto": "Hoje os Agentes de IA da GTPLAN conduzem o ciclo de ponta a ponta e o meu time passou a supervisionar e decidir, não mais operar.",
+    "quem": "Ademar Solon Junior, gerente de Suprimentos do Hospital MedRadius, em estudo de caso da GTPLAN"
+  },
+  "numeros": [
+    {
+      "valor": "7 de 9",
+      "legenda": "solicitações de Terapia Nutricional de novembro saíram dos agentes",
+      "quemMediu": "GTPLAN, em estudo de caso, com dados da plataforma em 07/dez/2026; sem auditoria independente"
+    },
+    {
+      "valor": "120",
+      "legenda": "itens em solicitações geradas pelos agentes, de 12/10 a 30/11",
+      "quemMediu": "GTPLAN, em estudo de caso, com dados da plataforma"
+    },
+    {
+      "valor": "93,8%",
+      "legenda": "das execuções de novembro concluídas sem bloqueio (15 de 16)",
+      "quemMediu": "GTPLAN, em estudo de caso, com dados da plataforma"
+    },
+    {
+      "valor": "3 a 4 h",
+      "legenda": "por semana devolvidas ao time, contra 4 a 6 horas por semana da rotina manual",
+      "quemMediu": "estimativa do hospital, segundo a GTPLAN; o texto diz que não é medição"
+    }
+  ],
+  "fluxo": [
+    {
+      "tipo": "ENTRADA",
+      "nome": "Sugestão de reposição (SIO/MRP)",
+      "faz": "O planejamento da GTPLAN calcula o que precisa ser comprado na família de Terapia Nutricional."
+    },
+    {
+      "tipo": "AGENTE",
+      "nome": "Agente de Reposição (Roberto)",
+      "faz": "Analisa a necessidade de cada item e revisa a sugestão do planejamento."
+    },
+    {
+      "tipo": "AGENTE",
+      "nome": "Agente de Empacotamento (Roger)",
+      "faz": "Agrupa os itens e gera a solicitação já vinculada ao contrato do fornecedor, com os preços acordados no módulo B2B Contratos."
+    },
+    {
+      "tipo": "SISTEMA",
+      "nome": "ERP Smart (Oracle)",
+      "faz": "Recebe a solicitação e a transforma em ordem de compra, sem digitação."
+    },
+    {
+      "tipo": "EXCEÇÃO",
+      "nome": "Trava de segurança",
+      "faz": "Item fora da regra combinada tem a compra bloqueada e a decisão volta ao time de Suprimentos."
+    }
+  ],
+  "indicadores": [],
+  "naoConta": [
+    {
+      "valor": "Custo",
+      "texto": "nem a MedRadius nem a GTPLAN divulgaram o custo do projeto, da licença dos agentes ou o tempo de implantação."
+    },
+    {
+      "valor": "Recorte",
+      "texto": "o resultado cobre uma família de produtos e sete semanas, com 9 solicitações em novembro. A fonte não diz quanto das compras totais do hospital passa pelos agentes, nem como se comparam os erros e os preços pagos aos da rotina manual."
+    },
+    {
+      "valor": "Conferência",
+      "texto": "a fonte fala em supervisão pelo time, mas não diz quanto tempo ela consome nem por que 2 das 9 solicitações de novembro não saíram dos agentes."
+    }
+  ],
+  "licoes": [
+    {
+      "titulo": "Comece por uma família",
+      "texto": "A MedRadius começou por Terapia Nutricional, mediu e só então pensa em outras categorias. Um recorte pequeno e repetitivo limita o estrago de um erro e dá uma base de comparação."
+    },
+    {
+      "titulo": "Contrato vem antes do agente",
+      "texto": "A compra só sai sozinha porque os preços já estão acordados em contrato. Sem essa regra escrita, o agente teria de decidir preço, e aí a decisão volta a ser humana."
+    },
+    {
+      "titulo": "Bloqueio é controle, não falha",
+      "texto": "Uma execução bloqueada em 16 mostra o limite funcionando. Ao avaliar um fornecedor, peça a lista de regras que travam a compra e o registro de cada bloqueio."
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Empresa",
+      "valor": "MedRadius (Maceió, AL)"
+    },
+    {
+      "rotulo": "Setor",
+      "valor": "Saúde (diagnóstico por imagem, medicina nuclear e oncologia; 56 leitos)"
+    },
+    {
+      "rotulo": "Processo",
+      "valor": "Ressuprimento e geração de solicitações de compra de Terapia Nutricional"
+    },
+    {
+      "rotulo": "Sistema",
+      "valor": "ERP Smart (Oracle) e módulos SIO/MRP e B2B Contratos da GTPLAN"
+    },
+    {
+      "rotulo": "Quem fez",
+      "valor": "GTPLAN (módulo GT IA – Agentes de IA)"
+    },
+    {
+      "rotulo": "Status",
+      "valor": "Em operação; agentes geraram solicitações de 12/out a 30/nov/2026, segundo a GTPLAN"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "Estudo de caso do fornecedor, 08/dez/2026"
+    }
+  ],
+  "comoApuramos": "Montamos este caso a partir do estudo de caso publicado pela GTPLAN em 08/dez/2026, lido em 28/dez/2026. Os números e a citação vêm desse texto, e nenhum foi calculado por nós. Não achamos segunda fonte independente nem comunicado da própria MedRadius. Não houve visita nem entrevista.",
+  "transparencia": "A GTPLAN vende a plataforma e publicou o texto; a citação do gerente da MedRadius aparece no material do próprio fornecedor. Os resultados são, portanto, divulgação comercial, sem auditoria. A AgenticWay não tem relação comercial com a GTPLAN nem com a MedRadius.",
+  "imagem": {
+    "arquivo": "img/na-operacao/medradius-compras-terapia-nutricional-agentes-ia.png",
+    "alt": "Funcionário de costas, de jaleco azul-marinho, numa mesa de escritório com pilhas de pastas, diante de uma divisória de vidro com prateleiras de caixas de suprimentos.",
+    "modelo": "Gemini (gemini-3.1-flash-image)",
+    "prompt": "A quiet hospital procurement and supplies office in a Brazilian city, shelves with boxed medical nutrition supplies visible through a glass partition, and a purchasing analyst at a desk in soft focus, seen from behind. Computer monitors turned away or out of focus with no readable content. No text, no lettering, no logos, no signage, no readable screens, no identifiable faces. Style: realistic editorial photo, shallow depth of field, calm, not staged, not stock-photo, muted navy and warm paper tones."
+  },
+  "fontes": [
+    {
+      "titulo": "MedRadius entrega as compras de nutrição a dois agentes de IA: 7 de 9 pedidos de novembro saíram sozinhos",
+      "origem": "GTPLAN, estudo de caso, 08/dez/2026",
+      "url": "https://gtplan.net/blog/case-medradius-agentes-de-ia-no-ressuprimento/"
+    }
+  ]
+}
