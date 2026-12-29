@@ -1,0 +1,68 @@
+{
+  "id": "brasal-runflow-agentes-r-2-milhoes-pontos-de-venda-inativos",
+  "publicado_em": "2026-12-29T07:20:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Brasal diz ter recuperado quase R$ 2 milhões em compras de pontos de venda com agentes da Runflow, dos quais R$ 331 mil atribuídos aos alertas",
+  "linha": "Os agentes identificam clientes sem pedido no mês e enviam sugestão ao consultor comercial por WhatsApp. Segundo a ConexaoTC, R$ 331 mil dos valores têm origem rastreável nos alertas.",
+  "linhaFina": "A distribuidora de Coca-Cola em Brasília usou a plataforma da Runflow. Os números foram divulgados em 26 e 27 de dezembro de 2026 e não têm confirmação independente.",
+  "fontePrimaria": "Brasal e Runflow, via ConexaoTC e Valor Econômico",
+  "leitura": 3,
+  "resumo": [
+    "A Brasal recuperou quase R$ 2 milhões em compras de pontos de venda em novembro com agentes de IA da Runflow, segundo a ConexaoTC.",
+    "Desse total, R$ 331 mil foram convertidos em vendas depois dos alertas enviados por WhatsApp aos consultores comerciais.",
+    "Os agentes cruzam o histórico de compras com o perfil de cada estabelecimento e sugerem produtos; quem contata o cliente é o consultor."
+  ],
+  "corpo": [
+    "A Brasal Refrigerantes, engarrafadora e distribuidora de produtos da Coca-Cola em Brasília, recuperou quase R$ 2 milhões em compras de pontos de venda em novembro com apoio de agentes de IA, segundo a ConexaoTC. O Valor Econômico publicou o caso em 26 de dezembro, com o título que fala em R$ 2 milhões recuperados; a ConexaoTC publicou os detalhes em 27 de dezembro.",
+    "Os agentes foram desenvolvidos com a Runflow, empresa de São Paulo que oferece plataforma de agentes corporativos com integração aos sistemas do cliente, registro de execuções para auditoria e ferramentas de governança. Segundo a ConexaoTC, os agentes monitoram o histórico de compras, identificam quem não registrou pedido no período, cruzam isso com o perfil de consumo do estabelecimento e sugerem os produtos adequados para uma nova compra.",
+    "A sugestão chega ao consultor comercial responsável pela conta por WhatsApp. O consultor entra em contato com o dono do ponto de venda. Dos quase R$ 2 milhões recuperados, R$ 331 mil têm origem diretamente rastreável nos alertas disparados aos consultores, segundo a matéria.",
+    "A matéria não explica por que apenas R$ 331 mil são atribuídos aos alertas, nem informa o que seria recuperado sem eles. O texto também não indica a quem pertence a medição."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ATRIBUIÇÃO",
+      "titulo": "O número útil é o rastreável, não o total",
+      "texto": "Dos quase R$ 2 milhões, apenas R$ 331 mil são ligados aos alertas. Para decidir um projeto parecido, essa é a referência mais próxima de retorno medido."
+    },
+    {
+      "rotulo": "02 · FLUXO",
+      "titulo": "O agente prepara, a pessoa decide e contata",
+      "texto": "O consultor continua responsável pela relação com o cliente. O agente entrega a lista e a sugestão no canal que o time já usa, o que reduz a necessidade de treinar a equipe em outro sistema."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A Runflow vende a plataforma",
+      "texto": "Os resultados vêm de cobertura de imprensa sobre um projeto do próprio fornecedor com o cliente. Não há relatório com a metodologia."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Agentes de IA ajudam Brasal a recuperar R$ 2 milhões em pedidos",
+      "origem": "ConexaoTC · 27 dez 2026",
+      "url": "https://conexaotc.com.br/post/9532/agentes-de-ia-ajudam-brasal-a-recuperar-r-2-milhoes-em-pedidos"
+    },
+    {
+      "titulo": "IA ajuda Brasal a recuperar R$ 2 milhões em compras de pontos de venda",
+      "origem": "Valor Econômico · 26 dez 2026 (título; texto não lido na íntegra)",
+      "url": "https://valor.globo.com/empresas/marketing/noticia/2026/12/26/ia-ajuda-brasal-a-recuperar-r-2-milhoes-em-compras-de-pontos-de-venda.ghtml"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "não informado; números atribuídos à Brasal e à Runflow pela matéria"
+    },
+    {
+      "rotulo": "Período",
+      "valor": "novembro de 2026"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "26 dez 2026 (Valor) e 27 dez 2026 (ConexaoTC)"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada pelo cliente"
+    }
+  ]
+}

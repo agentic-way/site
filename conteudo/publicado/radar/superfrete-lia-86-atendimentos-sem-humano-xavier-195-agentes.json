@@ -1,0 +1,63 @@
+{
+  "id": "superfrete-lia-86-atendimentos-sem-humano-xavier-195-agentes",
+  "publicado_em": "2026-12-29T07:20:00-03:00",
+  "tema": "CASOS",
+  "titulo": "SuperFrete diz que a agente Lia resolve 86% dos atendimentos sem transferir para humano, ante 56% no início",
+  "linha": "Segundo a própria SuperFrete, a Lia conduziu 56,5 mil conversas no último mês e o tempo médio de resposta caiu para 16 segundos. A empresa também diz ter 195 agentes ativos em plataforma interna.",
+  "linhaFina": "Os números são da empresa, divulgados em 29 de dezembro de 2026 e publicados pela Startupi. A fonte não informa quem auditou as medições.",
+  "fontePrimaria": "SuperFrete, via Startupi",
+  "leitura": 3,
+  "resumo": [
+    "A SuperFrete diz que a Lia, agente de atendimento lançada em agosto de 2026, conduziu 56,5 mil conversas no último mês, cerca de 1.900 por dia.",
+    "Segundo a empresa, 86% dos atendimentos foram resolvidos sem transferência para atendente humano; no início da operação, o índice era de 56%.",
+    "A SuperFrete diz que o tempo médio de resposta da Lia é de 16 segundos e que o tempo de primeira resposta, antes de uma hora e meia a duas horas, hoje é inferior a 15 minutos."
+  ],
+  "corpo": [
+    "A SuperFrete anunciou resultados da Lia, agente de inteligência artificial lançada em agosto de 2026 para o suporte ao cliente. No último mês, segundo a empresa, a Lia conduziu 56,5 mil conversas, média aproximada de 1.900 interações por dia, e resolveu 86% delas sem necessidade de transferir para um atendente humano. No início da operação, esse índice era de 56%.",
+    "A empresa informa ainda que o tempo médio de resposta caiu para 16 segundos e que as interações conduzidas exclusivamente pela IA alcançaram nota de satisfação de 1,66 em uma escala de 0 a 2. O tempo médio de primeira resposta, que antes ficava entre uma hora e meia e duas horas, hoje é inferior a 15 minutos, segundo Lívia Rigueiral, CPO da SuperFrete. Ela atribui parte do ganho ao fato de a empresa trabalhar com várias transportadoras, cada uma com processos e prazos diferentes.",
+    "A SuperFrete também descreve o Xavier, plataforma proprietária que a empresa chama de brain company. Segundo ela, desde o primeiro acesso, em maio de 2026, o ambiente chegou a 195 agentes ativos, dos quais 166 foram criados pelos próprios colaboradores. A empresa diz projetar R$ 150 milhões em IA e tecnologia nos próximos cinco anos.",
+    "A matéria da Startupi reproduz os números da empresa e não informa como a satisfação foi medida, nem se houve verificação externa."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · MEDIDA",
+      "titulo": "Resolução sem humano é um indicador, não um resultado",
+      "texto": "Um índice de 86% diz quantas conversas não foram transferidas, não quantas foram resolvidas de fato. Vale perguntar como o fornecedor ou a equipe interna mede reabertura de chamado."
+    },
+    {
+      "rotulo": "02 · TRAJETÓRIA",
+      "titulo": "O ganho veio ao longo de meses",
+      "texto": "A taxa saiu de 56% para 86% desde agosto, segundo a empresa. O ponto de partida é uma referência mais realista para quem planeja um piloto do que o número atual."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Todos os números são da própria empresa",
+      "texto": "A SuperFrete é a autora e a beneficiária da divulgação, e a nota de satisfação vem de uma escala própria. Não há confirmação independente na matéria."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Agente de IA da SuperFrete avança na solução de atendimentos com meta de elevar satisfação dos clientes",
+      "origem": "Startupi · 29 dez 2026",
+      "url": "https://startupi.com.br/agente-de-ia-superfrete-resolve-86-por-cento-atendimentos/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "SuperFrete (dados da própria empresa)"
+    },
+    {
+      "rotulo": "Período",
+      "valor": "último mês, conforme a matéria; datas exatas não informadas"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "29 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada por terceiros"
+    }
+  ]
+}
