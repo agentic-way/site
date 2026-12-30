@@ -1,0 +1,95 @@
+{
+  "id": "passo-a-passo-decisoes-do-agente-sobre-pessoas",
+  "publicado_em": "2026-12-30T08:00:00-03:00",
+  "atualizado_em": "2026-12-30T08:00:00-03:00",
+  "versao": "1.0",
+  "assunto": "RISCO E LGPD",
+  "formato": "PASSO A PASSO",
+  "titulo": "Seis passos para listar as decisões que seus agentes tomam sobre pessoas e montar o caminho de contestação",
+  "linhaFina": "O projeto do marco legal da IA, adiado para fevereiro, prevê explicação, contestação e revisão humana em sistemas de alto risco. O texto pode mudar, mas a lista das decisões e o caminho de quem discorda podem ser montados antes.",
+  "resumo": "Como levantar quais decisões um agente toma ou determina sobre candidatos, empregados, clientes e fornecedores, e como organizar o pedido de explicação e a revisão humana com registro.",
+  "leitura": 7,
+  "paraQuem": "Diretor de operações, de RH, de TI ou de riscos, e quem responde pelo atendimento. Não é preciso saber configurar agentes; é preciso conseguir perguntar a cada área o que o agente decide e quem pode rever.",
+  "comoUsar": "Faça uma planilha com uma linha por decisão (não por agente) e uma coluna por passo. Peça a cada área que preencha a sua e confira com a TI. Quando o agente já estiver no inventário de agentes da empresa, parta dele. Leve a lista ao jurídico: este guia diz o que levantar, não diz o que a lei exigirá do seu caso nem quais usos serão classificados como de alto risco.",
+  "abertura": "Em 16 de dezembro, o relator do PL 2.338/2023 na Câmara apresentou o substitutivo do marco legal da IA. Na análise do escritório Machado Meyer, nos casos de alto risco o texto soma os direitos à explicação, à contestação e à revisão humana aos direitos gerais das pessoas, e exige supervisão humana ou, se impossível ou desproporcional, medidas alternativas eficazes. O Congresso em Foco registra que o texto cita, entre os candidatos a alto risco, sistemas determinantes na contratação, na promoção e na avaliação de trabalhadores e os que suspendem contas ou deixam de pagar trabalhadores de plataformas, e que o enquadramento dependerá dos reguladores. Em 21 de dezembro, a votação foi adiada para fevereiro, segundo a Agência Brasil. Nada disso vale hoje, e o texto ainda pode mudar. Mas qualquer revisão humana, venha de lei ou de uma reclamação de cliente, começa por saber que decisão o agente tomou e sobre quem.",
+  "itens": [
+    {
+      "curta": "Decisões",
+      "pergunta": "Passo 1. Para cada agente em operação, quais decisões ele toma ou determina sobre uma pessoa (aprovar, negar, classificar, priorizar, bloquear, pagar, segurar)?",
+      "porque": "O agente costuma chegar dentro de uma ferramenta ou de um pacote, e as decisões que ele toma ficam sem dono. A lista por decisão, e não por agente, é o que permite reclassificar depois, se o texto da lei mudar.",
+      "boa": "Uma linha por decisão, com o nome da área que a usa, e a confirmação da TI de que a lista bate com o que está ligado.",
+      "ruim": "A resposta é \"o agente só ajuda\" ou \"quem decide é a pessoa\", sem ninguém ter conferido se a pessoa de fato muda o resultado.",
+      "anote": "Agente, decisão, área, sistema onde a decisão é aplicada, data do levantamento."
+    },
+    {
+      "curta": "Quem é afetado",
+      "pergunta": "Passo 2. Sobre quem cada decisão recai: candidato, empregado, cliente, entregador ou motorista, fornecedor?",
+      "porque": "O projeto cita candidatos a alto risco ligados a contratação, promoção, avaliação de desempenho e suspensão de contas ou não pagamento de trabalhadores de plataformas. Saber o tipo de pessoa afetada é o primeiro filtro para decidir quais decisões levar ao jurídico.",
+      "boa": "Cada decisão tem o grupo de pessoas afetadas escrito, e as que atingem emprego, renda ou acesso a serviço estão marcadas.",
+      "ruim": "A lista fala em \"usuários\" em geral, ou ninguém sabe dizer se a decisão atinge empregados ou só clientes.",
+      "anote": "Grupo afetado, tipo de consequência (emprego, dinheiro, acesso, prazo), volume por mês."
+    },
+    {
+      "curta": "Dados e critério",
+      "pergunta": "Passo 3. Com que dados e com que critério o agente chega à decisão, e a empresa consegue explicar isso em linguagem simples?",
+      "porque": "A Exame descreve, para o caso de suspensão de conta de trabalhador de plataforma, que a empresa teria de explicar em linguagem simples quais critérios usou. Quem não sabe o que o agente consulta e o que pesa na decisão não consegue responder a um pedido de explicação.",
+      "boa": "Uma frase por decisão sobre o que o agente considera, e a lista dos dados que ele lê, conferida com o fornecedor por escrito.",
+      "ruim": "O fornecedor diz que o critério é \"proprietário\", ou ninguém na empresa consegue explicar por que uma pessoa específica foi recusada.",
+      "anote": "Dados lidos, critério em uma frase, quem do fornecedor confirmou e quando."
+    },
+    {
+      "curta": "Peso do agente",
+      "pergunta": "Passo 4. O agente decide, recomenda ou só prepara? Quando recomenda, a pessoa que aprova tinha opinião própria antes de ver a do agente?",
+      "porque": "Na análise do projeto, a revisão humana está ligada a casos em que a IA é determinante para a decisão. Uma aprovação que sempre acompanha o agente pouco muda o resultado, e a empresa terá dificuldade de mostrar que houve revisão de fato.",
+      "boa": "Para cada decisão, está escrito quem decide e se o aprovador já revê casos em que discorda do agente, com a taxa de discordância medida.",
+      "ruim": "O aprovador clica em \"aceitar\" sem ver o caso, ou nunca ninguém discordou do agente.",
+      "anote": "Papel do agente (decide, recomenda, prepara), nome de quem aprova, quantas vezes discordou no último mês."
+    },
+    {
+      "curta": "Caminho de contestação",
+      "pergunta": "Passo 5. Para onde vai a pessoa que discorda de uma decisão, quem responde a ela e em quanto tempo?",
+      "porque": "O texto em discussão prevê que a explicação seja gratuita e que haja pedido de revisão humana. Sem um canal e um responsável escolhidos, o pedido chega ao atendimento comum e se perde.",
+      "boa": "Um canal e um nome responsável por decisão (ou por grupo de decisões), um prazo interno de resposta e um texto de resposta que a empresa já revisou com o jurídico.",
+      "ruim": "A resposta é \"a pessoa liga para o atendimento\", ou o único canal é o próprio agente.",
+      "anote": "Canal, responsável, prazo interno, modelo de resposta, quem aprovou o texto."
+    },
+    {
+      "curta": "Registro da revisão",
+      "pergunta": "Passo 6. Cada revisão deixa registro de quem revisou, o que viu e se o resultado mudou?",
+      "porque": "Se a revisão humana virar direito, a empresa precisará mostrar que ela existiu. Uma revisão sem registro não se distingue, para quem pergunta, de uma que não aconteceu.",
+      "boa": "Um registro por revisão, com data, nome do revisor, a decisão original, a nova e o motivo, guardado onde o agente não consegue editar.",
+      "ruim": "A revisão é uma conversa de corredor, ou o registro fica só no sistema do fornecedor, sem exportação.",
+      "anote": "Onde o registro fica, por quanto tempo, quem acessa, formato de exportação."
+    }
+  ],
+  "fechamento": "Com a lista pronta, separe as decisões que atingem emprego, renda ou acesso a serviço e leve só essas ao jurídico, junto com o texto do substitutivo, para conferir quais podem ser enquadradas como de alto risco. Em fevereiro, quando houver texto votado, a empresa confere a lista contra ele em vez de começar do zero. Se uma decisão não tem responsável, canal de contestação ou registro, trate-a como pendência antes de ampliar a autonomia do agente. Repita o levantamento a cada trimestre e sempre que ligar um agente novo.",
+  "historico": [
+    {
+      "data": "dez/2026",
+      "versao": "1.0",
+      "texto": "Publicação. Parte das notas do Radar sobre o parecer do marco legal da IA na Câmara e sobre o adiamento da votação, e da análise \"O adiamento do marco da IA não adia a tarefa: saber quais decisões do agente afetam pessoas\"."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Câmara aprova urgência para o PL de IA e relator propõe Lei Geral",
+      "origem": "Machado Meyer · análise do substitutivo · dez 2026",
+      "url": "https://www.machadomeyer.com.br/inteligencia-juridica/direito-digital-e-protecao-de-dados/camara-aprova-urgencia-para-o-pl-de-ia-e-relator-propoe-lei-geral"
+    },
+    {
+      "titulo": "Aguinaldo Ribeiro apresenta parecer ao Marco Legal da IA; veja íntegra",
+      "origem": "Congresso em Foco · 16 dez 2026",
+      "url": "https://www.congressoemfoco.com.br/noticia/132550/aguinaldo-ribeiro-apresenta-parecer-ao-marco-legal-da-ia-veja-integra"
+    },
+    {
+      "titulo": "Regulamentação da Inteligência Artificial fica para fevereiro",
+      "origem": "Agência Brasil · 21 dez 2026",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro"
+    },
+    {
+      "titulo": "Marco da IA: entenda o projeto que a Câmara pode votar nesta segunda-feira",
+      "origem": "Exame · 21 dez 2026",
+      "url": "https://exame.com/brasil/marco-ia-camara-votacao-regras/"
+    }
+  ]
+}
