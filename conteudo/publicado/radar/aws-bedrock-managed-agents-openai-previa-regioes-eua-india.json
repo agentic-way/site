@@ -1,0 +1,76 @@
+{
+  "id": "aws-bedrock-managed-agents-openai-previa-regioes-eua-india",
+  "publicado_em": "2026-12-30T07:15:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Amazon lança em prévia agentes da OpenAI no Bedrock, mas só em regiões dos EUA e da Índia",
+  "linha": "O Amazon Bedrock Managed Agents for OpenAI roda o ciclo do agente na AWS, com acesso por IAM e registro no CloudTrail. A prévia não tem região no Brasil e não cobra taxa adicional.",
+  "linhaFina": "A AWS diz que sessão e inferência ficam no Bedrock e que as ferramentas rodam em ambiente controlado pelo cliente. Regiões da prévia: Mumbai, N. Virgínia, Ohio e Oregon.",
+  "fontePrimaria": "Amazon Web Services",
+  "leitura": 3,
+  "resumo": [
+    "A AWS publicou em 28 de dezembro de 2026 o Amazon Bedrock Managed Agents for OpenAI (BMA), em prévia: ela opera o ciclo do agente com modelos da OpenAI dentro do Bedrock.",
+    "Segundo a AWS, a inferência e o histórico da sessão ficam no Bedrock, e os comandos e ferramentas rodam em um ambiente que o cliente controla, com permissões do IAM.",
+    "A prévia está disponível em quatro regiões: Ásia-Pacífico (Mumbai), Leste dos EUA (N. Virgínia e Ohio) e Oeste dos EUA (Oregon). Não há região no Brasil.",
+    "Não há cobrança adicional pelo BMA durante a prévia: o cliente paga a inferência dos modelos e os recursos da AWS que usar."
+  ],
+  "corpo": [
+    "A AWS apresentou o BMA como uma forma de executar agentes de longa duração sem que a empresa construa e hospede o próprio ciclo do agente, o armazenamento de sessões e o controle de contexto. O serviço roda o Codex harness, o ciclo de agente por trás dos produtos Codex da OpenAI, sobre o Amazon Bedrock. A API segue a Agents API da OpenAI, e as chamadas são assinadas com credenciais do IAM, sem chave de API da OpenAI.",
+    "O exemplo que a AWS usa para explicar o serviço é uma conferência de nota fiscal: uma nota chega 15% acima do pedido de compra aprovado, e o agente, guiado pela regra da área financeira de segurar qualquer preço mais de 2% acima do pedido, aciona uma ferramenta para colocar o pagamento em espera. Quando o fornecedor corrige a nota, o agente confere de novo na mesma sessão. A própria AWS observa que a regra escrita em uma skill orienta o agente, mas não a impõe.",
+    "Pela documentação, o histórico das sessões fica no Amazon Bedrock, na região da sessão, até que o cliente apague a sessão, e as chamadas à API aparecem no CloudTrail como eventos do Bedrock. Os comandos e arquivos ficam no ambiente de execução do cliente, no AgentCore Runtime ou em uma máquina própria.",
+    "A lista de regiões da prévia traz Mumbai (ap-south-1), N. Virgínia (us-east-1), Ohio (us-east-2) e Oregon (us-west-2). A documentação afirma que não há cobrança adicional pelo BMA na prévia e que o preço pode mudar na disponibilidade geral."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · DADOS",
+      "titulo": "Sem região no Brasil, o histórico da sessão fica fora do país",
+      "texto": "A documentação diz que o histórico é guardado na região da sessão. Se a nota ou o pedido trazem nome, CPF ou telefone, o jurídico precisa avaliar a transferência internacional antes de qualquer teste com dado real."
+    },
+    {
+      "rotulo": "02 · CONTROLE",
+      "titulo": "A regra no texto do agente não é trava",
+      "texto": "A AWS avisa que a skill com a regra de 2% guia o agente e não a impõe. Quem for segurar pagamento precisa de uma verificação fora do agente e de uma pessoa que decide o pagamento."
+    },
+    {
+      "rotulo": "03 · PRAZO",
+      "titulo": "Prévia serve para testar, não para contratar",
+      "texto": "A AWS diz que o serviço pode mudar e que o preço vale só durante a prévia. Antes de uma decisão de compra, vale esperar a disponibilidade geral e as regiões definitivas."
+    }
+  ],
+  "oQueFazer": [
+    "Para a empresa que já usa AWS, o teste com dados fictícios ou anonimizados é o caminho coerente com os termos da prévia. Antes de qualquer dado real, peça ao jurídico a avaliação da transferência internacional e à AWS a confirmação por escrito das cláusulas aplicáveis."
+  ],
+  "fontes": [
+    {
+      "titulo": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "origem": "AWS Machine Learning Blog · 28 dez 2026",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+    },
+    {
+      "titulo": "Amazon Bedrock Managed Agents for OpenAI (BMA) (preview)",
+      "origem": "AWS · documentação do Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem afirma",
+      "valor": "Amazon Web Services"
+    },
+    {
+      "rotulo": "Status",
+      "valor": "prévia, sujeita a mudança"
+    },
+    {
+      "rotulo": "Regiões",
+      "valor": "Mumbai, N. Virgínia, Ohio e Oregon"
+    },
+    {
+      "rotulo": "Preço na prévia",
+      "valor": "sem cobrança adicional; paga-se a inferência e os recursos da AWS"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "28 dez 2026"
+    }
+  ]
+}
