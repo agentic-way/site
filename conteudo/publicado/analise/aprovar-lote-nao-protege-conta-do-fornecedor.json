@@ -1,0 +1,67 @@
+{
+  "id": "aprovar-lote-nao-protege-conta-do-fornecedor",
+  "publicado_em": "2027-01-01T07:00:00-03:00",
+  "tema": "OPERAÇÃO",
+  "titulo": "No agente de tesouraria, o controle que importa é quem pode mudar a conta do fornecedor",
+  "linhaFina": "A Finnet diz que o runn prepara o lote e uma pessoa autoriza. Na pesquisa da Tipalti, só 21% das equipes financeiras estão muito confiantes de que pegariam uma troca fraudulenta de conta de fornecedor. A aprovação do lote não cobre esse risco.",
+  "frase": "O agente pode preparar o lote. A conta de destino do fornecedor não deveria depender dele.",
+  "leitura": 4,
+  "tese": [
+    "A promessa dos agentes de tesouraria é preparar o pagamento e deixar a execução para quem tem alçada. Isso protege o valor e o horário, mas não diz nada sobre o cadastro de quem recebe.",
+    "A troca de dados bancários de um fornecedor é onde a fraude de pagamento costuma entrar, e as equipes financeiras dizem, em pesquisa, que não confiam na própria capacidade de detectá-la. Um agente que atualiza o cadastro e monta o lote junta as duas pontas.",
+    "Antes de ligar um agente à tesouraria, a empresa média deve tirar do alcance dele a criação de fornecedor e a mudança de conta, e conferir o destino por um caminho que não passe pelo agente."
+  ],
+  "p1": "A Finnet lançou o runn, um agente para tesouraria que consulta informações bancárias e dos ERPs e prepara operações financeiras a partir de uma conversa. Segundo a Exame, ele já está em uso ou em implantação em mais de 25 grandes empresas. Se um gestor perguntar quais boletos vencem amanhã, o sistema reúne os títulos e prepara um lote de pagamentos. A execução, diz a reportagem, depende da aprovação dos profissionais autorizados.",
+  "p2": "Esse desenho é o certo para começar, e a Finnet dá um exemplo concreto: se a empresa exige que pagamentos acima de R$ 50 mil sejam autorizados por determinado gestor, o agente identifica essas operações e encaminha o pedido. O que me interessa é o que esse controle cobre e o que deixa de fora. A alçada olha o valor. A fraude de pagamento, muitas vezes, está em quem recebe.",
+  "h1": "A alçada confere quanto, não para quem",
+  "p3": "Quem aprova um lote costuma ver fornecedor, valor e vencimento. A conta de destino foi cadastrada antes, por outra pessoa, em outro momento. Se um e-mail pedindo a troca dos dados bancários de um fornecedor passar pelo cadastro, o lote seguinte sai correto em tudo o que o aprovador consegue conferir, e o dinheiro vai para outro lugar.",
+  "p4": "A reportagem da Exame descreve consultas, conciliação e preparo de lotes. Não descreve como o runn trata a criação de fornecedores ou a mudança de conta, e não é possível concluir daí que ele falhe nisso. A pergunta, porém, vale para qualquer agente de tesouraria que a empresa avalie: ele pode alterar o cadastro de quem recebe?",
+  "destaque": "O agente pode preparar o lote. A conta de destino do fornecedor não deveria depender dele.",
+  "h2": "As equipes financeiras já dizem que não confiam na própria detecção",
+  "p5": "Na pesquisa da Tipalti, feita em agosto de 2026 com 2.116 profissionais de finanças, compras e contas a pagar em cinco países, 31% descrevem o contas a pagar como totalmente automatizado, contra 7% em 2025. Só 21% se dizem muito confiantes de que o processo pegaria uma alteração fraudulenta de pagamento a fornecedor. A própria Tipalti recomenda testar como a equipe verifica mudanças de dados bancários antes da liberação do pagamento.",
+  "p6": "Agentes entram nesse quadro sem que a verificação tenha melhorado. Numa pesquisa da Bain com 150 líderes financeiros de empresas com mais de US$ 1 bilhão de receita, só 28% dizem ter designado responsabilidade pelas ações ou erros dos agentes. Michael Heric, sócio da Bain, defende que todo agente tenha um dono, como um funcionário com cartão corporativo. Um agente que lê um e-mail, atualiza o cadastro e enfileira o pagamento cumpriu a tarefa mesmo que o e-mail seja de um fraudador, e ninguém no processo foi designado para responder por isso.",
+  "h3": "O controle fica fora do agente",
+  "p7": "A Eftsure, empresa que vende verificação de pagamentos, recomenda manter mudança de conta bancária e criação de fornecedor fora da autoridade do agente, com verificação independente do favorecido antes da liberação, seja o lote preparado por pessoa ou por agente. Por ser quem vende essa verificação, a Eftsure tem interesse na conclusão, mas a medida não depende do produto dela: separar quem cadastra de quem prepara de quem paga é o princípio antigo de segregação de funções, aplicado a um funcionário novo que trabalha rápido e lê todos os e-mails.",
+  "contra": "Os números de risco vêm de quem vende a solução. A Tipalti vende software de contas a pagar e a Eftsure vende verificação de favorecido. A pesquisa da Tipalti ouviu equipes nos Estados Unidos, Reino Unido, Canadá, Alemanha e Holanda, não no Brasil, e mede confiança declarada, não fraudes ocorridas. Há também um argumento contrário nos próprios dados da Tipalti: o grupo pequeno que automatizou o contas a pagar com agentes (6%) se disse mais confiante de detectar alteração fraudulenta do que a média, o que pode indicar que um agente bem desenhado verifica melhor do que uma pessoa com pressa. Nada disso prova que a tesouraria com agente seja mais arriscada do que a sem agente. O que a evidência sustenta é mais modesto: a confiança nos controles de cadastro é baixa antes do agente, e dar ao agente acesso a esse cadastro aumenta o que depende de um controle que a empresa ainda não testou.",
+  "fechamento": "Antes de ligar um agente de tesouraria, eu faria duas coisas. Primeiro, listaria quem hoje pode criar um fornecedor ou mudar uma conta, e retiraria essa permissão do agente, mesmo que o fornecedor ofereça a opção. Segundo, simularia uma troca de conta pedida por e-mail e anotaria quem a detectaria, em quanto tempo e por qual caminho. Se a resposta for \"o aprovador do lote\", o controle ainda não existe.",
+  "pontos": [
+    {
+      "rotulo": "01 · CADASTRO",
+      "titulo": "Quem pode mudar a conta de um fornecedor",
+      "texto": "Liste as pessoas e os sistemas com essa permissão. O agente não entra na lista; se a plataforma exige, a mudança passa por uma pessoa."
+    },
+    {
+      "rotulo": "02 · CONFERÊNCIA",
+      "titulo": "Como o destino é conferido",
+      "texto": "Defina uma verificação do favorecido que não dependa do agente nem do e-mail que pediu a mudança, como retorno a um contato já cadastrado."
+    },
+    {
+      "rotulo": "03 · TESTE",
+      "titulo": "O teste da troca de conta",
+      "texto": "Simule um pedido de mudança e anote quem detectou, quanto tempo levou e em que etapa. Repita depois de ligar o agente."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Por trás de R$ 2,1 trilhões em transações, empresa lança IA para gerir o caixa de grandes negócios",
+      "origem": "Exame · reportagem · 20 dez 2026",
+      "url": "https://exame.com/negocios/por-tras-de-r-21-trilhoes-em-transacoes-empresa-lanca-ia-para-gerir-o-caixa-de-grandes-negocios/"
+    },
+    {
+      "titulo": "AI in Finance 2026: AP Automation Survey Findings",
+      "origem": "Tipalti · pesquisa Global Finance Outlook Index, n=2.116 · 15 out 2026",
+      "url": "https://tipalti.com/blog/global-finance-outlook-index-2026/"
+    },
+    {
+      "titulo": "Bain finds most finance teams haven't named who's accountable for their AI agents",
+      "origem": "Eftsure · 16 dez 2026",
+      "url": "https://www.eftsure.com/blog/industry-news/bain-most-finance-teams-havent-named-whos-accountable-for-ai-agents/"
+    },
+    {
+      "titulo": "AI agents should have dedicated owners and budgets, Bain & Company says",
+      "origem": "CFO Dive · entrevista com Michael Heric, pesquisa Bain, n=150",
+      "url": "https://www.cfodive.com/news/cfos-manage-ai-agents-employees-bain-company-cost-roi-survey/876604/"
+    }
+  ],
+  "baseadoEm": ["finnet-runn-agente-tesouraria-25-empresas"]
+}
