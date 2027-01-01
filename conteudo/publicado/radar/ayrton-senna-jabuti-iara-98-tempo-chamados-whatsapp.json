@@ -1,0 +1,55 @@
+{
+  "id": "ayrton-senna-jabuti-iara-98-tempo-chamados-whatsapp",
+  "publicado_em": "2027-01-01T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Instituto Ayrton Senna e Jabuti AGI dizem que a agente IAra cortou 98% do tempo de resolução de chamados de professores",
+  "linha": "Segundo o instituto e a fornecedora, a agente que atende por WhatsApp reduziu de 13 para 4 as mensagens por pedido, em medição com mais de 5 mil educadores entre maio e outubro.",
+  "linhaFina": "Os números foram divulgados pelas duas organizações e publicados pelo TI Inside em 29 de dezembro de 2026. Não há medição independente, e o texto não informa o tempo médio anterior nem o custo.",
+  "fontePrimaria": "Instituto Ayrton Senna e Jabuti AGI, via TI Inside",
+  "leitura": 3,
+  "resumo": [
+    "O Instituto Ayrton Senna (IAS) e a Jabuti AGI dizem que a IAra, agente que funciona no WhatsApp Business, reduziu em média 98% o tempo de resolução dos chamados de educadores nas três jornadas analisadas.",
+    "A medição foi feita entre maio e outubro de 2026, com mais de 5.000 educadores atendidos.",
+    "As mensagens necessárias para concluir uma demanda caíram de 13 para 4 em média, e as organizações relatam 100% de cumprimento do acordo de nível de serviço, sem transferência para atendente humano."
+  ],
+  "corpo": [
+    "O Instituto Ayrton Senna e a Jabuti AGI, startup brasileira que se apresenta como fornecedora de agentes no modelo Service-as-Software, desenvolveram a IAra (Inteligência Artificial para Rede de Aprendizagem). A agente atua pelo WhatsApp Business via API e dá suporte operacional e pedagógico a educadores e redes de ensino parceiras do instituto. O projeto começou no primeiro semestre de 2026.",
+    "Antes, segundo o texto, procedimentos e dúvidas pedagógicas dependiam de chamados convencionais, que levavam horas ou dias para ser concluídos. A IAra se conecta a tecnologias educacionais do instituto, como a plataforma de cursos para educadores e ferramentas de monitoramento.",
+    "Na medição de maio a outubro, com mais de 5.000 educadores atendidos, as organizações informam redução média de 98% no tempo de resolução nas três jornadas analisadas, queda de 69% nas interações necessárias (de 13 para 4 mensagens em média) e 100% de cumprimento do SLA acordado, sem necessidade de transbordo para atendentes humanos.",
+    "O texto não detalha quais são as três jornadas, quantos chamados foram atendidos, qual era o tempo médio antes da IAra nem o custo do projeto. A Jabuti AGI é a fornecedora da solução e participa da divulgação dos números."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CANAL",
+      "titulo": "O agente entra onde o usuário já está",
+      "texto": "O texto atribui a adesão ao fato de a IAra operar no WhatsApp, aplicativo que os educadores já usam todos os dias. Para uma empresa, isso reduz a resistência a uma ferramenta nova, mas exige conectar o canal aos sistemas de cadastro e de acesso."
+    },
+    {
+      "rotulo": "02 · MEDIDA",
+      "titulo": "Percentual sem base absoluta diz pouco",
+      "texto": "Uma queda de 98% no tempo de resolução só pode ser avaliada com o tempo anterior e o volume de chamados, e nenhum dos dois consta do texto. Ao pedir números a um fornecedor, peça a base."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Quem mede também vende",
+      "texto": "A Jabuti AGI fornece a solução e divulga os resultados junto com o cliente. Os números podem estar corretos e ainda assim não foram verificados por terceiro."
+    }
+  ],
+  "oQueFazer": [
+    "Ao avaliar um agente de atendimento por WhatsApp, peça ao fornecedor o período medido, o volume atendido, o tempo antes da implantação e quais tipos de pedido o agente resolve sozinho."
+  ],
+  "fontes": [
+    {
+      "titulo": "Jabuti AGI desenvolve agente de IA para apoio pedagógico de redes parceiras do Instituto Ayrton Senna",
+      "origem": "TI Inside · 29 dez 2026",
+      "url": "https://tiinside.com.br/29/12/2026/jabuti-agi-desenvolve-agente-de-ia-para-apoio-pedagogico-de-redes-parceiras-do-instituto-ayrton-senna/"
+    }
+  ],
+  "ficha": [
+    {"rotulo": "Quem mediu", "valor": "Instituto Ayrton Senna e Jabuti AGI"},
+    {"rotulo": "Amostra", "valor": "mais de 5.000 educadores atendidos"},
+    {"rotulo": "Período", "valor": "maio a outubro de 2026"},
+    {"rotulo": "Divulgação", "valor": "29 dez 2026"},
+    {"rotulo": "Confirmação", "valor": "não confirmada pelo cliente"}
+  ]
+}
