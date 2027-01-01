@@ -1,0 +1,67 @@
+{
+  "id": "totvs-bndes-300-milhoes-plataforma-agentes-erp",
+  "publicado_em": "2026-12-30T07:15:00-03:00",
+  "tema": "MERCADO",
+  "titulo": "Totvs diz que conselho aprovou R$ 300 milhões do BNDES para plataforma de agentes de IA ligada ao ERP",
+  "linha": "Segundo a companhia, o crédito do BNDES Mais Inovação tem prazo de 120 meses, custo de TR mais 2,70% ao ano e nenhuma garantia prestada pela Totvs.",
+  "linhaFina": "A empresa informou que o dinheiro financia uma plataforma conectada ao ERP e ao marketing digital, com projetos em São Paulo e Florianópolis. Não há cronograma de lançamento nas fontes.",
+  "fontePrimaria": "Totvs, via Terra e Ativo Virtual",
+  "leitura": 3,
+  "resumo": [
+    "O conselho de administração da Totvs aprovou em 28 de dezembro de 2026 a contratação de R$ 300 milhões em crédito pelo programa BNDES Mais Inovação, segundo a companhia.",
+    "O recurso financia o desenvolvimento de uma plataforma de agentes de IA integrada ao ERP e ao marketing digital, com projetos em São Paulo e Florianópolis.",
+    "As condições informadas são prazo de 120 meses, custo de TR mais 2,70% ao ano e nenhuma garantia prestada pela Totvs."
+  ],
+  "corpo": [
+    "A informação vem da própria Totvs, repercutida em 28 de dezembro pelo Terra e em 29 de dezembro pelo Ativo Virtual. Não encontramos o texto do comunicado da companhia ao mercado em página aberta; por isso a nota atribui os termos à empresa, na versão das duas matérias, que não divergem nos valores.",
+    "O crédito sai do BNDES Mais Inovação, linha do banco de desenvolvimento para projetos de inovação. A Totvs informou que o dinheiro sustenta um plano para uma plataforma tecnológica conectada ao ERP e ao marketing digital, voltada à criação de agentes de IA, com execução nas unidades de São Paulo e Florianópolis.",
+    "O prazo total é de 120 meses e o custo é a Taxa Referencial (TR) mais 2,70% ao ano, sem garantias da companhia. As fontes não trazem cronograma de liberação dos recursos, data de lançamento da plataforma nem a lista de rotinas do ERP que receberão agentes.",
+    "A Totvs já havia apresentado, em outubro, um modelo de cobrança de agentes de IA por tarefa concluída, tema de nota anterior do Radar."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · FORNECEDOR",
+      "titulo": "O ERP passa a ser o lugar onde o agente é vendido",
+      "texto": "Quem usa Protheus, RM ou outro sistema da Totvs deve esperar agentes oferecidos dentro do próprio sistema, em vez de integrações contratadas à parte."
+    },
+    {
+      "rotulo": "02 · PRAZO",
+      "titulo": "Dinheiro aprovado não é produto disponível",
+      "texto": "As fontes não informam quando a plataforma chega ao cliente nem o que ela fará. Para decisão de orçamento de 2027, o que vale é a entrega, não o financiamento."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "A informação é da própria Totvs",
+      "texto": "Os termos do crédito vêm da companhia, repercutidos por veículos. O texto do comunicado ao mercado e o contrato com o BNDES são as fontes que confirmariam os números."
+    }
+  ],
+  "oQueFazer": [
+    "Quem tem a Totvs como fornecedora pode perguntar ao gerente de conta quais processos do seu ERP receberão agentes, em que prazo e com que modelo de cobrança, antes de contratar uma solução paralela para o mesmo processo."
+  ],
+  "fontes": [
+    {
+      "titulo": "Conselho da Totvs aprova R$300 mi em contratação de crédito com BNDES",
+      "origem": "Terra · 28 dez 2026",
+      "url": "https://www.terra.com.br/economia/conselho-da-totvs-aprova-r300-mi-em-contratacao-de-credito-com-bndes,d44b84e721d7fe9f838f7bd3ff394794siapz4rw.html"
+    },
+    {
+      "titulo": "Totvs (TOTS3) capta R$ 300 milhões do BNDES a 2,70% ao ano",
+      "origem": "Ativo Virtual · 29 dez 2026",
+      "url": "https://www.ativovirtual.com.br/avnews/artigos/totvs-tots3-capta-r-300-milhoes-do-bndes-a-270-ao-ano"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem afirma",
+      "valor": "Totvs, via Terra e Ativo Virtual"
+    },
+    {
+      "rotulo": "Aprovação",
+      "valor": "28 dez 2026, conselho de administração"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "28 dez 2026"
+    }
+  ]
+}
