@@ -1,0 +1,54 @@
+{
+  "id": "progress-slashdata-agentes-acoes-nao-previstas-7-18-25",
+  "publicado_em": "2026-12-31T07:10:00-03:00",
+  "tema": "PESQUISA",
+  "titulo": "Progress Software diz que ações não previstas sobem de 7% para 25% das organizações conforme o agente ganha autonomia",
+  "linha": "Pesquisa da Progress com a SlashData, com quase 900 profissionais de software: 54% exigem aprovação humana em ações críticas, mas esse controle é o que menos se associa a maturidade em IA.",
+  "linhaFina": "Segundo o relatório State of AI Engineering 2026, 7% das organizações em que o agente só recomenda relatam ações não previstas; onde o agente planeja e executa objetivos, são 25%.",
+  "fontePrimaria": "Progress Software / SlashData",
+  "leitura": 3,
+  "resumo": [
+    "Nas organizações em que os agentes apenas sugerem ou recomendam, 7% relatam ações não previstas. Onde executam dentro de limites definidos, são 18%; onde planejam e executam objetivos, 25%.",
+    "54% exigem aprovação humana para ações críticas de agentes, o controle mais comum. Segundo o relatório, é também o que tem a associação mais fraca com a maturidade geral em engenharia de IA.",
+    "Seis das oito salvaguardas medidas, entre elas registro de pedidos e respostas, rastreabilidade do modelo, procedimentos de escalonamento documentados e responsável nomeado, são usadas por uma minoria das organizações."
+  ],
+  "corpo": [
+    "A Progress Software, fornecedora de software de infraestrutura para IA, divulgou em 30 de dezembro o relatório State of AI Engineering 2026, produzido com a SlashData. A pesquisa ouviu quase 900 profissionais de software que atuam diretamente com engenharia de IA e criou um índice de maturidade que mede como as organizações constroem, implantam e governam IA. A divulgação não informa a distribuição por país nem o período de coleta.",
+    "O índice aponta que Adoção e Integração é a dimensão mais bem avaliada e Governança e Controle, a pior. Em outras palavras, as organizações ouvidas implantam mais rápido do que conseguem controlar.",
+    "O dado mais citado pelo relatório relaciona autonomia e incidentes. Entre as organizações em que o agente só recomenda, 7% relatam ações não previstas. O índice vai a 18% quando o agente executa dentro de limites definidos e a 25% quando planeja e executa objetivos. A Progress afirma que o padrão é menos consistente no nível mais alto de autonomia.",
+    "Sobre controles, 54% das organizações exigem aprovação humana para ações críticas de agentes. O relatório conclui que as mais maduras complementam a revisão manual com salvaguardas embutidas no sistema. Em outro ponto, 72% dizem que a IA acelera a entrega de software e 71% citam ganho de produtividade, mas só 35% dizem que ela melhora o controle da dívida técnica.",
+    "Por tipo de organização, 56% ficam na categoria Builder, com práticas repetíveis de construção e implantação, 16% chegaram ao estágio Operator, em que a IA é gerida em produção, e menos de 1% são AI-Native."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · AUTONOMIA",
+      "titulo": "Quanto mais o agente executa, mais ações não previstas aparecem",
+      "texto": "Os números são de relato das próprias organizações e mostram associação, não causa. Ainda assim, servem de alerta para quem pretende passar de agente que sugere para agente que age."
+    },
+    {
+      "rotulo": "02 · CONTROLE",
+      "titulo": "Aprovação humana sozinha não basta, diz o relatório",
+      "texto": "O registro de cada pedido e resposta, um responsável nomeado e um procedimento de escalonamento documentado são salvaguardas que a maioria ainda não usa e que o relatório associa a maior maturidade."
+    },
+    {
+      "rotulo": "03 · FONTE E AMOSTRA",
+      "titulo": "Quem publica vende infraestrutura e a amostra é de profissionais de software",
+      "texto": "A Progress vende software para IA, e os respondentes são da área técnica, não decisores de negócio. Sem recorte brasileiro divulgado, a leitura para empresa média daqui é indicativa."
+    }
+  ],
+  "oQueFazer": [
+    "Antes de ampliar a autonomia de um agente, confira se existe registro do que ele fez, um responsável pelo resultado e um caminho de escalonamento escrito. A aprovação humana pode continuar, mas o relatório sugere que ela não substitui esses itens."
+  ],
+  "fontes": [
+    {
+      "titulo": "AI Adoption Is Outpacing Governance as Organizations Scale AI Engineering, According to New Progress Software Report",
+      "origem": "Progress Software · comunicado · 30 dez 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428527/0/en/ai-adoption-is-outpacing-governance-as-organizations-scale-ai-engineering-according-to-new-progress-software-report.html"
+    }
+  ],
+  "ficha": [
+    {"rotulo": "Quem mediu", "valor": "Progress Software, com a SlashData"},
+    {"rotulo": "Amostra", "valor": "quase 900 profissionais de software envolvidos com engenharia de IA"},
+    {"rotulo": "Divulgação", "valor": "30 dez 2026"}
+  ]
+}
