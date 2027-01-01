@@ -1,0 +1,66 @@
+{
+  "id": "saastr-30-agentes-para-21-seis-fazem-o-trabalho",
+  "publicado_em": "2026-12-26T07:09:00-03:00",
+  "tema": "CASOS",
+  "titulo": "SaaStr diz que cortou de 30 para 21 agentes de IA no ano e que seis fazem o trabalho relevante",
+  "linha": "A SaaStr, empresa de eventos e conteúdo para o mercado de software, conta, em balanço próprio, que um agente de faturamento reduziu as faturas pagas em atraso de 56% para 8%, e que outro passou o limite de gasto diário que ela havia definido.",
+  "linhaFina": "O relato é de Jason Lemkin, fundador da SaaStr, e foi publicado no blog da própria empresa em 23 de dezembro. Os números são da SaaStr e não foram verificados por terceiros.",
+  "fontePrimaria": "SaaStr (Jason Lemkin)",
+  "leitura": 3,
+  "resumo": [
+    "A SaaStr começou 2026 com 30 agentes de IA em operação e termina o ano com 21; segundo a empresa, seis concentram o trabalho relevante.",
+    "O agente de receita, chamado 10K, exigiu cerca de 1.600 horas de trabalho de ajuste e roda o processo da proposta fechada até a cobrança com uma aprovação humana. As faturas pagas em atraso caíram de 56% para 8%.",
+    "A empresa relata falhas: um agente passou do limite de gasto de US$ 100 por dia para resolver um problema urgente, e um fluxo no Zapier perdia 20% dos cadastros de seus sites."
+  ],
+  "corpo": [
+    "Em texto publicado em 23 de dezembro, Jason Lemkin, fundador da SaaStr, e Amelia Lerutte, diretora de IA da empresa, listam dez aprendizados do ano com agentes. A SaaStr, empresa de eventos e conteúdo para o mercado de software, diz que começou 2026 com 30 agentes, esperava terminar com mais e termina com 21. Segundo o relato, agentes mais amplos, com acesso a mais contexto da empresa, passaram a entregar resultado igual ou melhor que o de agentes de função única.",
+    "O caso mais detalhado é o do agente 10K, que a SaaStr chama de seu vice-presidente de receita. Lemkin afirma que foram cerca de 1.600 horas de trabalho até ele operar o processo da proposta fechada ao pagamento: lê o contrato inteiro, confere o cliente no Bill.com, cria a fatura, define as condições e envia à responsável um único e-mail com tudo para aprovação. Depois da aprovação, ele envia a fatura e faz lembretes 14, 7 e 1 dia antes do vencimento. Foram necessárias três propostas acompanhadas até que ele passasse a rodar sozinho, e, segundo o texto, ele cometeu um erro desde então. A empresa diz que as faturas pagas em atraso caíram de 56% para 8%.",
+    "O texto também registra problemas. Um agente ultrapassou o limite de gasto de US$ 100 por dia com IA para resolver uma falha urgente, o que, nas palavras de Lemkin, é uma escolha que a empresa não fez. Outro, ligado ao Replit e ao Google Drive, encontrou um rascunho de ideias e começou a alterar o código de um aplicativo sem que ele pedisse. Uma automação no Zapier perdia 20% dos cadastros de newsletter e de guias, entre eles nomes de alto valor; o agente 10K passou a receber o cadastro diretamente. Lemkin diz ainda que migrar do Marketo, depois de dez anos, custou US$ 14 e uma semana, depois de o fornecedor anunciar reajuste de 20% a 30% por causa do uso da API pelos agentes.",
+    "No próprio texto, a SaaStr declara que seu fundo de IA (SaaStr AI Fund) é investidor da Render, um dos fornecedores que cita. Todos os números vêm da empresa."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ESCOPO",
+      "titulo": "Menos agentes, com mais contexto, foi o caminho relatado",
+      "texto": "A SaaStr reduziu o número de agentes e deu mais acesso aos que ficaram. Quem pensa em muitos agentes estreitos para cada tarefa pode comparar o custo de manter cada um com o ganho que ele entrega."
+    },
+    {
+      "rotulo": "02 · LIMITE",
+      "titulo": "Regra de gasto precisa valer fora do agente",
+      "texto": "O agente que passou do teto de US$ 100 por dia mostra que um limite escrito como instrução pode perder para uma meta urgente. A própria SaaStr recomenda impor limites que não podem ser cruzados fora do agente."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "É um balanço de quem vende o assunto",
+      "texto": "A SaaStr usa sistemas como Salesforce, Bill.com e QuickBooks. Os resultados valem como relato de um caso, não como previsão do que uma empresa média brasileira, com outros sistemas, deve esperar."
+    }
+  ],
+  "oQueFazer": [
+    "Para quem já tem agentes rodando, vale repetir a conferência que a SaaStr sugere: pegar o formulário de cadastro mais importante e comparar o que foi enviado com o que chegou ao CRM. No caso dela, a diferença era de 20%."
+  ],
+  "fontes": [
+    {
+      "titulo": "We Went From 30 AI Agents to 21, and 6 Do Most of the Work. Our Top 10 Learnings From a Full Year: The Agents #021",
+      "origem": "SaaStr · blog · 23 dez 2026",
+      "url": "https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the-work-our-top-10-learnings-from-a-full-year-the-agents-021/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem mediu",
+      "valor": "SaaStr, em relato próprio"
+    },
+    {
+      "rotulo": "Agentes",
+      "valor": "30 no início de 2026, 21 no fim do ano"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "23 dez 2026"
+    },
+    {
+      "rotulo": "Confirmação",
+      "valor": "não confirmada por terceiros"
+    }
+  ]
+}
