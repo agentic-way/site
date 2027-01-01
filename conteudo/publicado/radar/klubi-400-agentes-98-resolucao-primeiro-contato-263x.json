@@ -1,0 +1,51 @@
+{
+  "id": "klubi-400-agentes-98-resolucao-primeiro-contato-263x",
+  "publicado_em": "2027-01-01T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Klubi diz ter mais de 400 agentes de IA e resolução de 98% no primeiro contato, segundo o TI Inside Finance",
+  "linha": "O COO da fintech afirma que a produtividade do atendimento passou de 4 para mais de mil clientes por hora. Os números são da própria empresa e não há medição externa.",
+  "linhaFina": "A informação vem de texto do TI Inside Finance, de 29 de dezembro de 2026, com Anderson Silva, COO do Klubi. A revista não informa o período medido nem o método.",
+  "fontePrimaria": "Klubi (Anderson Silva, COO), via TI Inside Finance",
+  "leitura": 3,
+  "resumo": [
+    "Segundo Anderson Silva, COO do Klubi, a empresa tem mais de 400 agentes de IA em diferentes áreas, incluindo a concessão de crédito.",
+    "Com mais de 100 mil clientes ativos, a resolução no primeiro contato chegou a 98%, e a produtividade das equipes de atendimento passou de quatro para mais de mil clientes atendidos por hora, o que o Klubi chama de 263 vezes.",
+    "A empresa também registra aumento médio de 50% nas vendas, atribuído ao uso de agentes ao longo da jornada do cliente."
+  ],
+  "corpo": [
+    "O TI Inside publicou em 29 de dezembro de 2026, na série TI Inside Finance, um texto sobre como o Klubi incorporou agentes de IA à operação. A fonte dos números é Anderson Silva, COO da empresa.",
+    "Segundo ele, o Klubi tem hoje mais de 400 agentes de IA distribuídos por diferentes áreas. No processo de concessão de crédito, os agentes identificam perfis de risco em tempo real, ajustam estratégias e finalizam transações. O texto afirma que a operação tem governança e supervisão humana, sem descrever como funcionam.",
+    "Os indicadores informados são 98% de resolução no primeiro contato, com mais de 100 mil clientes ativos; produtividade do atendimento de 4 para mais de mil clientes por hora (263 vezes, segundo a empresa); e aumento médio de 50% nas vendas, atribuído aos agentes.",
+    "O texto não informa o período da medição, como se mede cada indicador nem quanto da operação é feito por agentes sem revisão humana. Os números também não foram confirmados por terceiros."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · COMPARAÇÃO",
+      "titulo": "Produtividade por hora não é o mesmo que custo por atendimento",
+      "texto": "Passar de 4 para mais de mil clientes por hora mede a capacidade de uma equipe com agentes, não o custo total nem a qualidade do atendimento. A leitura depende do que cada lado da conta inclui."
+    },
+    {
+      "rotulo": "02 · DEFINIÇÃO",
+      "titulo": "Resolução no primeiro contato tem mais de uma definição",
+      "texto": "O índice de 98% depende de como a empresa conta um caso como resolvido, e o texto não explica. Ao comparar com o seu, use a mesma definição."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "O relato é da própria empresa",
+      "texto": "O número vem do COO e é publicado em revista de casos de uso do setor. Serve como indício do que é possível, não como referência de mercado."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Como o Klubi multiplicou por 263 a produtividade do atendimento com agentes de IA",
+      "origem": "TI Inside Finance · 29 dez 2026",
+      "url": "https://tiinside.com.br/29/12/2026/como-o-klubi-multiplicou-por-263-a-produtividade-do-atendimento-com-agentes-de-ia/"
+    }
+  ],
+  "ficha": [
+    {"rotulo": "Quem mediu", "valor": "Klubi, segundo o COO Anderson Silva"},
+    {"rotulo": "Base", "valor": "mais de 100 mil clientes ativos"},
+    {"rotulo": "Período", "valor": "não informado"},
+    {"rotulo": "Divulgação", "valor": "29 dez 2026"}
+  ]
+}
