@@ -1,0 +1,59 @@
+{
+  "id": "caveo-conta-pj-contabilidade-chatgpt-claude-gemini-mcp",
+  "publicado_em": "2026-12-29T07:20:00-03:00",
+  "tema": "LANÇAMENTOS",
+  "titulo": "Caveo conecta conta PJ e contabilidade a ChatGPT, Claude, Gemini e Muse pelo protocolo MCP",
+  "linha": "A fintech diz que o cliente poderá consultar saldo, guias de imposto e DRE e emitir notas por conversa com o assistente. A função chega a toda a base na próxima semana, segundo a empresa.",
+  "linhaFina": "Segundo a Caveo, a autorização parte do titular da conta e comandos sensíveis exigem aprovação prévia do cliente. A informação vem da empresa, via Startupi, em 29 de dezembro de 2026.",
+  "fontePrimaria": "Caveo, via Startupi",
+  "leitura": 3,
+  "resumo": [
+    "A Caveo anunciou a integração de sua conta PJ e de seus serviços contábeis a assistentes de IA como ChatGPT, Claude, Gemini e Muse, usando o Model Context Protocol (MCP).",
+    "A função foi liberada em dezembro de 2026 para um grupo de clientes em teste e, segundo a empresa, será expandida na próxima semana para toda a base ativa e novos usuários.",
+    "A Caveo afirma que nenhum comando sensível, como emitir nota fiscal, é executado sem consentimento e aprovação prévia do cliente."
+  ],
+  "corpo": [
+    "A Caveo, fintech de gestão financeira e contábil para profissionais pessoa jurídica, anunciou que sua conta PJ e seus serviços contábeis podem ser acessados a partir de assistentes de IA como ChatGPT, Claude, Gemini e Muse. A conexão usa o Model Context Protocol (MCP), padrão aberto que liga modelos de IA a sistemas externos.",
+    "Segundo a empresa, o cliente poderá consultar o saldo da conta digital PJ, notas fiscais de serviço, guias de impostos (DAS, INSS, DARF, ISS e TFE), parcelamentos e demonstrações como DRE e balanço patrimonial. A empresa também cita a possibilidade de emitir notas, fazer Pix e pagar tributos pela conversa.",
+    "Sobre controle de acesso, a Caveo diz que a autorização da conexão parte exclusivamente do titular da conta, que pode revogá-la a qualquer momento, e que nenhum comando sensível é executado sem consentimento e aprovação prévia do cliente. A matéria não detalha como essa aprovação funciona nem se há registro das ações executadas pelo assistente.",
+    "A função foi liberada em dezembro de 2026 para um grupo de clientes em teste. A Caveo diz que a expansão para toda a base ativa e para novos usuários ocorre na semana seguinte à divulgação."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CANAL",
+      "titulo": "O assistente vira porta de entrada para sistemas financeiros",
+      "texto": "Quando banco e contabilidade expõem seus dados por MCP, o assistente que o funcionário já usa passa a acessar saldo e impostos. Isso muda quem precisa ser autorizado e onde fica o registro."
+    },
+    {
+      "rotulo": "02 · CONTROLE",
+      "titulo": "Perguntar não é o mesmo que pagar",
+      "texto": "A consulta de saldo tem risco menor do que emitir nota ou pagar tributo. Para quem avalia integrações parecidas, vale separar o que é leitura do que é ação e exigir aprovação para a segunda."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Descrição vem da empresa, sem teste independente",
+      "texto": "Os controles de segurança foram descritos pela Caveo. A matéria não informa log por ação nem limites de valor."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Caveo conecta conta PJ e contabilidade a assistentes de IA como ChatGPT, Claude e Gemini via protocolo MCP",
+      "origem": "Startupi · 29 dez 2026",
+      "url": "https://startupi.com.br/caveo-conecta-conta-pj-contabilidade-assistentes-ia-mcp/"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem anunciou",
+      "valor": "Caveo"
+    },
+    {
+      "rotulo": "Disponibilidade",
+      "valor": "beta em dezembro de 2026; base ativa na semana seguinte, segundo a empresa"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "29 dez 2026"
+    }
+  ]
+}
