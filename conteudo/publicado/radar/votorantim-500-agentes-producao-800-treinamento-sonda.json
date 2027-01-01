@@ -1,0 +1,63 @@
+{
+  "id": "votorantim-500-agentes-producao-800-treinamento-sonda",
+  "publicado_em": "2026-12-27T07:10:00-03:00",
+  "tema": "CASOS",
+  "titulo": "Votorantim diz ter cerca de 500 agentes de IA em produção no centro de serviços compartilhados, segundo o Mundo das Fintechs",
+  "linha": "Diretor de TI do Centro de Excelência do grupo afirma, em podcast da Sonda, que a plataforma tem cerca de 500 agentes em produção e mais de 800 em treinamento após seis meses.",
+  "linhaFina": "Os números foram citados por Eduardo Rey no podcast Tech4Business e relatados pelo Mundo das Fintechs; a Votorantim não divulgou comunicado próprio encontrado nesta apuração.",
+  "fontePrimaria": "Eduardo Rey (Votorantim), podcast Tech4Business da Sonda Brasil, via Mundo das Fintechs",
+  "leitura": 3,
+  "resumo": [
+    "A Votorantim tem cerca de 500 agentes de IA em produção e mais de 800 em treinamento, numa plataforma do Centro de Excelência do grupo que está no sexto mês de operação.",
+    "Os agentes rodam nas operações do próprio centro, que concentra infraestrutura, operações e back-office, incluindo folha de pagamento, tributos e contabilidade.",
+    "O próximo passo é levar a plataforma às investidas, como a mineradora, a empresa de alumínio e a cimenteira, com adaptações."
+  ],
+  "corpo": [
+    "Os números foram citados por Eduardo Rey, diretor de TI do Centro de Excelência da Votorantim, no episódio 62 do podcast Tech4Business, da Sonda Brasil, publicado em 21 de dezembro. O Mundo das Fintechs relatou o conteúdo em 26 de dezembro. Segundo Rey, os cerca de 500 agentes já estão em uso nas operações do próprio centro, para ganhar produtividade.",
+    "O Centro de Excelência concentra serviços compartilhados das empresas do grupo, como infraestrutura, operações e back-office, incluindo folha de pagamento, tributos e contabilidade. De acordo com Rey, a plataforma permite criar agentes em linguagem natural, de forma governada, controlada e com o permissionamento correto, e há uma equipe técnica para apoiar os casos mais complexos, como integração de dados.",
+    "A escala veio de entregar a ferramenta às áreas de negócio. \"Isso escalou em seis meses para esses 500 agentes\", disse Rey, que afirmou não querer a TI como protagonista do desenvolvimento dos agentes, e sim as áreas. No mesmo episódio, ele disse que a IA traz eficiência, mas pode virar custo quando não há gestão e governança.",
+    "A reportagem não traz medida de resultado, como horas economizadas ou custo por processo, nem detalha o que significa \"em produção\" ou \"em treinamento\". Os números são declaração de um executivo da empresa em podcast de um fornecedor de TI."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · MODELO",
+      "titulo": "Plataforma única com governança central e áreas criando os agentes",
+      "texto": "O relato descreve um desenho que empresa média também pode copiar em escala menor: um ponto de permissão e integração, e as áreas de negócio responsáveis pelos próprios agentes."
+    },
+    {
+      "rotulo": "02 · PROCESSO",
+      "titulo": "O começo está em back-office repetitivo",
+      "texto": "Folha, tributos e contabilidade são processos com regra clara e volume, o tipo de trabalho em que a medição de resultado costuma ser mais simples."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "Contagem de agentes não é medida de resultado",
+      "texto": "Quantidade de agentes diz sobre adoção, não sobre retorno. Quem é cliente ou parceiro de fornecedor tem interesse em divulgar números de escala."
+    }
+  ],
+  "oQueFazer": [
+    "Ao comparar com a própria empresa, peça o mesmo que falta nesta reportagem: quantos agentes estão em uso real, quem os criou, o que cada um acessa e qual resultado entrega."
+  ],
+  "fontes": [
+    {
+      "titulo": "Votorantim chega a dezembro com 500 agentes de IA em produção e mais de 800 em treinamento",
+      "origem": "Mundo das Fintechs · reportagem · 26 dez 2026",
+      "url": "https://mundodasfintechs.com/votorantim-500-agentes-ia-producao-800-treinamento-centro-excelencia.html"
+    },
+    {
+      "titulo": "Ep. 62 — Tecnologia que conecta: integração e eficiência",
+      "origem": "Tech4Business, podcast da Sonda Brasil · 21 dez 2026",
+      "url": "https://podcasts.apple.com/us/podcast/ep-62-tecnologia-que-conecta-integra%C3%A7%C3%A3o-efici%C3%AAncia/id1735054041?i=1000808737533"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem afirma",
+      "valor": "Eduardo Rey, diretor de TI do Centro de Excelência da Votorantim"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "21 dez 2026 (podcast); 26 dez 2026 (reportagem)"
+    }
+  ]
+}
