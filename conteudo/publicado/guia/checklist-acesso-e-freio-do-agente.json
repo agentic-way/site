@@ -1,8 +1,8 @@
 {
   "id": "checklist-acesso-e-freio-do-agente",
   "publicado_em": "2026-12-02T08:00:00-03:00",
-  "atualizado_em": "2026-12-02T08:00:00-03:00",
-  "versao": "1.0",
+  "atualizado_em": "2026-12-30T08:00:00-03:00",
+  "versao": "1.1",
   "assunto": "INTEGRAÇÃO",
   "formato": "CHECKLIST",
   "titulo": "Seis itens para conferir o acesso e o freio do agente antes de ligá-lo aos seus sistemas",
@@ -56,14 +56,19 @@
     {
       "curta": "Como parar",
       "pergunta": "Quem pode parar o agente, em quanto tempo, e o que fica desfeito ou pela metade quando ele para?",
-      "porque": "Na Salt, 17,5% conseguem parar um agente automaticamente, 56,1% manualmente em minutos, 12% só derrubando a aplicação e 3,1% não conseguem. A própria Salt diz que o botão de parar ajuda, mas não deve ser a única barreira entre uma ação anômala e uma irreversível.",
+      "porque": "Na Salt, 17,5% conseguem parar um agente automaticamente, 56,1% manualmente em minutos, 12% só derrubando a aplicação e 3,1% não conseguem. A própria Salt diz que o botão de parar ajuda, mas não deve ser a única barreira entre uma ação anômala e uma irreversível. Em dezembro, a KPMG (300 decisores de empresas de capital aberto dos EUA, todas com mais de US$ 1 bilhão de receita) apontou que, entre as que usam agentes, 60% confiam que conseguiriam desligar um agente com comportamento inesperado, mas só 45% testaram isso em exercício real ou simulado. A RSA (2.551 líderes em nove países) mediu o tempo: só 21,4% revogam totalmente o acesso de um agente comprometido em menos de uma hora, e 27% levam mais de um dia.",
       "boa": "Um procedimento escrito, testado, com nome de quem aciona, que revoga o acesso do agente em minutos e diz o que fazer com tarefas interrompidas.",
       "ruim": "A resposta é abrir um chamado ao fornecedor, ou ninguém testou a parada em ambiente real.",
-      "anote": "Quem aciona, tempo medido no teste, o que se refaz depois da parada."
+      "anote": "Quem aciona, tempo medido no teste, data do último teste, o que se refaz depois da parada."
     }
   ],
-  "fechamento": "Se duas ou mais respostas forem ruins, não libere o acesso a sistemas que movem dinheiro, dados de clientes ou contratos. Se forem boas, comece com um agente, um sistema e permissão de leitura, e só amplie depois de ler o registro das primeiras semanas. Faça um teste de parada antes de ampliar. Guarde as respostas: servem de base para a renovação do contrato e para o jurídico.",
+  "fechamento": "Se duas ou mais respostas forem ruins, não libere o acesso a sistemas que movem dinheiro, dados de clientes ou contratos. Se forem boas, comece com um agente, um sistema e permissão de leitura, e só amplie depois de ler o registro das primeiras semanas. Faça um teste de parada antes de ampliar: escolha um agente, revogue o acesso e anote quanto tempo levou. Guarde as respostas: servem de base para a renovação do contrato e para o jurídico.",
   "historico": [
+    {
+      "data": "dez/2026",
+      "versao": "1.1",
+      "texto": "item \"Como parar\" atualizado: a KPMG (14 dez) mostrou que só 45% das empresas que usam agentes testaram a parada, embora 60% confiem que conseguem, e a RSA (4 dez) que só 21,4% revogam o acesso de um agente em menos de uma hora. A confiança declarada não substitui o teste cronometrado."
+    },
     {
       "data": "dez/2026",
       "versao": "1.0",
@@ -80,6 +85,16 @@
       "titulo": "AI Agents Are Spending. Are CFOs in Control?",
       "origem": "Bain & Company · artigo · 23 nov 2026",
       "url": "https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control/"
+    },
+    {
+      "titulo": "KPMG Survey: Fewer Than Half of Public Companies Using AI Agents Have Tested Whether They Can Stop Them",
+      "origem": "KPMG · comunicado · 14 dez 2026",
+      "url": "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html"
+    },
+    {
+      "titulo": "Todo agente de IA precisa de um responsável: o que 2.551 líderes de segurança nos disseram sobre os riscos dos agentes",
+      "origem": "RSA · blog oficial · 4 dez 2026",
+      "url": "https://www.rsa.com/pt_br/resources/blog/zero-trust/ai-agent-security-risks-2027-rsa-id-iq-report/"
     }
   ]
 }
