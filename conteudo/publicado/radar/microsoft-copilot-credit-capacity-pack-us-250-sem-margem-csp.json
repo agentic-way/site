@@ -1,0 +1,72 @@
+{
+  "id": "microsoft-copilot-credit-capacity-pack-us-250-sem-margem-csp",
+  "publicado_em": "2027-01-02T07:10:00-03:00",
+  "tema": "MERCADO",
+  "titulo": "Microsoft sobe de US$ 200 para US$ 250 por mês o pacote de 25.000 Copilot Credits e encerra planos de pré-compra no CSP",
+  "linha": "Desde 1º de janeiro, o pacote de capacidade usado para pagar agentes do Copilot custa 25% mais em compras e renovações. A Microsoft também retirou a margem do parceiro CSP e os descontos para educação e entidades sem fins lucrativos.",
+  "linhaFina": "O aviso aos parceiros, de 16 de dezembro, vale para novas compras e renovações; contratos existentes seguem as regras do acordo assinado.",
+  "fontePrimaria": "Microsoft (Partner Center)",
+  "leitura": 3,
+  "resumo": [
+    "Desde 1º de janeiro de 2027, o preço de lista do Copilot Credit Capacity Pack passa de US$ 200 para US$ 250 por tenant ao mês, para 25.000 Copilot Credits.",
+    "A Microsoft também remove a margem do parceiro CSP nesses pacotes e os descontos de educação e entidades sem fins lucrativos em novas compras e renovações.",
+    "Os planos de pré-compra (P3) de Agent, Copilot Credit e GitHub deixam de poder ser comprados ou renovados por MCA-E, compra direta online ou CSP; seguem disponíveis por Enterprise Agreement, sem os descontos escalonados por volume."
+  ],
+  "corpo": [
+    "Em aviso publicado em 16 de dezembro de 2026, a Microsoft informou aos parceiros que, a partir de 1º de janeiro de 2027, o preço de lista comercial padrão do Copilot Credit Capacity Pack sobe de US$ 200 para US$ 250 por tenant ao mês, com 25.000 Copilot Credits. Em valores por crédito, é a passagem de US$ 0,008 para US$ 0,01, conta feita aqui a partir dos números do aviso.",
+    "Segundo a Microsoft, a mudança vale apenas para compras e renovações futuras. Compromissos já existentes continuam sujeitos aos termos do respectivo acordo. O aviso diz ainda que a Microsoft retira os descontos para educação e entidades sem fins lucrativos em novas compras e renovações, com ressalva para proteções de acordos existentes, e retira a margem do parceiro CSP nos pacotes, como parte de mudanças mais amplas de preço que, nas palavras do aviso, alinham os pacotes às opções de compra por consumo.",
+    "Na mesma data, muda a oferta dos planos de pré-compra de IA (P3). Não será mais possível comprar nem renovar os planos de Microsoft Agent, Copilot Credit e GitHub pelo Microsoft Customer Agreement for Enterprise (MCA-E), pela compra direta online ou pelo CSP. Os planos continuam disponíveis em Enterprise Agreements elegíveis, mas sem os descontos escalonados por volume incorporados nas compras e renovações futuras.",
+    "O aviso é dirigido a distribuidores, revendedores indiretos e parceiros com cobrança direta, além de integradores e desenvolvedoras de software cujos clientes compram P3 ou pacotes. Ele não traz um item específico sobre o Brasil nem sobre a moeda de cobrança local; o valor em reais depende da tabela do revendedor."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · CUSTO",
+      "titulo": "Quem prepagava o consumo dos agentes perde a vantagem de preço",
+      "texto": "Com o novo valor, o custo por crédito do pacote é de US$ 0,01, contra US$ 0,008 até 2026. Empresas que já rodam agentes no Copilot Studio devem refazer a conta na renovação, com o consumo real dos últimos meses."
+    },
+    {
+      "rotulo": "02 · REVENDA",
+      "titulo": "O revendedor perde margem no produto e pode mudar a oferta",
+      "texto": "A retirada da margem CSP pode alterar o que o parceiro oferece e como cobra. O aviso não diz como isso chega ao cliente final; a pergunta cabe ao revendedor, antes da renovação."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "O aviso é do vendedor e descreve o motivo nos termos dele",
+      "texto": "A Microsoft apresenta a mudança como alinhamento às opções de compra por consumo. O comunicado não traz estimativa de impacto para o cliente e não compara preços com concorrentes."
+    }
+  ],
+  "oQueFazer": [
+    "Se a empresa paga agentes do Copilot Studio por pacote, vale pedir ao revendedor a data de renovação, o preço em reais após 1º de janeiro e se há compromisso existente protegido pelo contrato. Compare o valor do pacote com o consumo real de créditos por mês."
+  ],
+  "fontes": [
+    {
+      "titulo": "Partner Center announcements, December 2026: changes to Copilot Credit Capacity Packs and P3 (16 dez)",
+      "origem": "Microsoft · Partner Center · 16 dez 2026",
+      "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem anunciou",
+      "valor": "Microsoft, em aviso a parceiros"
+    },
+    {
+      "rotulo": "Preço de lista",
+      "valor": "US$ 200 para US$ 250 por tenant ao mês, 25.000 Copilot Credits"
+    },
+    {
+      "rotulo": "Vigência",
+      "valor": "1º de janeiro de 2027, para compras e renovações"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "16 dez 2026"
+    }
+  ],
+  "datas": [
+    {
+      "quando": "1 jan 2027",
+      "evento": "Novo preço do pacote; fim da margem CSP e dos descontos de educação e entidades sem fins lucrativos; fim da compra e renovação de P3 por MCA-E, online direto e CSP"
+    }
+  ]
+}
