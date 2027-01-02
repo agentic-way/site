@@ -1,0 +1,76 @@
+{
+  "id": "microsoft-dynamics-365-agentes-creditos-por-complexidade-mcp-business-central",
+  "publicado_em": "2027-01-02T07:10:00-03:00",
+  "tema": "MERCADO",
+  "titulo": "Microsoft passa a cobrar agentes do Dynamics 365 por complexidade da tarefa e as ferramentas MCP do ERP por uso, a partir de 4 de janeiro",
+  "linha": "Agentes de Business Central, Finance, Supply Chain, Sales e Customer Service deixam de gastar um número fixo de créditos por ação. As chamadas de ferramentas MCP de Business Central, ERP e Commerce custam 0,1 Copilot Credit cada.",
+  "linhaFina": "O aviso aos parceiros, de 10 de dezembro, prevê a implantação entre 4 de janeiro e 28 de fevereiro de 2027, em duas fases.",
+  "fontePrimaria": "Microsoft (Partner Center)",
+  "leitura": 3,
+  "resumo": [
+    "A partir de janeiro de 2027, o consumo de Copilot Credits dos agentes do Dynamics 365 passa a variar com a tarefa: tarefas mais simples podem gastar menos créditos e as mais complexas, mais. Hoje cada ação usa um número fixo.",
+    "As ferramentas MCP de Business Central, Dynamics 365 ERP e Commerce passam a cobrança por uso, inclusive o que antes estava incluído em licenças como a Dynamics 365 Premium: cada chamada usa 0,1 Copilot Credit.",
+    "A Microsoft diz que a implantação começa em 4 de janeiro e deve terminar no fim de fevereiro de 2027, e que os controles de capacidade e gasto do administrador não mudam."
+  ],
+  "corpo": [
+    "Em aviso a parceiros de 10 de dezembro de 2026, a Microsoft descreveu duas mudanças na cobrança dos agentes e ferramentas de aplicativos de negócio do Dynamics 365. Na primeira, o uso de Copilot Credits por agente passa a acompanhar o trabalho de cada tarefa. Segundo o aviso, hoje cada ação consome um número fixo de créditos, seja um passo simples, seja uma tarefa que reúne várias fontes de dados e ferramentas; depois da mudança, o consumo escala com a tarefa.",
+    "Na segunda, as ferramentas MCP (Model Context Protocol) de Business Central, Dynamics 365 ERP e Commerce passam a cobrança por uso. O aviso afirma que isso inclui o uso de ferramentas MCP que antes vinha incluído na Dynamics 365 Premium ou em outras licenças qualificadas. Cada chamada consome 0,1 Copilot Credit; ao contrário dos agentes, o valor é fixo porque cada chamada executa sempre a mesma ação.",
+    "A fase 1, de 4 a 31 de janeiro de 2027, cobre em Business Central os agentes de Despesas, Contas a Pagar e Pedido de Venda e as ferramentas MCP; em Finance, os agentes de Conciliação de Contas e Despesas e o Invoice Capture; em Project Operations, os agentes de Despesas e Lançamento de Horas; em Supply Chain Management, o agente de Compras; e as ferramentas MCP de ERP. A fase 2, de 21 de janeiro a 28 de fevereiro, inclui o agente de Aprovações em Project Operations, agentes e recursos do Dynamics 365 Sales e quatro agentes do Customer Service.",
+    "A Microsoft afirma que as duas mudanças fazem esses agentes e ferramentas cobrarem da mesma forma que outros serviços de IA da empresa baseados em Copilot Credits, e que os controles de administrador para capacidade e gasto permanecem. O aviso não informa o valor em créditos por tarefa nem traz exemplos de custo."
+  ],
+  "consequencias": [
+    {
+      "rotulo": "01 · ORÇAMENTO",
+      "titulo": "O custo do agente de ERP passa a depender do tipo de tarefa",
+      "texto": "Sem valor por tarefa publicado, a empresa não consegue prever o gasto mensal só com o aviso. Só o uso real nas primeiras semanas mostrará se a conta sobe ou desce."
+    },
+    {
+      "rotulo": "02 · CONECTORES",
+      "titulo": "A conexão do agente externo ao ERP ganha preço",
+      "texto": "Quem conecta um agente de terceiros ao Business Central por MCP passa a pagar 0,1 crédito por chamada. Volume alto de consultas vira linha de custo que antes não aparecia."
+    },
+    {
+      "rotulo": "03 · FONTE",
+      "titulo": "O aviso descreve a intenção, não o resultado",
+      "texto": "A Microsoft diz que a escala por complexidade reflete o trabalho de cada tarefa. Pode reduzir o custo de tarefas simples ou aumentar o das complexas; o comunicado não mede nenhum dos dois."
+    }
+  ],
+  "oQueFazer": [
+    "Se a empresa usa agentes do Dynamics 365 ou liga agentes externos ao ERP por MCP, vale pedir ao revendedor o consumo em créditos por agente nos últimos meses e configurar limites de gasto antes da data da sua fase. Confirme também se a licença atual incluía as ferramentas MCP, já que o aviso diz que essa inclusão acaba."
+  ],
+  "fontes": [
+    {
+      "titulo": "Partner Center announcements, December 2026: Copilot Credit billing for Dynamics 365 agents and tools (10 dez)",
+      "origem": "Microsoft · Partner Center · 10 dez 2026",
+      "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
+    }
+  ],
+  "ficha": [
+    {
+      "rotulo": "Quem anunciou",
+      "valor": "Microsoft, em aviso a parceiros"
+    },
+    {
+      "rotulo": "Cobrança de ferramenta MCP",
+      "valor": "0,1 Copilot Credit por chamada"
+    },
+    {
+      "rotulo": "Implantação",
+      "valor": "4 de janeiro a 28 de fevereiro de 2027, em duas fases"
+    },
+    {
+      "rotulo": "Divulgação",
+      "valor": "10 dez 2026"
+    }
+  ],
+  "datas": [
+    {
+      "quando": "4 jan 2027",
+      "evento": "Início da fase 1: agentes de Business Central, Finance, Project Operations e Supply Chain, e ferramentas MCP de ERP"
+    },
+    {
+      "quando": "21 jan 2027",
+      "evento": "Início da fase 2: Sales, Customer Service e agente de Aprovações do Project Operations, até 28 de fevereiro"
+    }
+  ]
+}
